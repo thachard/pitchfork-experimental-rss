@@ -5,7 +5,7 @@
     <link>https://lareviewofbooks.org/articles/reviews/</link>
     <description>Book reviews from the Los Angeles Review of Books.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 18:15:02 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 16:44:30 +0000</lastBuildDate>
     <atom:link href="https://lareviewofbooks.org/articles/reviews/" rel="self" type="application/rss+xml"/>
     <item>
       <title>Murky Effects</title>
@@ -13,6 +13,13 @@
       <guid isPermaLink="true">https://lareviewofbooks.org/article/gwendoline-riley-palm-house-friendship-london-novel-review/</guid>
       <description>A novel of desire and domestic disorder amid a disintegrating literary establishment.</description>
       <pubDate>Mon, 18 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Musk Who Could Have Worked Miracles</title>
+      <link>https://lareviewofbooks.org/article/elon-musk-alex-gibney-documentary-tesla-moral-intelligence/</link>
+      <guid isPermaLink="true">https://lareviewofbooks.org/article/elon-musk-alex-gibney-documentary-tesla-moral-intelligence/</guid>
+      <description>Alex Gibney’s new documentary about Elon Musk shows the danger of technological advance without moral intelligence.</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Competing Visions of Life</title>
@@ -36,18 +43,18 @@
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>The Invisible Hand Job</title>
-      <link>https://lareviewofbooks.org/article/guilty-pleasure-pornification-internet-economy-patricia-nilsson-surveillance/</link>
-      <guid isPermaLink="true">https://lareviewofbooks.org/article/guilty-pleasure-pornification-internet-economy-patricia-nilsson-surveillance/</guid>
-      <description>Internet porn is the final frontier of surveillance capitalism.</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>California Sons: Miriam Pawel’s “The Browns of California”</title>
       <link>https://lareviewofbooks.org/article/california-sons-miriam-pawels-the-browns-of-california/</link>
       <guid isPermaLink="true">https://lareviewofbooks.org/article/california-sons-miriam-pawels-the-browns-of-california/</guid>
       <description>Jake Wertz reviews “The Browns of California,” a four-generation biography of the Brown family and a portrait of the state they shaped.</description>
       <pubDate>Wed, 17 Oct 2018 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Invisible Hand Job</title>
+      <link>https://lareviewofbooks.org/article/guilty-pleasure-pornification-internet-economy-patricia-nilsson-surveillance/</link>
+      <guid isPermaLink="true">https://lareviewofbooks.org/article/guilty-pleasure-pornification-internet-economy-patricia-nilsson-surveillance/</guid>
+      <description>Internet porn is the final frontier of surveillance capitalism.</description>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>A Swift Current Taking You Away</title>
@@ -97,13 +104,6 @@
       <guid isPermaLink="true">https://lareviewofbooks.org/article/heaven-has-wall-elizabeth-shakman-hurd-borders-religion/</guid>
       <description>Elizabeth Shakman Hurd examines how borders require acts of faith in something larger than the everyday.</description>
       <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Watching Artists Argue in Bars</title>
-      <link>https://lareviewofbooks.org/article/jessica-craig-martin-regret-i-am-able-attend/</link>
-      <guid isPermaLink="true">https://lareviewofbooks.org/article/jessica-craig-martin-regret-i-am-able-attend/</guid>
-      <description>Jessica Craig-Martin’s memoir is a coming-of-age send-up of 1970s and ’80s blue-chip bohemia.</description>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
