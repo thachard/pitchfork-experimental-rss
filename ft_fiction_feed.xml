@@ -5,8 +5,15 @@
     <link>https://www.ft.com/fiction</link>
     <description>Fiction reviews and articles from the Financial Times.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 30 Nov 2026 02:29:05 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 20:47:53 +0000</lastBuildDate>
     <atom:link href="https://www.ft.com/fiction" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Jo Nesbø on rock-star form — and other gripping new crime stories</title>
+      <link>https://www.ft.com/content/dc1f718d-dffb-40f1-b577-2fcbfdf40adf</link>
+      <guid isPermaLink="true">https://www.ft.com/content/dc1f718d-dffb-40f1-b577-2fcbfdf40adf</guid>
+      <description>A movie-influenced serial killer in Oslo, mystery in 18th-century England, the story that inspired Hitchcock — and more pulse-quickening tales</description>
+      <pubDate>Mon, 30 Nov 2026 17:00:03 +0000</pubDate>
+    </item>
     <item>
       <title>On the Calculation of Volume V by Solvej Balle — same day, new world</title>
       <link>https://www.ft.com/content/d6f12aca-6166-480f-8f5e-a586448a5d03</link>
@@ -174,13 +181,6 @@
       <guid isPermaLink="true">https://www.ft.com/content/07b1e5e2-a071-4f88-8773-1ccc311409ac</guid>
       <description>An innovative, multi-faceted novel suffused with mystery and strange beauty</description>
       <pubDate>Wed, 28 Oct 2026 05:00:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>Vaim Hotel — Jon Fosse checks back into his world of dislocation and strangeness</title>
-      <link>https://www.ft.com/content/8f2ff601-4f6f-4664-a879-1421b5128cd1</link>
-      <guid isPermaLink="true">https://www.ft.com/content/8f2ff601-4f6f-4664-a879-1421b5128cd1</guid>
-      <description>The second part of the Nobel winner’s trilogy follows an unintentional guest in a fictional Norwegian town full of perplexity and uncertainty</description>
-      <pubDate>Tue, 27 Oct 2026 05:00:09 +0000</pubDate>
     </item>
   </channel>
 </rss>

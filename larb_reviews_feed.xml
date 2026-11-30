@@ -5,7 +5,7 @@
     <link>https://lareviewofbooks.org/articles/reviews/</link>
     <description>Book reviews from the Los Angeles Review of Books.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 02:30:31 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 20:49:16 +0000</lastBuildDate>
     <atom:link href="https://lareviewofbooks.org/articles/reviews/" rel="self" type="application/rss+xml"/>
     <item>
       <title>Murky Effects</title>
@@ -13,6 +13,20 @@
       <guid isPermaLink="true">https://lareviewofbooks.org/article/gwendoline-riley-palm-house-friendship-london-novel-review/</guid>
       <description>A novel of desire and domestic disorder amid a disintegrating literary establishment.</description>
       <pubDate>Mon, 18 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ten Thousand Figures and Thousand Pictures</title>
+      <link>https://lareviewofbooks.org/article/minjung-art-movement-decolonization-democracy-korea-sohl-lee/</link>
+      <guid isPermaLink="true">https://lareviewofbooks.org/article/minjung-art-movement-decolonization-democracy-korea-sohl-lee/</guid>
+      <description>Art and protest in South Korea.</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Unpleasant Surprises for Unlucky Tourists</title>
+      <link>https://lareviewofbooks.org/article/taormina-yves-ravey-mediterranean-noir-murder-tourism-italy/</link>
+      <guid isPermaLink="true">https://lareviewofbooks.org/article/taormina-yves-ravey-mediterranean-noir-murder-tourism-italy/</guid>
+      <description>Yves Ravey’s newly translated noir novel is a respectable addition to the wave of crime fiction arriving from overseas.</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>The Musk Who Could Have Worked Miracles</title>
@@ -29,6 +43,13 @@
       <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>California Sons: Miriam Pawel’s “The Browns of California”</title>
+      <link>https://lareviewofbooks.org/article/california-sons-miriam-pawels-the-browns-of-california/</link>
+      <guid isPermaLink="true">https://lareviewofbooks.org/article/california-sons-miriam-pawels-the-browns-of-california/</guid>
+      <description>Jake Wertz reviews “The Browns of California,” a four-generation biography of the Brown family and a portrait of the state they shaped.</description>
+      <pubDate>Wed, 17 Oct 2018 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>You Will Just Have to Make Do with the Rest of Your Life</title>
       <link>https://lareviewofbooks.org/article/anita-brookner-art-life-hermione-lee-novelist-biography/</link>
       <guid isPermaLink="true">https://lareviewofbooks.org/article/anita-brookner-art-life-hermione-lee-novelist-biography/</guid>
@@ -41,13 +62,6 @@
       <guid isPermaLink="true">https://lareviewofbooks.org/article/elizabeth-holmes-you-can-see-everything-fielder-seyfriend/</guid>
       <description>They’re playing a character Elizabeth Holmes created.</description>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>California Sons: Miriam Pawel’s “The Browns of California”</title>
-      <link>https://lareviewofbooks.org/article/california-sons-miriam-pawels-the-browns-of-california/</link>
-      <guid isPermaLink="true">https://lareviewofbooks.org/article/california-sons-miriam-pawels-the-browns-of-california/</guid>
-      <description>Jake Wertz reviews “The Browns of California,” a four-generation biography of the Brown family and a portrait of the state they shaped.</description>
-      <pubDate>Wed, 17 Oct 2018 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>The Invisible Hand Job</title>
@@ -90,20 +104,6 @@
       <guid isPermaLink="true">https://lareviewofbooks.org/article/yoko-tawada-climate-scattered-over-earth-archipelago-sun/</guid>
       <description>Yoko Tawada’s absurdist trilogy explores radical new modes of belonging beyond borders and biology.</description>
       <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>God Bless Branson</title>
-      <link>https://lareviewofbooks.org/article/branson-missouri-faith-family-flag-joanna-dee-das/</link>
-      <guid isPermaLink="true">https://lareviewofbooks.org/article/branson-missouri-faith-family-flag-joanna-dee-das/</guid>
-      <description>James Steichen braves a trip to Branson, Missouri, to judge for himself the controversial entertainment mecca at the center of Joanna Dee Das’s new book.</description>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The US Border Religion</title>
-      <link>https://lareviewofbooks.org/article/heaven-has-wall-elizabeth-shakman-hurd-borders-religion/</link>
-      <guid isPermaLink="true">https://lareviewofbooks.org/article/heaven-has-wall-elizabeth-shakman-hurd-borders-religion/</guid>
-      <description>Elizabeth Shakman Hurd examines how borders require acts of faith in something larger than the everyday.</description>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
