@@ -44,6 +44,10 @@ def escape_xml(text):
 def resolve_link(url):
     """Resolve a Google News redirect to the real Reuters URL; fall back to the original."""
     if gnewsdecoder is None:
+        if not getattr(resolve_link, "_warned", False):
+            print("  WARNING: googlenewsdecoder is not installed; keeping Google links. "
+                  "Add it to the pip install step.", file=sys.stderr)
+            resolve_link._warned = True
         return url
     try:
         result = gnewsdecoder(url, interval=1)
