@@ -29,6 +29,9 @@ jobs:
       - name: Install dependencies
         run: pip install playwright beautifulsoup4 requests feedparser
 
+      - name: Install googledecoder
+        run: pip install playwright beautifulsoup4 requests feedparser googlenewsdecoder
+
       - name: Install Playwright browsers
         run: playwright install chromium --with-deps
 
