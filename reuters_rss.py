@@ -20,7 +20,7 @@ from urllib.parse import quote
 import re
 import sys
 
-MAX_ARTICLES = 20
+MAX_ARTICLES = 100
 WINDOW = "7d"  # only articles from the last 7 days
 
 # Edit the site: paths if a section URL differs.
@@ -51,7 +51,7 @@ def resolve_link(url):
         return url
     try:
         result = gnewsdecoder(url, interval=1)
-        if result.get("status") and result.get("decoded_url"):
+        if (result.get("success") or result.get("status")) and result.get("decoded_url"):
             return result["decoded_url"]
         if not getattr(resolve_link, "_dumped", False):
             print(f"    FIRST FAILURE full result: {result}", file=sys.stderr)
