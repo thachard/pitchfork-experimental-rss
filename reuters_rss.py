@@ -53,7 +53,10 @@ def resolve_link(url):
         result = gnewsdecoder(url, interval=1)
         if result.get("status") and result.get("decoded_url"):
             return result["decoded_url"]
-        print(f"    Could not decode: {result.get('message', 'unknown')}", file=sys.stderr)
+        if not getattr(resolve_link, "_dumped", False):
+            print(f"    FIRST FAILURE full result: {result}", file=sys.stderr)
+            print(f"    URL was: {url}", file=sys.stderr)
+            resolve_link._dumped = True
     except Exception as e:
         print(f"    Decode error: {e}", file=sys.stderr)
     return url
