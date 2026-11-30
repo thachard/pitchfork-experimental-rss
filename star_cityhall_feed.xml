@@ -5,7 +5,7 @@
     <link>https://www.thestar.com/news/gta/city-hall/</link>
     <description>City Hall coverage from the Toronto Star.</description>
     <language>en-ca</language>
-    <lastBuildDate>Mon, 30 Nov 2026 01:36:43 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 01:44:58 +0000</lastBuildDate>
     <atom:link href="https://www.thestar.com/news/gta/city-hall/" rel="self" type="application/rss+xml"/>
     <item>
       <title>The head of the TTC awarded millions to a U.K. firm, prompting external review</title>
@@ -92,11 +92,18 @@
       <pubDate>Thu, 22 Oct 2026 14:10:11 +0000</pubDate>
     </item>
     <item>
+      <title>Toronto police break up downtown event allegedly organized by group on terrorist list</title>
+      <link>https://www.thestar.com/news/gta/toronto-police-break-up-downtown-event-allegedly-organized-by-group-on-terrorist-list/article_d94443bb-f8f2-43f8-bc9c-842bf6feb996.html</link>
+      <guid isPermaLink="true">https://www.thestar.com/news/gta/toronto-police-break-up-downtown-event-allegedly-organized-by-group-on-terrorist-list/article_d94443bb-f8f2-43f8-bc9c-842bf6feb996.html</guid>
+      <description></description>
+      <pubDate>Sun, 29 Nov 2026 20:25:05 +0000</pubDate>
+    </item>
+    <item>
       <title>Pedestrian dead after being struck by TTC streetcar</title>
       <link>https://www.thestar.com/news/gta/pedestrian-dead-after-being-struck-by-ttc-streetcar/article_e7bd4875-10cc-406b-9a7e-05f787635751.html</link>
       <guid isPermaLink="true">https://www.thestar.com/news/gta/pedestrian-dead-after-being-struck-by-ttc-streetcar/article_e7bd4875-10cc-406b-9a7e-05f787635751.html</guid>
       <description></description>
-      <pubDate>Sun, 29 Nov 2026 20:17:51 +0000</pubDate>
+      <pubDate>Sun, 29 Nov 2026 20:25:04 +0000</pubDate>
     </item>
     <item>
       <title>‘905 Day’ calls for more funding to GTA regions</title>
@@ -125,13 +132,6 @@
       <guid isPermaLink="true">https://www.thestar.com/news/gta/teen-charged-with-murder-in-two-toronto-shootings-after-being-sought-in-canada-wide-warrant/article_6fe6abee-a4c1-493a-9a73-0f147f399950.html</guid>
       <description></description>
       <pubDate>Sun, 29 Nov 2026 17:38:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>Toronto’s Thorncliffe Park fire burned for 18 days, and 40 units are still locked out a year on</title>
-      <link>https://www.thestar.com/news/insight/fea-fire-brown/article_955869a5-6e89-4cc8-a8c7-c270efa90bef.html</link>
-      <guid isPermaLink="true">https://www.thestar.com/news/insight/fea-fire-brown/article_955869a5-6e89-4cc8-a8c7-c270efa90bef.html</guid>
-      <description></description>
-      <pubDate>Sun, 29 Nov 2026 07:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
