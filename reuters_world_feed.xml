@@ -5,8 +5,32 @@
     <link>https://www.reuters.com/world/</link>
     <description>Reuters World news.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 20:51:25 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 22:43:44 +0000</lastBuildDate>
     <atom:link href="https://www.reuters.com/world/" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Foreign peacekeepers expected to enter Gaza as soon as January, sources say</title>
+      <link>https://www.reuters.com/world/middle-east/foreign-peacekeepers-expected-enter-gaza-soon-january-sources-say-2026-11-30/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/middle-east/foreign-peacekeepers-expected-enter-gaza-soon-january-sources-say-2026-11-30/</guid>
+      <pubDate>Mon, 30 Nov 2026 21:57:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>Wanted: Nvidia compliance officer willing to stand up to the boss</title>
+      <link>https://www.reuters.com/world/china/wanted-nvidia-compliance-officer-willing-stand-up-boss-2026-11-30/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/china/wanted-nvidia-compliance-officer-willing-stand-up-boss-2026-11-30/</guid>
+      <pubDate>Mon, 30 Nov 2026 21:17:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>EXCLUSIVE: Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge</title>
+      <link>https://www.reuters.com/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30/</guid>
+      <pubDate>Mon, 30 Nov 2026 20:28:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>EXCLUSIVE: Russian cargo ship possibly sank off Egypt&apos;s coast, three sources say</title>
+      <link>https://www.reuters.com/world/europe/russian-cargo-ship-possibly-sank-off-egypts-coast-three-sources-say-2026-11-30/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/europe/russian-cargo-ship-possibly-sank-off-egypts-coast-three-sources-say-2026-11-30/</guid>
+      <pubDate>Mon, 30 Nov 2026 20:20:26 +0000</pubDate>
+    </item>
     <item>
       <title>Spain&apos;s Vox calls for deportations ahead of coalition talks with election winner PP</title>
       <link>https://www.reuters.com/world/europe/spains-conservatives-win-election-far-right-surge-reverberates-across-europe-2026-11-30/</link>
@@ -14,28 +38,10 @@
       <pubDate>Mon, 30 Nov 2026 19:24:09 +0000</pubDate>
     </item>
     <item>
-      <title>Foreign peacekeepers expected to enter Gaza as soon as January, sources say</title>
-      <link>https://www.reuters.com/world/middle-east/foreign-peacekeepers-expected-enter-gaza-soon-january-sources-say-2026-11-30/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/middle-east/foreign-peacekeepers-expected-enter-gaza-soon-january-sources-say-2026-11-30/</guid>
-      <pubDate>Mon, 30 Nov 2026 19:07:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ukraine&apos;s Zelenskiy warns of new Russian attacks</title>
-      <link>https://www.reuters.com/world/ukraines-zelenskiy-warns-new-russian-attacks-2026-11-30/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/ukraines-zelenskiy-warns-new-russian-attacks-2026-11-30/</guid>
-      <pubDate>Mon, 30 Nov 2026 18:48:26 +0000</pubDate>
-    </item>
-    <item>
       <title>Assad adviser wanted over 2013 chemical attacks arrested in Beirut, sources say</title>
       <link>https://www.reuters.com/world/middle-east/assad-adviser-wanted-over-2013-chemical-attacks-arrested-beirut-sources-say-2026-11-30/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/middle-east/assad-adviser-wanted-over-2013-chemical-attacks-arrested-beirut-sources-say-2026-11-30/</guid>
       <pubDate>Mon, 30 Nov 2026 18:47:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>Wanted: Nvidia compliance officer willing to stand up to the boss</title>
-      <link>https://www.reuters.com/world/china/wanted-nvidia-compliance-officer-willing-stand-up-boss-2026-11-30/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/china/wanted-nvidia-compliance-officer-willing-stand-up-boss-2026-11-30/</guid>
-      <pubDate>Mon, 30 Nov 2026 18:04:37 +0000</pubDate>
     </item>
     <item>
       <title>Global defence bank launched as other nations given extra time to join</title>
@@ -50,12 +56,6 @@
       <pubDate>Mon, 30 Nov 2026 17:38:12 +0000</pubDate>
     </item>
     <item>
-      <title>Explainer: Is Israel&apos;s Eisenkot close to forming a government?</title>
-      <link>https://www.reuters.com/world/middle-east/is-israels-eisenkot-close-forming-government-2026-11-30/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/middle-east/is-israels-eisenkot-close-forming-government-2026-11-30/</guid>
-      <pubDate>Mon, 30 Nov 2026 17:19:51 +0000</pubDate>
-    </item>
-    <item>
       <title>Nvidia says more than 200,000 GPUs to be deployed at AI sites in Israel by 2030</title>
       <link>https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30/</guid>
@@ -66,30 +66,6 @@
       <link>https://www.reuters.com/world/china/why-beijing-is-starting-worry-about-sliding-stocks-2026-11-30/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/china/why-beijing-is-starting-worry-about-sliding-stocks-2026-11-30/</guid>
       <pubDate>Mon, 30 Nov 2026 17:00:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>Polish president vetoes abortion bills, preserving near-total ban</title>
-      <link>https://www.reuters.com/world/polish-president-vetoes-abortion-bills-preserving-near-total-ban-2026-11-30/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/polish-president-vetoes-abortion-bills-preserving-near-total-ban-2026-11-30/</guid>
-      <pubDate>Mon, 30 Nov 2026 16:49:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>EXCLUSIVE: Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge</title>
-      <link>https://www.reuters.com/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30/</guid>
-      <pubDate>Mon, 30 Nov 2026 16:19:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>US judge to hear Fort Hood shooter Hasan&apos;s argument for stay of execution</title>
-      <link>https://www.reuters.com/world/us/us-judge-hear-fort-hood-shooter-hasans-argument-stay-execution-2026-11-30/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/us/us-judge-hear-fort-hood-shooter-hasans-argument-stay-execution-2026-11-30/</guid>
-      <pubDate>Mon, 30 Nov 2026 16:06:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>Jailed Istanbul mayor gets Belgian degree that could let him run for president; prosecutor opens probe</title>
-      <link>https://www.reuters.com/world/middle-east/jailed-istanbul-mayor-gets-belgian-degree-that-could-let-him-run-president-2026-11-30/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/middle-east/jailed-istanbul-mayor-gets-belgian-degree-that-could-let-him-run-president-2026-11-30/</guid>
-      <pubDate>Mon, 30 Nov 2026 15:05:25 +0000</pubDate>
     </item>
     <item>
       <title>Sweden&apos;s PM stays in power, relying again on far right</title>
@@ -122,12 +98,6 @@
       <pubDate>Mon, 30 Nov 2026 13:20:08 +0000</pubDate>
     </item>
     <item>
-      <title>Paris Court of Appeal finds Sarkozy guilty of criminal conspiracy</title>
-      <link>https://www.reuters.com/world/europe/paris-court-appeal-finds-sarkozy-guilty-criminal-conspiracy-2026-11-30/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/europe/paris-court-appeal-finds-sarkozy-guilty-criminal-conspiracy-2026-11-30/</guid>
-      <pubDate>Mon, 30 Nov 2026 13:12:51 +0000</pubDate>
-    </item>
-    <item>
       <title>&apos;I have not killed people&apos;: Austria&apos;s ex-top diplomat fears being left stateless over Russia ties</title>
       <link>https://www.reuters.com/world/europe/i-have-not-killed-people-austrias-ex-top-diplomat-fears-being-left-stateless-2026-11-30/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/europe/i-have-not-killed-people-austrias-ex-top-diplomat-fears-being-left-stateless-2026-11-30/</guid>
@@ -152,30 +122,6 @@
       <pubDate>Mon, 30 Nov 2026 11:45:44 +0000</pubDate>
     </item>
     <item>
-      <title>Kyiv hospital races to keep lights on as Russia strikes worsen</title>
-      <link>https://www.reuters.com/world/kyiv-hospital-races-keep-lights-russia-strikes-worsen-2026-11-30/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/kyiv-hospital-races-keep-lights-russia-strikes-worsen-2026-11-30/</guid>
-      <pubDate>Mon, 30 Nov 2026 08:57:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>Australian state pauses Anthropic&apos;s big data centre application until 2027</title>
-      <link>https://www.reuters.com/world/asia-pacific/australian-state-pauses-anthropics-big-data-centre-application-until-2027-2026-11-30/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/asia-pacific/australian-state-pauses-anthropics-big-data-centre-application-until-2027-2026-11-30/</guid>
-      <pubDate>Mon, 30 Nov 2026 08:16:10 +0000</pubDate>
-    </item>
-    <item>
-      <title>In Australia, a state Labor wipeout sounds the alarm for federal election</title>
-      <link>https://www.reuters.com/world/asia-pacific/australia-state-labor-wipeout-sounds-alarm-federal-election-2026-11-30/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/asia-pacific/australia-state-labor-wipeout-sounds-alarm-federal-election-2026-11-30/</guid>
-      <pubDate>Mon, 30 Nov 2026 06:23:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>How China&apos;s BYD laid groundwork for first European car plant deal</title>
-      <link>https://www.reuters.com/world/china/how-chinas-byd-laid-groundwork-first-european-car-plant-deal-2026-11-30/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/china/how-chinas-byd-laid-groundwork-first-european-car-plant-deal-2026-11-30/</guid>
-      <pubDate>Mon, 30 Nov 2026 06:03:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Chinese banks to cut rate on interbank demand deposits, sources say</title>
       <link>https://www.reuters.com/world/chinese-banks-cut-rate-interbank-demand-deposits-sources-say-2026-11-30/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/chinese-banks-cut-rate-interbank-demand-deposits-sources-say-2026-11-30/</guid>
@@ -188,28 +134,10 @@
       <pubDate>Mon, 30 Nov 2026 05:02:00 +0000</pubDate>
     </item>
     <item>
-      <title>Gold heads for third monthly drop on higher dollar and rate-hike bets</title>
-      <link>https://www.reuters.com/world/india/gold-poised-third-monthly-decline-focus-shifts-us-jobs-data-2026-11-30/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/india/gold-poised-third-monthly-decline-focus-shifts-us-jobs-data-2026-11-30/</guid>
-      <pubDate>Mon, 30 Nov 2026 03:50:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Indonesia&apos;s Prabowo alleges former police chief tried to remove him from office and &apos;kill&apos; him</title>
-      <link>https://www.reuters.com/world/asia-pacific/indonesias-prabowo-alleges-former-police-chief-tried-remove-him-office-kill-him-2026-11-30/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/asia-pacific/indonesias-prabowo-alleges-former-police-chief-tried-remove-him-office-kill-him-2026-11-30/</guid>
-      <pubDate>Mon, 30 Nov 2026 03:44:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Gold loses lustre but bullish outlook remains untarnished</title>
       <link>https://www.reuters.com/world/india/golds-bullish-outlook-remains-bright-rebound-likely-be-slow-2026-11-30/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/india/golds-bullish-outlook-remains-bright-rebound-likely-be-slow-2026-11-30/</guid>
       <pubDate>Mon, 30 Nov 2026 03:39:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>South Korea to increase size of stock stabilisation fund after market slump</title>
-      <link>https://www.reuters.com/world/south-korea-expand-stock-stabilisation-fund-after-market-slump-2026-11-30/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/south-korea-expand-stock-stabilisation-fund-after-market-slump-2026-11-30/</guid>
-      <pubDate>Mon, 30 Nov 2026 02:37:00 +0000</pubDate>
     </item>
     <item>
       <title>India&apos;s Nifty 50 turns positive for 2026 after best month in over six years</title>
@@ -218,22 +146,10 @@
       <pubDate>Mon, 30 Nov 2026 02:25:00 +0000</pubDate>
     </item>
     <item>
-      <title>Dollar set for strongest month since July 2025 with US data, AI trade in focus</title>
-      <link>https://www.reuters.com/world/africa/dollar-hovers-near-20-month-high-ai-rally-hawkish-fed-bets-2026-11-30/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/africa/dollar-hovers-near-20-month-high-ai-rally-hawkish-fed-bets-2026-11-30/</guid>
-      <pubDate>Mon, 30 Nov 2026 01:44:00 +0000</pubDate>
-    </item>
-    <item>
       <title>North Korea&apos;s Kim to make state visit to China as ties deepen, Trump speculation grows</title>
       <link>https://www.reuters.com/world/china/north-koreas-kim-jong-un-visit-china-xis-invitation-2026-11-30/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/china/north-koreas-kim-jong-un-visit-china-xis-invitation-2026-11-30/</guid>
       <pubDate>Mon, 30 Nov 2026 01:22:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>International Criminal Court meets under cloud of US sanctions</title>
-      <link>https://www.reuters.com/world/asia-pacific/international-criminal-court-meets-under-cloud-us-sanctions-2026-11-30/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/asia-pacific/international-criminal-court-meets-under-cloud-us-sanctions-2026-11-30/</guid>
-      <pubDate>Mon, 30 Nov 2026 01:03:00 +0000</pubDate>
     </item>
     <item>
       <title>Stocks set to end rough November on a high note</title>
@@ -260,12 +176,6 @@
       <pubDate>Sun, 29 Nov 2026 23:12:00 +0000</pubDate>
     </item>
     <item>
-      <title>Reaction to Spain&apos;s People&apos;s Party winning the election</title>
-      <link>https://www.reuters.com/world/europe/reaction-spains-peoples-party-winning-election-2026-11-29/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/europe/reaction-spains-peoples-party-winning-election-2026-11-29/</guid>
-      <pubDate>Sun, 29 Nov 2026 22:41:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Europe loses its loudest left-wing leader as Spain&apos;s Sanchez quits</title>
       <link>https://www.reuters.com/world/europe/europe-loses-its-loudest-left-wing-leader-spains-sanchez-defeated-2026-11-29/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/europe/europe-loses-its-loudest-left-wing-leader-spains-sanchez-defeated-2026-11-29/</guid>
@@ -284,46 +194,22 @@
       <pubDate>Sun, 29 Nov 2026 20:46:00 +0000</pubDate>
     </item>
     <item>
-      <title>Israel approves limited International Stabilization Force mission to enter Gaza</title>
-      <link>https://www.reuters.com/world/middle-east/israel-says-it-will-allow-an-initial-pilot-international-stabilization-force-2026-11-29/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/middle-east/israel-says-it-will-allow-an-initial-pilot-international-stabilization-force-2026-11-29/</guid>
-      <pubDate>Sun, 29 Nov 2026 20:24:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Israel&apos;s Eisenkot plays down unity government option after meeting Netanyahu</title>
-      <link>https://www.reuters.com/world/middle-east/israels-eisenkot-downplays-unity-government-option-after-meeting-netanyahu-2026-11-29/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/middle-east/israels-eisenkot-downplays-unity-government-option-after-meeting-netanyahu-2026-11-29/</guid>
-      <pubDate>Sun, 29 Nov 2026 17:26:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>Eurostar services hit by widespread cancellations after incident on Lille-Brussels line</title>
-      <link>https://www.reuters.com/world/eurostar-services-hit-by-widespread-cancellations-after-incident-lille-brussels-2026-11-29/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/eurostar-services-hit-by-widespread-cancellations-after-incident-lille-brussels-2026-11-29/</guid>
-      <pubDate>Sun, 29 Nov 2026 15:35:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Iran&apos;s supreme leader orders intelligence ministry overhaul</title>
-      <link>https://www.reuters.com/world/middle-east/irans-supreme-leader-orders-intelligence-ministry-overhaul-2026-11-29/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/middle-east/irans-supreme-leader-orders-intelligence-ministry-overhaul-2026-11-29/</guid>
-      <pubDate>Sun, 29 Nov 2026 12:22:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Philippines&apos; VP Duterte to testify in her impeachment trial, lawyer says</title>
       <link>https://www.reuters.com/world/asia-pacific/philippines-vp-duterte-testify-her-impeachment-trial-lawyer-says-2026-11-29/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/asia-pacific/philippines-vp-duterte-testify-her-impeachment-trial-lawyer-says-2026-11-29/</guid>
       <pubDate>Sun, 29 Nov 2026 12:01:44 +0000</pubDate>
     </item>
     <item>
+      <title>EXCLUSIVE: Hackers breach US Air Force flagship Cloud One computing platform</title>
+      <link>https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/</guid>
+      <pubDate>Sun, 29 Nov 2026 11:05:54 +0000</pubDate>
+    </item>
+    <item>
       <title>Yemen war can end &apos;tomorrow&apos; if Houthis come to the table, Saudi-led coalition official says</title>
       <link>https://www.reuters.com/world/middle-east/yemen-war-can-end-tomorrow-if-houthis-come-table-saudi-led-coalition-official-2026-11-29/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/middle-east/yemen-war-can-end-tomorrow-if-houthis-come-table-saudi-led-coalition-official-2026-11-29/</guid>
       <pubDate>Sun, 29 Nov 2026 10:43:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Yemen&apos;s Houthis say they attacked Saudi Arabia&apos;s Jeddah port</title>
-      <link>https://www.reuters.com/world/middle-east/houthis-threaten-saudi-red-sea-ports-after-coalition-calls-ras-isa-evacuation-2026-11-29/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/middle-east/houthis-threaten-saudi-red-sea-ports-after-coalition-calls-ras-isa-evacuation-2026-11-29/</guid>
-      <pubDate>Sun, 29 Nov 2026 09:53:00 +0000</pubDate>
     </item>
     <item>
       <title>Myanmar military strikes kill dozens in Rakhine and Kayah states, residents say</title>
@@ -362,22 +248,16 @@
       <pubDate>Sat, 28 Nov 2026 19:30:30 +0000</pubDate>
     </item>
     <item>
-      <title>Australia&apos;s conservatives oust Labor, see off One Nation in Victoria state</title>
-      <link>https://www.reuters.com/world/asia-pacific/conservatives-set-win-government-australias-second-most-populous-state-2026-11-28/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/asia-pacific/conservatives-set-win-government-australias-second-most-populous-state-2026-11-28/</guid>
-      <pubDate>Sat, 28 Nov 2026 14:49:49 +0000</pubDate>
+      <title>Bukele wins fans but few results a month into El Salvador&apos;s deployment to Haiti</title>
+      <link>https://www.reuters.com/world/americas/bukele-wins-fans-few-results-month-into-el-salvadors-deployment-haiti-2026-11-28/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/americas/bukele-wins-fans-few-results-month-into-el-salvadors-deployment-haiti-2026-11-28/</guid>
+      <pubDate>Sat, 28 Nov 2026 11:05:43 +0000</pubDate>
     </item>
     <item>
       <title>Iran&apos;s flogging of singer was warning from anxious hardliners, insiders say</title>
       <link>https://www.reuters.com/world/middle-east/irans-flogging-singer-was-warning-anxious-hardliners-insiders-say-2026-11-28/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/middle-east/irans-flogging-singer-was-warning-anxious-hardliners-insiders-say-2026-11-28/</guid>
-      <pubDate>Sat, 28 Nov 2026 14:32:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>Bukele wins fans but few results a month into El Salvador&apos;s deployment to Haiti</title>
-      <link>https://www.reuters.com/world/americas/bukele-wins-fans-few-results-month-into-el-salvadors-deployment-haiti-2026-11-28/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/americas/bukele-wins-fans-few-results-month-into-el-salvadors-deployment-haiti-2026-11-28/</guid>
-      <pubDate>Sat, 28 Nov 2026 11:05:43 +0000</pubDate>
+      <pubDate>Sat, 28 Nov 2026 07:18:42 +0000</pubDate>
     </item>
     <item>
       <title>UK&apos;s Princess Kate climbs mountains, fights cancer in intimate documentary</title>
@@ -422,6 +302,12 @@
       <pubDate>Fri, 27 Nov 2026 16:08:00 +0000</pubDate>
     </item>
     <item>
+      <title>Mexico weighs the limits of politically popular wage strategy</title>
+      <link>https://www.reuters.com/world/americas/mexico-weighs-limits-politically-popular-wage-strategy-2026-11-27/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/americas/mexico-weighs-limits-politically-popular-wage-strategy-2026-11-27/</guid>
+      <pubDate>Fri, 27 Nov 2026 15:43:34 +0000</pubDate>
+    </item>
+    <item>
       <title>Global markets rally as end of bruising month approaches</title>
       <link>https://www.reuters.com/world/china/global-markets-global-markets-2026-11-27/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/china/global-markets-global-markets-2026-11-27/</guid>
@@ -444,12 +330,6 @@
       <link>https://www.reuters.com/world/china/trump-nato-chief-urge-russia-avoid-actions-that-widen-ukraine-war-2026-11-26/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/china/trump-nato-chief-urge-russia-avoid-actions-that-widen-ukraine-war-2026-11-26/</guid>
       <pubDate>Fri, 27 Nov 2026 11:13:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>EXCLUSIVE: Hackers breach US Air Force flagship Cloud One computing platform</title>
-      <link>https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/</guid>
-      <pubDate>Fri, 27 Nov 2026 11:01:00 +0000</pubDate>
     </item>
     <item>
       <title>Rodrigo Duterte&apos;s ICC trial: What to know</title>
@@ -477,8 +357,8 @@
     </item>
     <item>
       <title>Explainer: Parties to negotiate after no one wins majority in New Zealand election</title>
-      <link>https://news.google.com/rss/articles/CBMivAFBVV95cUxOUWJBaUxjVk96cHhaMmw1MGNNZlR3OWNObmJCdVd3b2haTmlNY0F1ejBsaERXQnVXSGdVbTNSbTlvRG0yZnk5SF9hNUEwQl9ULXJ5U1kxSE9PUEQxZTZvYUJKajNacndrcnkzSEdaSW5OTWJaV1BWQjNVT2d5MF80NDZYeVZVQkc0NE1VUVZ6OVAzNzFtaG9sRzF1alUxTjMxYmhQVHB0UmRaeXZ3T3FuNS1KMVN0UGRWZFJLeA?oc=5</link>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMivAFBVV95cUxOUWJBaUxjVk96cHhaMmw1MGNNZlR3OWNObmJCdVd3b2haTmlNY0F1ejBsaERXQnVXSGdVbTNSbTlvRG0yZnk5SF9hNUEwQl9ULXJ5U1kxSE9PUEQxZTZvYUJKajNacndrcnkzSEdaSW5OTWJaV1BWQjNVT2d5MF80NDZYeVZVQkc0NE1VUVZ6OVAzNzFtaG9sRzF1alUxTjMxYmhQVHB0UmRaeXZ3T3FuNS1KMVN0UGRWZFJLeA?oc=5</guid>
+      <link>https://www.reuters.com/world/asia-pacific/parties-negotiate-after-no-one-wins-majority-new-zealand-election-2026-11-27/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/asia-pacific/parties-negotiate-after-no-one-wins-majority-new-zealand-election-2026-11-27/</guid>
       <pubDate>Fri, 27 Nov 2026 04:52:00 +0000</pubDate>
     </item>
     <item>
@@ -513,8 +393,8 @@
     </item>
     <item>
       <title>Final New Zealand election vote count to confirm parliament make up</title>
-      <link>https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcFJqbEVQNWVCSWlBVEdnUXJlWHgwV3pmUjRGZ254NjNIcGgtSHU0NkVsemlWUnFjZWlJa3BLY01sTDN3djdCS0ZYU2dvcGV0U0I5NUh4MDV2NU5ya0V1WS1BUkJRSGRtNnIxUlRqc3ZFOXBycWJITFh5cnB3WEtsa1B1REFtMDlkMmFYdlBLTEFKSjNvWGZ4SmtEMl9RMzRNbFdCS25kbHF4eVhGeGs5OW1Rb2FGcUhWcVJV?oc=5</link>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcFJqbEVQNWVCSWlBVEdnUXJlWHgwV3pmUjRGZ254NjNIcGgtSHU0NkVsemlWUnFjZWlJa3BLY01sTDN3djdCS0ZYU2dvcGV0U0I5NUh4MDV2NU5ya0V1WS1BUkJRSGRtNnIxUlRqc3ZFOXBycWJITFh5cnB3WEtsa1B1REFtMDlkMmFYdlBLTEFKSjNvWGZ4SmtEMl9RMzRNbFdCS25kbHF4eVhGeGs5OW1Rb2FGcUhWcVJV?oc=5</guid>
+      <link>https://www.reuters.com/world/asia-pacific/final-new-zealand-election-vote-count-confirm-parliament-make-up-2026-11-26/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/asia-pacific/final-new-zealand-election-vote-count-confirm-parliament-make-up-2026-11-26/</guid>
       <pubDate>Thu, 26 Nov 2026 22:34:34 +0000</pubDate>
     </item>
     <item>
@@ -542,10 +422,22 @@
       <pubDate>Thu, 26 Nov 2026 11:10:56 +0000</pubDate>
     </item>
     <item>
+      <title>One year after Hong Kong fire, survivors mourn losses and question accountability</title>
+      <link>https://www.reuters.com/world/china/one-year-after-hong-kong-fire-survivors-mourn-losses-question-accountability-2026-11-25/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/china/one-year-after-hong-kong-fire-survivors-mourn-losses-question-accountability-2026-11-25/</guid>
+      <pubDate>Thu, 26 Nov 2026 08:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Morning Bid: Hey, it could have been worse</title>
       <link>https://www.reuters.com/world/china/global-markets-view-europe-2026-11-26/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/china/global-markets-view-europe-2026-11-26/</guid>
       <pubDate>Thu, 26 Nov 2026 05:37:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>China Southern orders 50 jets in Boeing&apos;s biggest China deal in nearly a decade</title>
+      <link>https://www.reuters.com/world/asia-pacific/china-southern-airlines-unit-buy-50-boeing-737-8-aircraft-2026-11-24/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/asia-pacific/china-southern-airlines-unit-buy-50-boeing-737-8-aircraft-2026-11-24/</guid>
+      <pubDate>Thu, 26 Nov 2026 04:56:46 +0000</pubDate>
     </item>
     <item>
       <title>Australia&apos;s Flight Centre probes data breach in third-party system</title>
@@ -560,6 +452,12 @@
       <pubDate>Wed, 25 Nov 2026 22:57:44 +0000</pubDate>
     </item>
     <item>
+      <title>Barrick International CEO meets Mali PM in first visit since standoff</title>
+      <link>https://www.reuters.com/world/africa/barrick-international-ceo-meets-mali-pm-first-visit-since-standoff-2026-11-25/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/africa/barrick-international-ceo-meets-mali-pm-first-visit-since-standoff-2026-11-25/</guid>
+      <pubDate>Wed, 25 Nov 2026 22:02:42 +0000</pubDate>
+    </item>
+    <item>
       <title>North Korea&apos;s Kim urges wider tactical nuclear weapons deployment on facility tour, KCNA says</title>
       <link>https://www.reuters.com/world/asia-pacific/north-koreas-kim-visits-nuclear-facilities-calls-wider-tactical-nuclear-weapons-2026-11-25/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/asia-pacific/north-koreas-kim-visits-nuclear-facilities-calls-wider-tactical-nuclear-weapons-2026-11-25/</guid>
@@ -572,22 +470,124 @@
       <pubDate>Wed, 25 Nov 2026 19:58:10 +0000</pubDate>
     </item>
     <item>
+      <title>Belgian court orders electronic monitoring for Canadian NATO intern in espionage case</title>
+      <link>https://www.reuters.com/world/china/belgian-court-orders-electronic-monitoring-canadian-nato-intern-espionage-case-2026-11-25/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/china/belgian-court-orders-electronic-monitoring-canadian-nato-intern-espionage-case-2026-11-25/</guid>
+      <pubDate>Wed, 25 Nov 2026 19:21:35 +0000</pubDate>
+    </item>
+    <item>
       <title>Salvadoran migrant Kilmar Abrego Garcia lands in Spain after US departure deal</title>
       <link>https://www.reuters.com/world/americas/salvadoran-migrant-kilmar-abrego-garcia-lands-spain-after-us-departure-deal-2026-11-25/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/americas/salvadoran-migrant-kilmar-abrego-garcia-lands-spain-after-us-departure-deal-2026-11-25/</guid>
       <pubDate>Wed, 25 Nov 2026 19:12:55 +0000</pubDate>
     </item>
     <item>
-      <title>US stocks slide as Nvidia rally fizzles out, dollar falls</title>
-      <link>https://news.google.com/rss/articles/CBMigwFBVV95cUxPVGQ3cVhHXzJBLXEybDVWX21xeWcxbUVEOHA1ZV9IU0lacEM2a3dKbmFLSGk2Y1MwLXk0OVFzWV8yT1JNQ3FnX3hWNGxidEZvbDZwTl8tdjNoUDV6MU45ZnJSa3lSMnZJNXdwWk5VRUFOYzJlTk11TmZaS1hocXhPVUE4bw?oc=5</link>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMigwFBVV95cUxPVGQ3cVhHXzJBLXEybDVWX21xeWcxbUVEOHA1ZV9IU0lacEM2a3dKbmFLSGk2Y1MwLXk0OVFzWV8yT1JNQ3FnX3hWNGxidEZvbDZwTl8tdjNoUDV6MU45ZnJSa3lSMnZJNXdwWk5VRUFOYzJlTk11TmZaS1hocXhPVUE4bw?oc=5</guid>
-      <pubDate>Tue, 24 Nov 2026 23:33:16 +0000</pubDate>
+      <title>Colombian security forces rescue hostages in supermarket siege</title>
+      <link>https://www.reuters.com/world/americas/colombias-cartagena-airport-briefly-suspends-landings-due-security-incident-2026-11-24/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/americas/colombias-cartagena-airport-briefly-suspends-landings-due-security-incident-2026-11-24/</guid>
+      <pubDate>Wed, 25 Nov 2026 18:18:38 +0000</pubDate>
     </item>
     <item>
-      <title>UK warns of Russian sabotage threat to companies that supply Ukraine</title>
-      <link>https://www.reuters.com/world/uk-warns-russian-sabotage-threat-companies-that-supply-ukraine-2026-11-24/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/uk-warns-russian-sabotage-threat-companies-that-supply-ukraine-2026-11-24/</guid>
-      <pubDate>Tue, 24 Nov 2026 21:32:51 +0000</pubDate>
+      <title>South African leader wins reprieve in impeachment threat over cash in sofa</title>
+      <link>https://www.reuters.com/world/africa/south-africas-ramaphosa-wins-court-case-overturn-farmgate-panel-report-2026-11-25/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/africa/south-africas-ramaphosa-wins-court-case-overturn-farmgate-panel-report-2026-11-25/</guid>
+      <pubDate>Wed, 25 Nov 2026 17:20:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ex-England soccer player Sterling spared immediate jail sentence for dangerous driving</title>
+      <link>https://www.reuters.com/world/uk/ex-england-soccer-player-sterling-spared-immediate-jail-sentence-dangerous-2026-11-25/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/uk/ex-england-soccer-player-sterling-spared-immediate-jail-sentence-dangerous-2026-11-25/</guid>
+      <pubDate>Wed, 25 Nov 2026 15:42:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>Russian government official warns of Ukrainian drone attacks on utility infrastructure this winter</title>
+      <link>https://www.reuters.com/world/russian-government-official-warns-ukrainian-drone-attacks-utility-infrastructure-2026-11-25/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/russian-government-official-warns-ukrainian-drone-attacks-utility-infrastructure-2026-11-25/</guid>
+      <pubDate>Wed, 25 Nov 2026 15:21:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>Two in court charged with breaking into Prince William&apos;s country home and stealing cufflinks</title>
+      <link>https://www.reuters.com/world/uk/two-charged-with-burglary-after-break-in-country-home-prince-william-wife-kate-2026-11-25/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/uk/two-charged-with-burglary-after-break-in-country-home-prince-william-wife-kate-2026-11-25/</guid>
+      <pubDate>Wed, 25 Nov 2026 14:25:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>German economic rebound loses steam in third quarter, data shows</title>
+      <link>https://www.reuters.com/world/europe/german-economy-grows-by-01-q3-stats-office-says-2026-11-25/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/europe/german-economy-grows-by-01-q3-stats-office-says-2026-11-25/</guid>
+      <pubDate>Wed, 25 Nov 2026 11:22:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>Kremlin rejects ex-UK PM Johnson&apos;s call for a token Western force in Ukraine as unacceptable</title>
+      <link>https://www.reuters.com/world/europe/kremlin-rejects-ex-uk-pm-johnsons-call-token-western-force-ukraine-unacceptable-2026-11-25/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/europe/kremlin-rejects-ex-uk-pm-johnsons-call-token-western-force-ukraine-unacceptable-2026-11-25/</guid>
+      <pubDate>Wed, 25 Nov 2026 10:51:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>Iran says ships hit mines in Hormuz, warns vessels to coordinate passage</title>
+      <link>https://www.reuters.com/world/iran-says-ships-hit-mines-hormuz-warns-vessels-coordinate-passage-2026-11-25/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/iran-says-ships-hit-mines-hormuz-warns-vessels-coordinate-passage-2026-11-25/</guid>
+      <pubDate>Wed, 25 Nov 2026 10:11:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>Iran says it is prepared to withstand US blockade, seeks to curb price rises</title>
+      <link>https://www.reuters.com/world/middle-east/iran-says-it-is-prepared-withstand-us-blockade-seeks-curb-price-rises-2026-11-25/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/middle-east/iran-says-it-is-prepared-withstand-us-blockade-seeks-curb-price-rises-2026-11-25/</guid>
+      <pubDate>Wed, 25 Nov 2026 08:29:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>African insurgents take war to the skies with off-the-shelf drones</title>
+      <link>https://www.reuters.com/world/africa/african-insurgents-take-war-skies-with-off-the-shelf-drones-2026-11-25/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/africa/african-insurgents-take-war-skies-with-off-the-shelf-drones-2026-11-25/</guid>
+      <pubDate>Wed, 25 Nov 2026 06:17:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>World stocks tumble as Trump tariffs rattle markets, AI rally fades</title>
+      <link>https://www.reuters.com/world/china/global-markets-global-markets-2026-11-25/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/china/global-markets-global-markets-2026-11-25/</guid>
+      <pubDate>Wed, 25 Nov 2026 01:53:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>Trump administration pauses joint military operations with Ecuador, NYT says</title>
+      <link>https://www.reuters.com/world/americas/trump-administration-pauses-joint-military-operations-with-ecuador-nyt-says-2026-11-25/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/americas/trump-administration-pauses-joint-military-operations-with-ecuador-nyt-says-2026-11-25/</guid>
+      <pubDate>Wed, 25 Nov 2026 01:02:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Thomas Markle charged in US on second count of possessing child sexual abuse material</title>
+      <link>https://www.reuters.com/world/us/thomas-markle-indicted-us-two-counts-possessing-child-sexual-abuse-material-2026-11-24/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/us/thomas-markle-indicted-us-two-counts-possessing-child-sexual-abuse-material-2026-11-24/</guid>
+      <pubDate>Tue, 24 Nov 2026 23:20:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Schumer accuses Nvidia CEO of violating US export control law</title>
+      <link>https://www.reuters.com/world/china/schumer-accuses-nvidia-ceo-violating-us-export-control-law-2026-11-24/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/china/schumer-accuses-nvidia-ceo-violating-us-export-control-law-2026-11-24/</guid>
+      <pubDate>Tue, 24 Nov 2026 23:01:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>Huang&apos;s return to Nvidia brings open-weight AI debate to forefront in Washington</title>
+      <link>https://www.reuters.com/world/china/huangs-return-nvidia-brings-open-weight-ai-debate-forefront-washington-2026-11-24/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/china/huangs-return-nvidia-brings-open-weight-ai-debate-forefront-washington-2026-11-24/</guid>
+      <pubDate>Tue, 24 Nov 2026 22:36:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>Swedish parliament to vote on Moderates leader Kristersson to remain prime minister</title>
+      <link>https://www.reuters.com/world/swedish-parliament-vote-moderates-leader-kristersson-remain-prime-minister-2026-11-24/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/swedish-parliament-vote-moderates-leader-kristersson-remain-prime-minister-2026-11-24/</guid>
+      <pubDate>Tue, 24 Nov 2026 16:03:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>Venezuela reveals $237.5 billion debt pile in key step towards restructuring</title>
+      <link>https://www.reuters.com/world/americas/venezuela-unveils-long-awaited-economic-framework-puts-debt-2375-billion-2026-11-24/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/americas/venezuela-unveils-long-awaited-economic-framework-puts-debt-2375-billion-2026-11-24/</guid>
+      <pubDate>Tue, 24 Nov 2026 14:43:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Maersk orders 12 ultra-large container ships</title>
+      <link>https://www.reuters.com/world/china/maersk-orders-12-ultra-large-container-ships-2026-11-24/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/china/maersk-orders-12-ultra-large-container-ships-2026-11-24/</guid>
+      <pubDate>Tue, 24 Nov 2026 11:42:09 +0000</pubDate>
     </item>
     <item>
       <title>Latvian president sees possible &apos;tipping point&apos; in Ukraine war next year</title>
@@ -596,16 +596,16 @@
       <pubDate>Tue, 24 Nov 2026 11:14:29 +0000</pubDate>
     </item>
     <item>
-      <title>Pope Francis had visions of the Devil and Hell, diaries reveal</title>
-      <link>https://www.reuters.com/world/pope-francis-had-visions-devil-hell-diaries-reveal-2026-11-24/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/pope-francis-had-visions-devil-hell-diaries-reveal-2026-11-24/</guid>
-      <pubDate>Tue, 24 Nov 2026 06:02:00 +0000</pubDate>
+      <title>Hungary, Ukraine make &apos;fresh start&apos; as Magyar visit kickstarts trade talks</title>
+      <link>https://www.reuters.com/world/hungarian-prime-minister-set-meet-zelenskiy-western-ukraine-tuesday-2026-11-24/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/hungarian-prime-minister-set-meet-zelenskiy-western-ukraine-tuesday-2026-11-24/</guid>
+      <pubDate>Tue, 24 Nov 2026 10:15:00 +0000</pubDate>
     </item>
     <item>
-      <title>Wall Street soars on Huang&apos;s return to Nvidia, Treasury yields rise</title>
-      <link>https://www.reuters.com/world/china/global-markets-global-markets-2026-11-22/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/china/global-markets-global-markets-2026-11-22/</guid>
-      <pubDate>Mon, 23 Nov 2026 22:05:14 +0000</pubDate>
+      <title>EXCLUSIVE: Sheikh Hasina seeks to return to Bangladesh on December 16 on state carrier</title>
+      <link>https://www.reuters.com/world/asia-pacific/sheikh-hasina-seeks-return-bangladesh-december-16-state-carrier-2026-11-24/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/asia-pacific/sheikh-hasina-seeks-return-bangladesh-december-16-state-carrier-2026-11-24/</guid>
+      <pubDate>Tue, 24 Nov 2026 08:52:41 +0000</pubDate>
     </item>
   </channel>
 </rss>

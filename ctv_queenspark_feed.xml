@@ -5,13 +5,20 @@
     <link>https://www.ctvnews.ca/toronto/politics/queens-park/</link>
     <description>Queen's Park coverage from CTV News Toronto.</description>
     <language>en-ca</language>
-    <lastBuildDate>Mon, 30 Nov 2026 20:48:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 22:40:19 +0000</lastBuildDate>
     <atom:link href="https://www.ctvnews.ca/toronto/politics/queens-park/" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Career college lays off dozens of staff amid OSAP pause, CEO says</title>
+      <link>https://www.ctvnews.ca/toronto/article/career-college-lays-off-dozens-of-staff-amid-osap-pause-ceo-says/</link>
+      <guid isPermaLink="true">https://www.ctvnews.ca/toronto/article/career-college-lays-off-dozens-of-staff-amid-osap-pause-ceo-says/</guid>
+      <description></description>
+      <pubDate>Mon, 30 Nov 2026 21:01:32 +0000</pubDate>
+    </item>
     <item>
       <title>Ontario reversing course on requiring employers to pay for workers’ uniforms</title>
       <link>https://www.ctvnews.ca/toronto/politics/queens-park/article/ontario-reversing-course-on-requiring-employers-to-pay-for-workers-uniforms/</link>
       <guid isPermaLink="true">https://www.ctvnews.ca/toronto/politics/queens-park/article/ontario-reversing-course-on-requiring-employers-to-pay-for-workers-uniforms/</guid>
-      <description></description>
+      <description>Ontario is reversing course on a policy that would have forced employers to pay for their workers’ uniforms, citing concerns from the restaurant industry over the proposed changes.</description>
       <pubDate>Mon, 30 Nov 2026 18:41:58 +0000</pubDate>
     </item>
     <item>
@@ -104,13 +111,6 @@
       <guid isPermaLink="true">https://www.ctvnews.ca/toronto/politics/toronto-city-hall/article/ford-backs-chows-use-of-strong-mayor-powers-to-replace-torontos-city-manager/</guid>
       <description>Toronto Mayor Olivia Chow is getting a vote of confidence from Premier Doug Ford following a surprise decision to use strong mayor powers to replace the city manager.</description>
       <pubDate>Wed, 25 Nov 2026 16:30:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>Non-profits fear housing halt as Ontario bill targets tax exemption</title>
-      <link>https://www.ctvnews.ca/london/article/non-profits-fear-housing-halt-as-ontario-bill-targets-tax-exemption/</link>
-      <guid isPermaLink="true">https://www.ctvnews.ca/london/article/non-profits-fear-housing-halt-as-ontario-bill-targets-tax-exemption/</guid>
-      <description>A legislative proposal introduced by the Ontario government as part of its Fall Economic Update is sparking alarm among non-profit housing agencies across the province.</description>
-      <pubDate>Tue, 24 Nov 2026 02:10:06 +0000</pubDate>
     </item>
   </channel>
 </rss>
