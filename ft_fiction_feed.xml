@@ -5,8 +5,15 @@
     <link>https://www.ft.com/fiction</link>
     <description>Fiction reviews and articles from the Financial Times.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 30 Nov 2026 23:22:07 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 05:22:54 +0000</lastBuildDate>
     <atom:link href="https://www.ft.com/fiction" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The Man Who Read Books — solace amid the rubble of Gaza</title>
+      <link>https://www.ft.com/content/0430cfb7-bdab-4075-98c9-e0e0490c15aa</link>
+      <guid isPermaLink="true">https://www.ft.com/content/0430cfb7-bdab-4075-98c9-e0e0490c15aa</guid>
+      <description>Rachid Benzine’s novel poignantly evokes the consolation of stories in the words and pictures of a photographer and a local bookseller</description>
+      <pubDate>Tue, 01 Dec 2026 17:00:04 +0000</pubDate>
+    </item>
     <item>
       <title>Jo Nesbø on rock-star form — and other gripping new crime stories</title>
       <link>https://www.ft.com/content/dc1f718d-dffb-40f1-b577-2fcbfdf40adf</link>
@@ -174,13 +181,6 @@
       <guid isPermaLink="true">https://www.ft.com/content/7df6f936-b7c5-4ea3-9b9b-81c33706d945</guid>
       <description>Alternative histories aren’t always written by the victors</description>
       <pubDate>Wed, 28 Oct 2026 12:50:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>Virtue and Rosalind — Anne Serre’s reflections in a hall of mirrors</title>
-      <link>https://www.ft.com/content/07b1e5e2-a071-4f88-8773-1ccc311409ac</link>
-      <guid isPermaLink="true">https://www.ft.com/content/07b1e5e2-a071-4f88-8773-1ccc311409ac</guid>
-      <description>An innovative, multi-faceted novel suffused with mystery and strange beauty</description>
-      <pubDate>Wed, 28 Oct 2026 05:00:06 +0000</pubDate>
     </item>
   </channel>
 </rss>

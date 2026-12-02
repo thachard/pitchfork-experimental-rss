@@ -5,7 +5,7 @@
     <link>https://lareviewofbooks.org/articles/reviews/</link>
     <description>Book reviews from the Los Angeles Review of Books.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 23:23:56 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 05:24:17 +0000</lastBuildDate>
     <atom:link href="https://lareviewofbooks.org/articles/reviews/" rel="self" type="application/rss+xml"/>
     <item>
       <title>Murky Effects</title>
@@ -13,6 +13,13 @@
       <guid isPermaLink="true">https://lareviewofbooks.org/article/gwendoline-riley-palm-house-friendship-london-novel-review/</guid>
       <description>A novel of desire and domestic disorder amid a disintegrating literary establishment.</description>
       <pubDate>Mon, 18 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Living with Death</title>
+      <link>https://lareviewofbooks.org/article/undead-memoir-my-suicide-madeline-vosch-death-stigma/</link>
+      <guid isPermaLink="true">https://lareviewofbooks.org/article/undead-memoir-my-suicide-madeline-vosch-death-stigma/</guid>
+      <description>Madeline Vosch’s memoir does not detail her descent into hell to warn others away from her path; rather, it offers company along the way.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Ten Thousand Figures and Thousand Pictures</title>
@@ -36,18 +43,18 @@
       <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Competing Visions of Life</title>
-      <link>https://lareviewofbooks.org/article/on-future-species-adrian-woolfson-alive-melanie-challenger/</link>
-      <guid isPermaLink="true">https://lareviewofbooks.org/article/on-future-species-adrian-woolfson-alive-melanie-challenger/</guid>
-      <description>Two new books by major biological theorists show how little we agree on the nature of life.</description>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>California Sons: Miriam Pawel’s “The Browns of California”</title>
       <link>https://lareviewofbooks.org/article/california-sons-miriam-pawels-the-browns-of-california/</link>
       <guid isPermaLink="true">https://lareviewofbooks.org/article/california-sons-miriam-pawels-the-browns-of-california/</guid>
       <description>Jake Wertz reviews “The Browns of California,” a four-generation biography of the Brown family and a portrait of the state they shaped.</description>
       <pubDate>Wed, 17 Oct 2018 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Competing Visions of Life</title>
+      <link>https://lareviewofbooks.org/article/on-future-species-adrian-woolfson-alive-melanie-challenger/</link>
+      <guid isPermaLink="true">https://lareviewofbooks.org/article/on-future-species-adrian-woolfson-alive-melanie-challenger/</guid>
+      <description>Two new books by major biological theorists show how little we agree on the nature of life.</description>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>You Will Just Have to Make Do with the Rest of Your Life</title>
@@ -96,13 +103,6 @@
       <link>https://lareviewofbooks.org/article/no-one-talks-war-ukraine-russia-nina-kossman/</link>
       <guid isPermaLink="true">https://lareviewofbooks.org/article/no-one-talks-war-ukraine-russia-nina-kossman/</guid>
       <description>Russian American author Nina Kossman offers a complex and thoughtful travelogue through a war-ravaged country.</description>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Whimsical, Innovative Relationality</title>
-      <link>https://lareviewofbooks.org/article/yoko-tawada-climate-scattered-over-earth-archipelago-sun/</link>
-      <guid isPermaLink="true">https://lareviewofbooks.org/article/yoko-tawada-climate-scattered-over-earth-archipelago-sun/</guid>
-      <description>Yoko Tawada’s absurdist trilogy explores radical new modes of belonging beyond borders and biology.</description>
       <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
