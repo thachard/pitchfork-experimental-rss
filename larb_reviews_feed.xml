@@ -5,7 +5,7 @@
     <link>https://lareviewofbooks.org/articles/reviews/</link>
     <description>Book reviews from the Los Angeles Review of Books.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 08:01:53 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 09:49:32 +0000</lastBuildDate>
     <atom:link href="https://lareviewofbooks.org/articles/reviews/" rel="self" type="application/rss+xml"/>
     <item>
       <title>Murky Effects</title>
@@ -13,6 +13,13 @@
       <guid isPermaLink="true">https://lareviewofbooks.org/article/gwendoline-riley-palm-house-friendship-london-novel-review/</guid>
       <description>A novel of desire and domestic disorder amid a disintegrating literary establishment.</description>
       <pubDate>Mon, 18 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Gigantic Wheel of History</title>
+      <link>https://lareviewofbooks.org/article/love-revolution-unfinished-novel-aleksandr-solzhenitsyn-soviet-union/</link>
+      <guid isPermaLink="true">https://lareviewofbooks.org/article/love-revolution-unfinished-novel-aleksandr-solzhenitsyn-soviet-union/</guid>
+      <description>An early unfinished work shows flashes of the moral complexity that characterizes Aleksandr Solzhenitsyn’s mature writings.</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Living with Death</title>
@@ -36,18 +43,18 @@
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>The Musk Who Could Have Worked Miracles</title>
-      <link>https://lareviewofbooks.org/article/elon-musk-alex-gibney-documentary-tesla-moral-intelligence/</link>
-      <guid isPermaLink="true">https://lareviewofbooks.org/article/elon-musk-alex-gibney-documentary-tesla-moral-intelligence/</guid>
-      <description>Alex Gibney’s new documentary on Elon Musk shows the danger of technological advance without corresponding evolution in moral intelligence.</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>California Sons: Miriam Pawel’s “The Browns of California”</title>
       <link>https://lareviewofbooks.org/article/california-sons-miriam-pawels-the-browns-of-california/</link>
       <guid isPermaLink="true">https://lareviewofbooks.org/article/california-sons-miriam-pawels-the-browns-of-california/</guid>
       <description>Jake Wertz reviews “The Browns of California,” a four-generation biography of the Brown family and a portrait of the state they shaped.</description>
       <pubDate>Wed, 17 Oct 2018 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Musk Who Could Have Worked Miracles</title>
+      <link>https://lareviewofbooks.org/article/elon-musk-alex-gibney-documentary-tesla-moral-intelligence/</link>
+      <guid isPermaLink="true">https://lareviewofbooks.org/article/elon-musk-alex-gibney-documentary-tesla-moral-intelligence/</guid>
+      <description>Alex Gibney’s new documentary on Elon Musk shows the danger of technological advance without corresponding evolution in moral intelligence.</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Competing Visions of Life</title>
@@ -97,13 +104,6 @@
       <guid isPermaLink="true">https://lareviewofbooks.org/article/calculation-volume-book-five-solvej-balle-time-loop/</guid>
       <description>Solvej Balle’s series is about having the room and the time to really think.</description>
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Each Time Has Its Own Misfortune</title>
-      <link>https://lareviewofbooks.org/article/no-one-talks-war-ukraine-russia-nina-kossman/</link>
-      <guid isPermaLink="true">https://lareviewofbooks.org/article/no-one-talks-war-ukraine-russia-nina-kossman/</guid>
-      <description>Russian American author Nina Kossman offers a complex and thoughtful travelogue through a war-ravaged country.</description>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
