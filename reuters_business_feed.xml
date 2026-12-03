@@ -5,7 +5,7 @@
     <link>https://www.reuters.com/business/</link>
     <description>Reuters Business news.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 11:47:16 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 12:38:58 +0000</lastBuildDate>
     <atom:link href="https://www.reuters.com/business/" rel="self" type="application/rss+xml"/>
     <item>
       <title>Russia expands its answer to Elon Musk&apos;s Starlink with new satellite launch</title>
@@ -38,6 +38,12 @@
       <pubDate>Thu, 03 Dec 2026 02:17:00 +0000</pubDate>
     </item>
     <item>
+      <title>Oil falls as investors weigh mounting supply against Gulf shipping attacks</title>
+      <link>https://www.reuters.com/business/energy/oil-rises-third-day-gulf-shipping-attacks-increase-supply-worries-2026-12-03/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/energy/oil-rises-third-day-gulf-shipping-attacks-increase-supply-worries-2026-12-03/</guid>
+      <pubDate>Thu, 03 Dec 2026 02:13:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Tesla scraps AI4.5 chip over memory bandwidth issues, The Information reports</title>
       <link>https://www.reuters.com/business/autos-transportation/tesla-scraps-ai45-chip-over-memory-bandwidth-issues-information-reports-2026-12-03/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/autos-transportation/tesla-scraps-ai45-chip-over-memory-bandwidth-issues-information-reports-2026-12-03/</guid>
@@ -54,12 +60,6 @@
       <link>https://www.reuters.com/business/retail-consumer/american-eagles-denim-weakness-clouds-holiday-forecast-shares-slide-10-2026-12-02/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/retail-consumer/american-eagles-denim-weakness-clouds-holiday-forecast-shares-slide-10-2026-12-02/</guid>
       <pubDate>Wed, 02 Dec 2026 23:37:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>Chevron to shift 2027 upstream spending outside US to pursue international growth</title>
-      <link>https://www.reuters.com/business/energy/chevron-shift-2027-upstream-spending-outside-us-pursue-international-growth-2026-12-02/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/energy/chevron-shift-2027-upstream-spending-outside-us-pursue-international-growth-2026-12-02/</guid>
-      <pubDate>Wed, 02 Dec 2026 23:01:37 +0000</pubDate>
     </item>
     <item>
       <title>Kraft Heinz CEO defends packaged food as White House weighs ultra-processed foods definition</title>
@@ -105,8 +105,8 @@
     </item>
     <item>
       <title>Twitch CEO Dan Clancy to step down after nearly four years in top role</title>
-      <link>https://www.reuters.com/business/media-telecom/twitch-ceo-dan-clancy-step-down-after-nearly-four-years-top-role-2026-12-02/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/media-telecom/twitch-ceo-dan-clancy-step-down-after-nearly-four-years-top-role-2026-12-02/</guid>
+      <link>https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbnpjUGF5SWNBLTM2bF9QbE5ObVpQNmJPYXBudGJZV0FsaU5IT0VERHl0NERVMkU1M1NnUFJlVEdEWlpKYUhkNVZEU1gxUVBIMlNGN0J2V0RvUG9nWldRT1hfSTEzcXd2ZUphMlRXRlA2ejU4ZGdnNDdQQXNPbGJBZXNkRmVSWnk1QS1KSXRBclJ4SUdrZEVLNTlGenZQc2R5ajNnZVB6SDNSeWVFcDNlNEUyZkFRTFg1RV9DR3NjRjc?oc=5</link>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbnpjUGF5SWNBLTM2bF9QbE5ObVpQNmJPYXBudGJZV0FsaU5IT0VERHl0NERVMkU1M1NnUFJlVEdEWlpKYUhkNVZEU1gxUVBIMlNGN0J2V0RvUG9nWldRT1hfSTEzcXd2ZUphMlRXRlA2ejU4ZGdnNDdQQXNPbGJBZXNkRmVSWnk1QS1KSXRBclJ4SUdrZEVLNTlGenZQc2R5ajNnZVB6SDNSeWVFcDNlNEUyZkFRTFg1RV9DR3NjRjc?oc=5</guid>
       <pubDate>Wed, 02 Dec 2026 19:49:52 +0000</pubDate>
     </item>
     <item>
@@ -165,8 +165,8 @@
     </item>
     <item>
       <title>Canadian dollar seen rebounding as fiscal spending boosts growth outlook</title>
-      <link>https://www.reuters.com/business/canadian-dollar-seen-rebounding-fiscal-spending-boosts-growth-outlook-2026-12-02/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/canadian-dollar-seen-rebounding-fiscal-spending-boosts-growth-outlook-2026-12-02/</guid>
+      <link>https://news.google.com/rss/articles/CBMitAFBVV95cUxPQmJoZlFmOC1nNmI2NTJJSFQ1S1JQcFZHS0hMRWpmbWJWdXJSQVVHLWxCX0hmRzZQZ3NFaXRBMjdoSEExSUl0VDRnbW1VQWlDWWhOU0VRSWRpVUhPX0NjNUJ6WThMNkloblAyUlpwMmZZNWFycGFRcXRJMUJlYVRJX0VxZEROZDUwaXhkMDZhdzJQUV9NNHNnVnMwNTE4S0k1aXRmN00yRDY2SHdZQjA2alR5eGs?oc=5</link>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMitAFBVV95cUxPQmJoZlFmOC1nNmI2NTJJSFQ1S1JQcFZHS0hMRWpmbWJWdXJSQVVHLWxCX0hmRzZQZ3NFaXRBMjdoSEExSUl0VDRnbW1VQWlDWWhOU0VRSWRpVUhPX0NjNUJ6WThMNkloblAyUlpwMmZZNWFycGFRcXRJMUJlYVRJX0VxZEROZDUwaXhkMDZhdzJQUV9NNHNnVnMwNTE4S0k1aXRmN00yRDY2SHdZQjA2alR5eGs?oc=5</guid>
       <pubDate>Wed, 02 Dec 2026 14:09:06 +0000</pubDate>
     </item>
     <item>
@@ -243,8 +243,8 @@
     </item>
     <item>
       <title>Selling AI chips did not constrain Google in AI race, infrastructure chief says</title>
-      <link>https://news.google.com/rss/articles/CBMivAFBVV95cUxQbENhbFlRdjhUOVVVbVBucFZLa0tndVYwZWpMSFVlZjNWMXU4bmZHZW45eVpzY2x5d3h1aEM4UzlvdlF3LS1IMmZldE5DTDdYN2lZdmktMVhHcG54ZU83UkdFOFNoVE5FUHdqeFVqRlEwOVZzb3RSN05OVExFaEt3SlA5Wm96ZTh2U0FlZmxvZjBoQmtZWmJ0Y1ZOQ2hRZ0pNUFNWRlM5WVdDckh4ZGc0bnRtVUtIVVlRNHgxVw?oc=5</link>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMivAFBVV95cUxQbENhbFlRdjhUOVVVbVBucFZLa0tndVYwZWpMSFVlZjNWMXU4bmZHZW45eVpzY2x5d3h1aEM4UzlvdlF3LS1IMmZldE5DTDdYN2lZdmktMVhHcG54ZU83UkdFOFNoVE5FUHdqeFVqRlEwOVZzb3RSN05OVExFaEt3SlA5Wm96ZTh2U0FlZmxvZjBoQmtZWmJ0Y1ZOQ2hRZ0pNUFNWRlM5WVdDckh4ZGc0bnRtVUtIVVlRNHgxVw?oc=5</guid>
+      <link>https://www.reuters.com/business/selling-ai-chips-did-not-constrain-google-ai-race-infrastructure-chief-says-2026-12-02/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/selling-ai-chips-did-not-constrain-google-ai-race-infrastructure-chief-says-2026-12-02/</guid>
       <pubDate>Wed, 02 Dec 2026 00:46:00 +0000</pubDate>
     </item>
     <item>
@@ -303,8 +303,8 @@
     </item>
     <item>
       <title>Reaction to the death of British actor Michael Caine</title>
-      <link>https://news.google.com/rss/articles/CBMiowFBVV95cUxQa3JQbXVqMFY1eXVuX1lXdXc0Tzl3NTA2eGpXY2tXU3dqZ3RaaXo0WUlsU01hWDk0TzFYN1lsS0tZZ3lIaXpCQV9jYktrdV9iRjJHejRxNzdUUHpvVm5OQzBzSGxrR1RLNl94SGI5ckc0MDhhQ0ppVEJOaTBIUVVodnd5TWVaeEcyZmloYjNTMExmaW9UUmFmOG1jYnc2dkVDeF9Z?oc=5</link>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiowFBVV95cUxQa3JQbXVqMFY1eXVuX1lXdXc0Tzl3NTA2eGpXY2tXU3dqZ3RaaXo0WUlsU01hWDk0TzFYN1lsS0tZZ3lIaXpCQV9jYktrdV9iRjJHejRxNzdUUHpvVm5OQzBzSGxrR1RLNl94SGI5ckc0MDhhQ0ppVEJOaTBIUVVodnd5TWVaeEcyZmloYjNTMExmaW9UUmFmOG1jYnc2dkVDeF9Z?oc=5</guid>
+      <link>https://www.reuters.com/business/media-telecom/reaction-death-british-actor-michael-caine-2026-12-01/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/media-telecom/reaction-death-british-actor-michael-caine-2026-12-01/</guid>
       <pubDate>Tue, 01 Dec 2026 19:51:43 +0000</pubDate>
     </item>
     <item>
@@ -318,6 +318,12 @@
       <link>https://www.reuters.com/business/finance/jamaica-is-preparing-new-stablecoin-off-ramp-law-2026-12-01/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/finance/jamaica-is-preparing-new-stablecoin-off-ramp-law-2026-12-01/</guid>
       <pubDate>Tue, 01 Dec 2026 19:34:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Oil rises nearly 5% as demand rebounds, Middle East supply disrupted</title>
+      <link>https://www.reuters.com/business/energy/oil-edges-higher-mideast-disruptions-counter-supply-glut-concern-2026-12-01/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/energy/oil-edges-higher-mideast-disruptions-counter-supply-glut-concern-2026-12-01/</guid>
+      <pubDate>Tue, 01 Dec 2026 17:47:53 +0000</pubDate>
     </item>
     <item>
       <title>Prada and Versace owner refashions itself as 1913 Group</title>
@@ -357,8 +363,8 @@
     </item>
     <item>
       <title>BlackRock Investment Institute upgrades US stocks for 2027 taking advantage of recent selloff</title>
-      <link>https://news.google.com/rss/articles/CBMioAFBVV95cUxQYjg1XzBqTnIwYTV6NGpvQTBqWDdnRDRaVTFvZ0NSaXFxNHhSQnZEMXVub3BBaWZhR2VaVTVId2V0VE1WQnoxRnRnMDQ5MFZGU2YyeXVCc1JteWF3Ny1ub1dIU3BpOFBrS010M3dIdEhRZXctU3IzUTlfcERfVmx5ZVU0Mk9pX2xvUzlfZU1XdXhPQWJlS0xyTlgzYUNGYmF6?oc=5</link>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMioAFBVV95cUxQYjg1XzBqTnIwYTV6NGpvQTBqWDdnRDRaVTFvZ0NSaXFxNHhSQnZEMXVub3BBaWZhR2VaVTVId2V0VE1WQnoxRnRnMDQ5MFZGU2YyeXVCc1JteWF3Ny1ub1dIU3BpOFBrS010M3dIdEhRZXctU3IzUTlfcERfVmx5ZVU0Mk9pX2xvUzlfZU1XdXhPQWJlS0xyTlgzYUNGYmF6?oc=5</guid>
+      <link>https://www.reuters.com/business/blackrock-investment-institute-upgrades-us-stocks-2027-2026-12-01/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/blackrock-investment-institute-upgrades-us-stocks-2027-2026-12-01/</guid>
       <pubDate>Tue, 01 Dec 2026 13:59:55 +0000</pubDate>
     </item>
     <item>
@@ -432,12 +438,6 @@
       <link>https://www.reuters.com/business/energy/eu-council-parliament-reach-provisional-deal-strengthen-carbon-emissions-scheme-2026-12-01/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/energy/eu-council-parliament-reach-provisional-deal-strengthen-carbon-emissions-scheme-2026-12-01/</guid>
       <pubDate>Tue, 01 Dec 2026 05:45:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Oil rises nearly 5% as demand rebounds, Middle East supply disrupted</title>
-      <link>https://www.reuters.com/business/energy/oil-edges-higher-mideast-disruptions-counter-supply-glut-concern-2026-12-01/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/energy/oil-edges-higher-mideast-disruptions-counter-supply-glut-concern-2026-12-01/</guid>
-      <pubDate>Tue, 01 Dec 2026 01:45:00 +0000</pubDate>
     </item>
     <item>
       <title>US banks tap Fed repo facility for $65 billion as month-end funding pressure weighs</title>
@@ -555,8 +555,8 @@
     </item>
     <item>
       <title>US Black Friday online sales to cross $13 billion, Adobe says</title>
-      <link>https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU2loNkhNMG01Y25zc2J6ZzlvOHNwS1VpVko3MDBMeF9CMFpTVGhFR2VDSmlaY1UyS25Tam81eGdHSlFid1lVajIxTFVPWWt6ZzQ4dW9UaEw3TFRZR3NzMi16SEJSdDdqLW9IMVdsYkgtQTZYTl9mQnlYLUh6T0dSV1Z4ektOMjlKUC1MUU0xbGlmVU15VUNndVgwNGlWc2YtNWs3NzhhTTJnUmhOS050ZnBla2RiT2Nn?oc=5</link>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU2loNkhNMG01Y25zc2J6ZzlvOHNwS1VpVko3MDBMeF9CMFpTVGhFR2VDSmlaY1UyS25Tam81eGdHSlFid1lVajIxTFVPWWt6ZzQ4dW9UaEw3TFRZR3NzMi16SEJSdDdqLW9IMVdsYkgtQTZYTl9mQnlYLUh6T0dSV1Z4ektOMjlKUC1MUU0xbGlmVU15VUNndVgwNGlWc2YtNWs3NzhhTTJnUmhOS050ZnBla2RiT2Nn?oc=5</guid>
+      <link>https://www.reuters.com/business/retail-consumer/us-black-friday-online-sales-cross-13-billion-adobe-says-2026-11-28/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/retail-consumer/us-black-friday-online-sales-cross-13-billion-adobe-says-2026-11-28/</guid>
       <pubDate>Sat, 28 Nov 2026 00:06:00 +0000</pubDate>
     </item>
     <item>
