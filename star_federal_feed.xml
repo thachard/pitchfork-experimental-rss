@@ -5,13 +5,20 @@
     <link>https://www.thestar.com/politics/federal/</link>
     <description>Federal politics coverage from the Toronto Star.</description>
     <language>en-ca</language>
-    <lastBuildDate>Thu, 03 Dec 2026 09:49:06 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 11:42:17 +0000</lastBuildDate>
     <atom:link href="https://www.thestar.com/politics/federal/" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>MP who fell outside Parliament asked for $900K in compensation</title>
+      <link>https://www.thestar.com/politics/federal/mp-who-fell-outside-parliament-asked-for-900k-in-compensation/article_21960993-b097-4899-8285-ab23997bb626.html</link>
+      <guid isPermaLink="true">https://www.thestar.com/politics/federal/mp-who-fell-outside-parliament-asked-for-900k-in-compensation/article_21960993-b097-4899-8285-ab23997bb626.html</guid>
+      <description>Conservative MP Todd Doherty sought the private settlement after rejecting the government&apos;s offer of $350,000 to resolve his injury claim.</description>
+      <pubDate>Thu, 03 Dec 2026 05:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Controversial Liberal economic bill aimed at speeding up major projects up for vote</title>
       <link>https://www.thestar.com/politics/federal/controversial-liberal-economic-bill-aimed-at-speeding-up-major-projects-up-for-vote/article_13845d27-d3d1-5514-94ea-7534563e2948.html</link>
       <guid isPermaLink="true">https://www.thestar.com/politics/federal/controversial-liberal-economic-bill-aimed-at-speeding-up-major-projects-up-for-vote/article_13845d27-d3d1-5514-94ea-7534563e2948.html</guid>
-      <description>OTTAWA - A controversial piece of legislation Prime Minister Mark Carney has called the most important economic bill on the government&apos;s agend…</description>
+      <description></description>
       <pubDate>Thu, 03 Dec 2026 04:00:09 +0000</pubDate>
     </item>
     <item>
@@ -33,7 +40,7 @@
       <link>https://www.thestar.com/politics/federal/canada-s-trade-negotiator-sees-opportunity-to-reignite-u-s-trade-talks-at-g20-meeting/article_831de9c8-e42c-4044-8a19-138d934d782a.html</link>
       <guid isPermaLink="true">https://www.thestar.com/politics/federal/canada-s-trade-negotiator-sees-opportunity-to-reignite-u-s-trade-talks-at-g20-meeting/article_831de9c8-e42c-4044-8a19-138d934d782a.html</guid>
       <description></description>
-      <pubDate>Wed, 02 Dec 2026 19:03:50 +0000</pubDate>
+      <pubDate>Thu, 03 Dec 2026 05:50:25 +0000</pubDate>
     </item>
     <item>
       <title>Feds partner with Cree communities to protect marine region in Quebec</title>
@@ -41,13 +48,6 @@
       <guid isPermaLink="true">https://www.thestar.com/politics/federal/feds-partner-with-cree-communities-to-protect-marine-region-in-quebec/article_64e77e5f-a9dc-537b-8da5-d281b8d76b3b.html</guid>
       <description></description>
       <pubDate>Wed, 02 Dec 2026 15:25:55 +0000</pubDate>
-    </item>
-    <item>
-      <title>Hajdu calls for crackdown on online gambling, says the issue is ‘deeply personal’</title>
-      <link>https://www.thestar.com/politics/federal/hajdu-calls-for-crackdown-on-online-gambling-says-the-issue-is-deeply-personal/article_e937f796-7611-5626-ae48-4fa86b94a374.html</link>
-      <guid isPermaLink="true">https://www.thestar.com/politics/federal/hajdu-calls-for-crackdown-on-online-gambling-says-the-issue-is-deeply-personal/article_e937f796-7611-5626-ae48-4fa86b94a374.html</guid>
-      <description></description>
-      <pubDate>Wed, 02 Dec 2026 16:40:22 +0000</pubDate>
     </item>
     <item>
       <title>Carney fast-tracks ‘Pacific Link’ pipeline with national-interest designation</title>
@@ -92,11 +92,18 @@
       <pubDate>Mon, 17 Aug 2026 12:29:12 +0000</pubDate>
     </item>
     <item>
+      <title>Hajdu calls for crackdown on online gambling, says the issue is ‘deeply personal’</title>
+      <link>https://www.thestar.com/politics/federal/hajdu-calls-for-crackdown-on-online-gambling-says-the-issue-is-deeply-personal/article_e937f796-7611-5626-ae48-4fa86b94a374.html</link>
+      <guid isPermaLink="true">https://www.thestar.com/politics/federal/hajdu-calls-for-crackdown-on-online-gambling-says-the-issue-is-deeply-personal/article_e937f796-7611-5626-ae48-4fa86b94a374.html</guid>
+      <description>OTTAWA - A Liberal cabinet minister made a &quot;deeply personal&quot; and emotional pitch to the House of Commons this week for a crackdown on online g…</description>
+      <pubDate>Wed, 02 Dec 2026 16:40:22 +0000</pubDate>
+    </item>
+    <item>
       <title>Mark Carney insists Liberals are united as vote on controversial Bill C-39 looms</title>
       <link>https://www.thestar.com/politics/federal/mark-carney-insists-liberals-are-united-as-vote-on-controversial-bill-c-39-looms/article_504bdd3c-a419-46df-9133-254271c8e0d5.html</link>
       <guid isPermaLink="true">https://www.thestar.com/politics/federal/mark-carney-insists-liberals-are-united-as-vote-on-controversial-bill-c-39-looms/article_504bdd3c-a419-46df-9133-254271c8e0d5.html</guid>
-      <description>Carney insisted that his MPs are united behind his major projects bill despite reports of tension and threats. Liberal MPs said Wednesday that…</description>
-      <pubDate>Wed, 02 Dec 2026 20:19:38 +0000</pubDate>
+      <description></description>
+      <pubDate>Thu, 03 Dec 2026 05:44:51 +0000</pubDate>
     </item>
     <item>
       <title>Poilievre won’t say which riding he’ll run in when next federal election begins</title>
@@ -116,14 +123,14 @@
       <title>Conservatives push for reform of Canada’s ‘overly complex’ tax code</title>
       <link>https://www.thestar.com/politics/federal/conservatives-push-for-reform-of-canada-s-overly-complex-tax-code/article_8aeb59f6-0ff2-5f12-ad89-c20d6e29a005.html</link>
       <guid isPermaLink="true">https://www.thestar.com/politics/federal/conservatives-push-for-reform-of-canada-s-overly-complex-tax-code/article_8aeb59f6-0ff2-5f12-ad89-c20d6e29a005.html</guid>
-      <description></description>
+      <description>OTTAWA - The federal Conservatives are pushing the Liberal government to overhaul what they call Canada&apos;s &quot;overly complex&quot; Income Tax Act.</description>
       <pubDate>Wed, 02 Dec 2026 16:40:05 +0000</pubDate>
     </item>
     <item>
       <title>About 58,400 people voted in advance polls ahead of byelections</title>
       <link>https://www.thestar.com/politics/federal/about-58-400-people-voted-in-advance-polls-ahead-of-byelections/article_401d6b35-8957-5645-b120-e3f3aecf85d5.html</link>
       <guid isPermaLink="true">https://www.thestar.com/politics/federal/about-58-400-people-voted-in-advance-polls-ahead-of-byelections/article_401d6b35-8957-5645-b120-e3f3aecf85d5.html</guid>
-      <description>OTTAWA - About 58,400 people in Quebec, Saskatchewan and Ontario voted in advance polls ahead of next week&apos;s byelections, says Elections Canada.</description>
+      <description></description>
       <pubDate>Tue, 01 Dec 2026 18:15:20 +0000</pubDate>
     </item>
     <item>
@@ -146,13 +153,6 @@
       <guid isPermaLink="true">https://www.thestar.com/politics/federal/ottawa-expected-to-unveil-new-nutrition-north-compliance-measures-in-reforms-today/article_13470b80-b103-5c45-9703-25dbb0688af6.html</guid>
       <description></description>
       <pubDate>Tue, 01 Dec 2026 20:06:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>Senator tables bill to decriminalize some cases of HIV non-disclosure</title>
-      <link>https://www.thestar.com/politics/federal/senator-tables-bill-to-decriminalize-some-cases-of-hiv-non-disclosure/article_210383ef-ed10-5321-801e-ed2e6f1c24e2.html</link>
-      <guid isPermaLink="true">https://www.thestar.com/politics/federal/senator-tables-bill-to-decriminalize-some-cases-of-hiv-non-disclosure/article_210383ef-ed10-5321-801e-ed2e6f1c24e2.html</guid>
-      <description></description>
-      <pubDate>Tue, 01 Dec 2026 17:33:15 +0000</pubDate>
     </item>
   </channel>
 </rss>
