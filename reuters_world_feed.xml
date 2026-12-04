@@ -5,8 +5,32 @@
     <link>https://www.reuters.com/world/</link>
     <description>Reuters World news.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 18:07:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 19:05:08 +0000</lastBuildDate>
     <atom:link href="https://www.reuters.com/world/" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>US judge allows Kennedy Center to close for Trump&apos;s renovations</title>
+      <link>https://www.reuters.com/world/us-judge-allows-kennedy-center-closure-renovations-2026-12-04/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/us-judge-allows-kennedy-center-closure-renovations-2026-12-04/</guid>
+      <pubDate>Fri, 04 Dec 2026 18:31:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>Cuba slams airspace violation after plane flies over Havana, pamphlets scattered</title>
+      <link>https://www.reuters.com/world/americas/low-flying-jet-seen-speeding-over-cuban-capital-2026-12-04/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/americas/low-flying-jet-seen-speeding-over-cuban-capital-2026-12-04/</guid>
+      <pubDate>Fri, 04 Dec 2026 18:12:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails</title>
+      <link>https://www.reuters.com/world/us/iran-linked-hackers-steal-us-inmate-data-send-bomb-threats-jails-2026-12-04/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/us/iran-linked-hackers-steal-us-inmate-data-send-bomb-threats-jails-2026-12-04/</guid>
+      <pubDate>Fri, 04 Dec 2026 18:02:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>EXCLUSIVE: China fired satellite weapon at missile in unprecedented space test, sources say</title>
+      <link>https://www.reuters.com/world/china/china-fired-satellite-weapon-missile-unprecedented-space-test-sources-say-2026-12-04/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/china/china-fired-satellite-weapon-missile-unprecedented-space-test-sources-say-2026-12-04/</guid>
+      <pubDate>Fri, 04 Dec 2026 18:00:37 +0000</pubDate>
+    </item>
     <item>
       <title>EXCLUSIVE: Chinese AI firms halt IPO plans after Shanghai party chief&apos;s downfall, sources say</title>
       <link>https://www.reuters.com/world/china/chinese-ai-firms-halt-ipo-plans-after-shanghai-party-chiefs-downfall-sources-say-2026-12-04/</link>
@@ -17,13 +41,19 @@
       <title>King Charles and tech giants set out principles for human-centred AI</title>
       <link>https://www.reuters.com/world/uk/king-charles-unveiling-human-centered-ai-principles-with-tech-giants-2026-12-04/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/uk/king-charles-unveiling-human-centered-ai-principles-with-tech-giants-2026-12-04/</guid>
-      <pubDate>Fri, 04 Dec 2026 17:07:44 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 17:23:16 +0000</pubDate>
     </item>
     <item>
-      <title>Low-flying jet seen speeding over Cuban capital</title>
-      <link>https://www.reuters.com/world/americas/low-flying-jet-seen-speeding-over-cuban-capital-2026-12-04/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/americas/low-flying-jet-seen-speeding-over-cuban-capital-2026-12-04/</guid>
-      <pubDate>Fri, 04 Dec 2026 16:56:30 +0000</pubDate>
+      <title>UK and French leaders slam &apos;disinformation&apos; as Russia says &apos;call&apos; shows they want war</title>
+      <link>https://www.reuters.com/world/europe/russia-trades-barbs-diplomatic-summons-with-uk-france-over-alleged-call-2026-12-04/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/europe/russia-trades-barbs-diplomatic-summons-with-uk-france-over-alleged-call-2026-12-04/</guid>
+      <pubDate>Fri, 04 Dec 2026 17:18:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>Iranian president says Iran is ready for dialogue with US</title>
+      <link>https://www.reuters.com/world/asia-pacific/iranian-president-says-iran-is-ready-dialogue-with-us-2026-12-04/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/asia-pacific/iranian-president-says-iran-is-ready-dialogue-with-us-2026-12-04/</guid>
+      <pubDate>Fri, 04 Dec 2026 17:17:57 +0000</pubDate>
     </item>
     <item>
       <title>Reformist Iraqi leader calls for disarmament, gains backing of key cleric</title>
@@ -38,10 +68,10 @@
       <pubDate>Fri, 04 Dec 2026 16:13:49 +0000</pubDate>
     </item>
     <item>
-      <title>Gold heads for second weekly gain as weak US jobs data eases higher-rate worries</title>
-      <link>https://www.reuters.com/world/india/gold-eases-dollar-firms-ahead-us-payrolls-data-2026-12-04/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/india/gold-eases-dollar-firms-ahead-us-payrolls-data-2026-12-04/</guid>
-      <pubDate>Fri, 04 Dec 2026 15:53:06 +0000</pubDate>
+      <title>Stocks slip on Nvidia filing delay</title>
+      <link>https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/</guid>
+      <pubDate>Fri, 04 Dec 2026 15:46:07 +0000</pubDate>
     </item>
     <item>
       <title>Pakistan PM offers to host Iran, US talks in Islamabad</title>
@@ -54,6 +84,12 @@
       <link>https://www.reuters.com/world/us/trump-says-will-look-epstein-bill-has-not-come-his-desk-yet-2026-12-04/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/us/trump-says-will-look-epstein-bill-has-not-come-his-desk-yet-2026-12-04/</guid>
       <pubDate>Fri, 04 Dec 2026 15:25:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>Canada&apos;s Ivey PMI falls to four-month low in November</title>
+      <link>https://www.reuters.com/world/americas/canadas-ivey-pmi-falls-four-month-low-november-2026-12-04/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/americas/canadas-ivey-pmi-falls-four-month-low-november-2026-12-04/</guid>
+      <pubDate>Fri, 04 Dec 2026 15:19:43 +0000</pubDate>
     </item>
     <item>
       <title>Canada&apos;s economy swings back to job growth after three months of losses</title>
@@ -86,12 +122,6 @@
       <pubDate>Fri, 04 Dec 2026 14:01:37 +0000</pubDate>
     </item>
     <item>
-      <title>Russia says it&apos;s hard to imagine negotiating with Europeans as &apos;transcript&apos; dispute escalates with UK and France</title>
-      <link>https://www.reuters.com/world/europe/russia-trades-barbs-diplomatic-summons-with-uk-france-over-alleged-call-2026-12-04/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/europe/russia-trades-barbs-diplomatic-summons-with-uk-france-over-alleged-call-2026-12-04/</guid>
-      <pubDate>Fri, 04 Dec 2026 13:56:13 +0000</pubDate>
-    </item>
-    <item>
       <title>India finds expired flavouring at Reliance bottler of ex-cricketer Muralitharan</title>
       <link>https://www.reuters.com/world/india/india-finds-expired-flavouring-reliance-bottler-ex-cricketer-muralitharan-2026-12-04/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/india/india-finds-expired-flavouring-reliance-bottler-ex-cricketer-muralitharan-2026-12-04/</guid>
@@ -104,15 +134,9 @@
       <pubDate>Fri, 04 Dec 2026 13:11:06 +0000</pubDate>
     </item>
     <item>
-      <title>Wall St set for cautious open before payrolls data as AI fears dominate</title>
-      <link>https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/</guid>
-      <pubDate>Fri, 04 Dec 2026 12:50:19 +0000</pubDate>
-    </item>
-    <item>
       <title>How an Omani smugglers&apos; cove became front line in Iran&apos;s war on shipping</title>
-      <link>https://news.google.com/rss/articles/CBMiugFBVV95cUxNcUw1cHVNQVRLTlRtUGtuelFvYXd1ZnNsT0FkeExXWTFCVllDUmdSa0VwY3RhRkZOejNvZUtQeUZqLXd0dkVrYi1ISVlHSF8zQ1E4RXNkM3NyLVgwZXBmWXJ0MTFJcV9zSWR0WS1IQ3c3bkJIQlQwTnVkQUV2VDU1WVhZQmp1UFhacFZ5REFmRFR6ekdiaHFkOUVZeEhfNXZHU1k3TGxRNXZtTkxCMGZpOVNjSlRFc185d3c?oc=5</link>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiugFBVV95cUxNcUw1cHVNQVRLTlRtUGtuelFvYXd1ZnNsT0FkeExXWTFCVllDUmdSa0VwY3RhRkZOejNvZUtQeUZqLXd0dkVrYi1ISVlHSF8zQ1E4RXNkM3NyLVgwZXBmWXJ0MTFJcV9zSWR0WS1IQ3c3bkJIQlQwTnVkQUV2VDU1WVhZQmp1UFhacFZ5REFmRFR6ekdiaHFkOUVZeEhfNXZHU1k3TGxRNXZtTkxCMGZpOVNjSlRFc185d3c?oc=5</guid>
+      <link>https://www.reuters.com/world/middle-east/how-an-omani-smugglers-cove-became-front-line-irans-war-shipping-2026-12-04/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/middle-east/how-an-omani-smugglers-cove-became-front-line-irans-war-shipping-2026-12-04/</guid>
       <pubDate>Fri, 04 Dec 2026 12:22:02 +0000</pubDate>
     </item>
     <item>
@@ -120,18 +144,6 @@
       <link>https://www.reuters.com/world/hungarian-pm-says-former-pm-orban-used-intelligence-agencies-political-goals-2026-12-04/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/hungarian-pm-says-former-pm-orban-used-intelligence-agencies-political-goals-2026-12-04/</guid>
       <pubDate>Fri, 04 Dec 2026 12:05:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>What is Russia&apos;s Sarov nuclear arms research centre, where five staff were killed?</title>
-      <link>https://www.reuters.com/world/what-is-russias-sarov-nuclear-arms-research-centre-where-five-staff-were-killed-2026-12-04/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/what-is-russias-sarov-nuclear-arms-research-centre-where-five-staff-were-killed-2026-12-04/</guid>
-      <pubDate>Fri, 04 Dec 2026 11:59:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails</title>
-      <link>https://www.reuters.com/world/us/iran-linked-hackers-steal-us-inmate-data-send-bomb-threats-jails-2026-12-04/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/us/iran-linked-hackers-steal-us-inmate-data-send-bomb-threats-jails-2026-12-04/</guid>
-      <pubDate>Fri, 04 Dec 2026 11:23:58 +0000</pubDate>
     </item>
     <item>
       <title>OECD lifts global growth forecasts as economy weathers energy shock</title>
@@ -213,15 +225,9 @@
     </item>
     <item>
       <title>Brazil unveils airline aid package with up to $540 million in financing</title>
-      <link>https://news.google.com/rss/articles/CBMitgFBVV95cUxQQVdyT3dCUDhRRWhMb0t1UXBBUFVEYnROTl9lVlY3aDNQYmZzUkFpbzVMVnUyRUplUXBYOFVHdk8wZ041UFpvOGxBblNUcmVTUmNqRnlIYlNvdmpUWEp1dzF0NEwzRzRMODFiTVdWZ0M2TDZrdGpDTmJFUF9pWXh3MzVDMzQ0QktqRDNIdHNaaHdXYmZuS1FOTDR5RHIydG00bWpJQ05XdmRmVHNULS1ta1lFeWJkdw?oc=5</link>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMitgFBVV95cUxQQVdyT3dCUDhRRWhMb0t1UXBBUFVEYnROTl9lVlY3aDNQYmZzUkFpbzVMVnUyRUplUXBYOFVHdk8wZ041UFpvOGxBblNUcmVTUmNqRnlIYlNvdmpUWEp1dzF0NEwzRzRMODFiTVdWZ0M2TDZrdGpDTmJFUF9pWXh3MzVDMzQ0QktqRDNIdHNaaHdXYmZuS1FOTDR5RHIydG00bWpJQ05XdmRmVHNULS1ta1lFeWJkdw?oc=5</guid>
+      <link>https://www.reuters.com/world/americas/brazil-unveils-airline-aid-package-with-up-540-million-financing-2026-12-03/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/americas/brazil-unveils-airline-aid-package-with-up-540-million-financing-2026-12-03/</guid>
       <pubDate>Thu, 03 Dec 2026 22:54:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>Trump says Nobel chair&apos;s ouster shows Peace Prize &apos;politically controlled&apos;</title>
-      <link>https://www.reuters.com/world/europe/trump-says-nobel-chairs-ouster-shows-peace-prize-politically-controlled-2026-12-03/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/europe/trump-says-nobel-chairs-ouster-shows-peace-prize-politically-controlled-2026-12-03/</guid>
-      <pubDate>Thu, 03 Dec 2026 22:42:25 +0000</pubDate>
     </item>
     <item>
       <title>Trump says he spoke with Fed Chair Warsh about strong US economy</title>
@@ -246,12 +252,6 @@
       <link>https://www.reuters.com/world/uk/britain-says-ai-advances-pose-encryption-threat-risk-not-immediate-2026-12-03/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/uk/britain-says-ai-advances-pose-encryption-threat-risk-not-immediate-2026-12-03/</guid>
       <pubDate>Thu, 03 Dec 2026 19:42:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>Morocco seeks to avoid &apos;collateral damage&apos; from EU&apos;s Made in Europe push</title>
-      <link>https://www.reuters.com/world/china/morocco-seeks-avoid-collateral-damage-eus-made-europe-push-2026-12-03/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/china/morocco-seeks-avoid-collateral-damage-eus-made-europe-push-2026-12-03/</guid>
-      <pubDate>Thu, 03 Dec 2026 19:09:42 +0000</pubDate>
     </item>
     <item>
       <title>Vatican panel faults Catholic Church for &apos;gaslighting&apos; abuse victims</title>
@@ -372,12 +372,6 @@
       <link>https://www.reuters.com/world/middle-east/lebanon-extradites-former-assad-adviser-france-over-2013-sarin-attacks-sources-2026-12-02/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/middle-east/lebanon-extradites-former-assad-adviser-france-over-2013-sarin-attacks-sources-2026-12-02/</guid>
       <pubDate>Wed, 02 Dec 2026 19:33:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>US threatens to withhold funding from UN food agency over disputed appointment</title>
-      <link>https://www.reuters.com/world/china/us-threatens-withhold-funding-un-food-agency-over-disputed-appointment-2026-12-02/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/china/us-threatens-withhold-funding-un-food-agency-over-disputed-appointment-2026-12-02/</guid>
-      <pubDate>Wed, 02 Dec 2026 18:35:20 +0000</pubDate>
     </item>
     <item>
       <title>Trump administration to finalize rules on airline family seating fees</title>
@@ -600,6 +594,12 @@
       <link>https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/</guid>
       <pubDate>Sun, 29 Nov 2026 03:31:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ruling party makes gains in Taiwan local elections watched by China</title>
+      <link>https://www.reuters.com/world/china/taiwan-votes-key-local-elections-china-looks-2026-11-28/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/china/taiwan-votes-key-local-elections-china-looks-2026-11-28/</guid>
+      <pubDate>Sat, 28 Nov 2026 19:13:07 +0000</pubDate>
     </item>
     <item>
       <title>Nvidia halts server shipments to four Southeast Asian countries, FT reports</title>
