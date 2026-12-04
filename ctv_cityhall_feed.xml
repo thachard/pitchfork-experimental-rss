@@ -5,13 +5,20 @@
     <link>https://www.ctvnews.ca/toronto/politics/toronto-city-hall/</link>
     <description>Toronto City Hall coverage from CTV News Toronto.</description>
     <language>en-ca</language>
-    <lastBuildDate>Thu, 03 Dec 2026 12:34:01 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 16:39:58 +0000</lastBuildDate>
     <atom:link href="https://www.ctvnews.ca/toronto/politics/toronto-city-hall/" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Toronto councillor wants new policy to protect consumers from pricing errors at checkout</title>
+      <link>https://www.ctvnews.ca/toronto/article/toronto-councillor-wants-new-policy-to-protect-consumers-from-pricing-errors-at-checkout/</link>
+      <guid isPermaLink="true">https://www.ctvnews.ca/toronto/article/toronto-councillor-wants-new-policy-to-protect-consumers-from-pricing-errors-at-checkout/</guid>
+      <description></description>
+      <pubDate>Fri, 04 Dec 2026 15:38:13 +0000</pubDate>
+    </item>
     <item>
       <title>Toronto’s first ferry in more than six decades just docked in the harbour</title>
       <link>https://www.ctvnews.ca/toronto/article/torontos-first-ferry-in-more-than-six-decades-just-docked-in-the-harbour/</link>
       <guid isPermaLink="true">https://www.ctvnews.ca/toronto/article/torontos-first-ferry-in-more-than-six-decades-just-docked-in-the-harbour/</guid>
-      <description>Video</description>
+      <description>It has been decades since the city has had a new ferry, but on Tuesday morning, the first-ever electric ferry docked at the harbour.</description>
       <pubDate>Wed, 02 Dec 2026 21:47:20 +0000</pubDate>
     </item>
     <item>
@@ -104,13 +111,6 @@
       <guid isPermaLink="true">https://www.ctvnews.ca/toronto/gta-elections-2026/article/after-election-victory-chow-to-face-budget-pressure-and-new-deal-with-ontario/</guid>
       <description>Negotiations with the province to help relieve Toronto’s budget pressures loomed over Olivia Chow’s election victory, as she vowed to be the “mayor for everyone.”</description>
       <pubDate>Wed, 28 Oct 2026 18:15:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>Olivia Chow answered questions day after earning second term. Here’s everything she said</title>
-      <link>https://www.ctvnews.ca/toronto/article/olivia-chow-set-to-speak-for-first-time-since-election-night-live-updates-here/</link>
-      <guid isPermaLink="true">https://www.ctvnews.ca/toronto/article/olivia-chow-set-to-speak-for-first-time-since-election-night-live-updates-here/</guid>
-      <description>Olivia Chow spoke with reporters on Tuesday afternoon following a decisive win against Brad Bradford in the Toronto mayoral election.</description>
-      <pubDate>Tue, 27 Oct 2026 17:36:02 +0000</pubDate>
     </item>
   </channel>
 </rss>
