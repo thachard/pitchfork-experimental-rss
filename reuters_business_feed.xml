@@ -5,7 +5,7 @@
     <link>https://www.reuters.com/business/</link>
     <description>Reuters Business news.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 18:09:32 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 18:51:32 +0000</lastBuildDate>
     <atom:link href="https://www.reuters.com/business/" rel="self" type="application/rss+xml"/>
     <item>
       <title>Bitcoin down 13.8% at $41,399</title>
@@ -158,6 +158,12 @@
       <pubDate>Fri, 04 Dec 2026 10:27:43 +0000</pubDate>
     </item>
     <item>
+      <title>NSA and Big Tech sound alarm over AI threat to encryption</title>
+      <link>https://www.reuters.com/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/</guid>
+      <pubDate>Fri, 04 Dec 2026 10:14:41 +0000</pubDate>
+    </item>
+    <item>
       <title>Wall St Week Ahead: Fed interest rate outlook set to test US stocks&apos; fragile rebound</title>
       <link>https://www.reuters.com/business/finance/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets-rebound-2026-12-04/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/finance/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets-rebound-2026-12-04/</guid>
@@ -267,8 +273,8 @@
     </item>
     <item>
       <title>Britain says Norway selects UK-built helicopters for new frigates</title>
-      <link>https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWTZ6Y0QxZGh5ZkEtdWRxaXNfMlFEaUpMZGlOc0xfMm1LOW5CQ3VHZGpfMjAzV1RVRXJGSjdIMEw0QjRmWC01VXlYa2gwMUNFRVBUbDVmcXJ4ZUpsY0ZGbVNxNEdxOGkzWGY2MUJfbDJsZ2Qxb2JVbTBzcHNFcmxYeEtNYS1CNDNPc0c0dzhCaDdpTXotMGhCaGVINnVORy1HLTB0cHZaU0lhNTU2ZmVtZVEwNXp6VnZuOUlPRjFFNlFKZw?oc=5</link>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWTZ6Y0QxZGh5ZkEtdWRxaXNfMlFEaUpMZGlOc0xfMm1LOW5CQ3VHZGpfMjAzV1RVRXJGSjdIMEw0QjRmWC01VXlYa2gwMUNFRVBUbDVmcXJ4ZUpsY0ZGbVNxNEdxOGkzWGY2MUJfbDJsZ2Qxb2JVbTBzcHNFcmxYeEtNYS1CNDNPc0c0dzhCaDdpTXotMGhCaGVINnVORy1HLTB0cHZaU0lhNTU2ZmVtZVEwNXp6VnZuOUlPRjFFNlFKZw?oc=5</guid>
+      <link>https://www.reuters.com/business/aerospace-defense/britain-says-norway-selects-uk-built-helicopters-new-frigates-2026-12-03/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/aerospace-defense/britain-says-norway-selects-uk-built-helicopters-new-frigates-2026-12-03/</guid>
       <pubDate>Thu, 03 Dec 2026 17:12:09 +0000</pubDate>
     </item>
     <item>
@@ -294,6 +300,18 @@
       <link>https://www.reuters.com/business/aerospace-defense/mexicos-sheinbaum-optimistic-us-tariff-relief-autos-metals-ahead-g20-2026-12-03/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/aerospace-defense/mexicos-sheinbaum-optimistic-us-tariff-relief-autos-metals-ahead-g20-2026-12-03/</guid>
       <pubDate>Thu, 03 Dec 2026 15:08:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>Britain&apos;s energy system chief resigns, prompting calls for a reset</title>
+      <link>https://www.reuters.com/business/energy/britains-energy-system-chief-resigns-prompting-calls-reset-2026-12-03/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/energy/britains-energy-system-chief-resigns-prompting-calls-reset-2026-12-03/</guid>
+      <pubDate>Thu, 03 Dec 2026 14:12:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>Sweden grid operator pauses new electricity connections, citing data centre demand</title>
+      <link>https://www.reuters.com/business/energy/sweden-grid-operator-pauses-new-electricity-connections-citing-data-centre-2026-12-03/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/energy/sweden-grid-operator-pauses-new-electricity-connections-citing-data-centre-2026-12-03/</guid>
+      <pubDate>Thu, 03 Dec 2026 12:18:05 +0000</pubDate>
     </item>
     <item>
       <title>Spain, Portugal eye quantum-proof encryption to protect payments</title>
@@ -326,6 +344,12 @@
       <pubDate>Thu, 03 Dec 2026 10:02:53 +0000</pubDate>
     </item>
     <item>
+      <title>Ford to end car production in Germany after nearly a century</title>
+      <link>https://www.reuters.com/business/autos-transportation/ford-end-vehicle-production-germany-ntv-reports-2026-12-01/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/autos-transportation/ford-end-vehicle-production-germany-ntv-reports-2026-12-01/</guid>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>How Warren Buffett made philanthropy the billionaire endgame</title>
       <link>https://www.reuters.com/business/media-telecom/how-warren-buffett-made-philanthropy-billionaire-endgame-2026-12-03/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/media-telecom/how-warren-buffett-made-philanthropy-billionaire-endgame-2026-12-03/</guid>
@@ -342,12 +366,6 @@
       <link>https://www.reuters.com/business/stmicro-to-buy-portugals-picadvanced-bolster-silicon-photonics-ai-2026-12-03/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/stmicro-to-buy-portugals-picadvanced-bolster-silicon-photonics-ai-2026-12-03/</guid>
       <pubDate>Thu, 03 Dec 2026 07:23:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>NSA and Big Tech sound alarm over AI threat to encryption</title>
-      <link>https://www.reuters.com/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/</guid>
-      <pubDate>Thu, 03 Dec 2026 05:28:00 +0000</pubDate>
     </item>
     <item>
       <title>&apos;We have to run.&apos; Survivors recall Bondi Beach attack ahead of first anniversary</title>
@@ -372,6 +390,12 @@
       <link>https://www.reuters.com/business/retail-consumer/american-eagles-denim-weakness-clouds-holiday-forecast-shares-slide-10-2026-12-02/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/retail-consumer/american-eagles-denim-weakness-clouds-holiday-forecast-shares-slide-10-2026-12-02/</guid>
       <pubDate>Wed, 02 Dec 2026 23:37:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>Chevron to shift 2027 upstream spending outside US to pursue international growth</title>
+      <link>https://www.reuters.com/business/energy/chevron-shift-2027-upstream-spending-outside-us-pursue-international-growth-2026-12-02/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/energy/chevron-shift-2027-upstream-spending-outside-us-pursue-international-growth-2026-12-02/</guid>
+      <pubDate>Wed, 02 Dec 2026 23:01:37 +0000</pubDate>
     </item>
     <item>
       <title>Kraft Heinz CEO defends packaged food as White House weighs ultra-processed foods definition</title>
@@ -429,8 +453,8 @@
     </item>
     <item>
       <title>Germany plans $7 billion space defence package, media report</title>
-      <link>https://www.reuters.com/business/aerospace-defense/germany-plans-7-billion-space-defence-package-media-report-2026-12-02/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/aerospace-defense/germany-plans-7-billion-space-defence-package-media-report-2026-12-02/</guid>
+      <link>https://news.google.com/rss/articles/CBMivgFBVV95cUxOcUFwUldRbXlkWjVyUWE2a2ppaWFaTFpTdHc1WE1hSThocTdJZV8wSGVGQ0ZEUXE3RXUzU2xYZ1ppOGM0eXdKZVNrTVFlX2FmWl9LNDcybDdRZnNaV2d1U09ZQUFYUG5aS1kyMGQ0MUFfQU9JSHJMUkZyamx3MVN0aXdVOURJazVoVjBJUGl0RmxMRXFMdjRFN2g4SkdkdUN0NFFrNy12RmxmSV83bFZHZEN6LXM5VWFoZWVxQ0RR?oc=5</link>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMivgFBVV95cUxOcUFwUldRbXlkWjVyUWE2a2ppaWFaTFpTdHc1WE1hSThocTdJZV8wSGVGQ0ZEUXE3RXUzU2xYZ1ppOGM0eXdKZVNrTVFlX2FmWl9LNDcybDdRZnNaV2d1U09ZQUFYUG5aS1kyMGQ0MUFfQU9JSHJMUkZyamx3MVN0aXdVOURJazVoVjBJUGl0RmxMRXFMdjRFN2g4SkdkdUN0NFFrNy12RmxmSV83bFZHZEN6LXM5VWFoZWVxQ0RR?oc=5</guid>
       <pubDate>Wed, 02 Dec 2026 19:22:26 +0000</pubDate>
     </item>
     <item>
@@ -441,8 +465,8 @@
     </item>
     <item>
       <title>AI chatbots, BNPL and a gadget frenzy: Inside Thanksgiving&apos;s 2026 shopping boom</title>
-      <link>https://www.reuters.com/business/retail-consumer/ai-chatbots-bnpl-gadget-frenzy-inside-thanksgivings-2026-shopping-boom-2026-12-02/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/retail-consumer/ai-chatbots-bnpl-gadget-frenzy-inside-thanksgivings-2026-shopping-boom-2026-12-02/</guid>
+      <link>https://news.google.com/rss/articles/CBMiywFBVV95cUxOWmx5RGJydkNJVlNneGNEMjh0eUJia19qTzh3am8ydFJPRmRlb1hES1hpU0RaaTYtWVNKdDIyVldWSTNKdTBJWEsxMlZ6X2NxMmhsbTVGNUlETThiTGcyU1lHYy1qZ2ZPcy1JcHFPbl9XaTYtc1FxbURhc0U3Z0psRzVVbFNuT2thZGk2cmNBV1hJZTlEb19INUlnLThBTmlMRnAtY1ZKSlozOVY5c3BsYWJ3LVpWR2k4LVJtM0MzUnM4ZUJWN2NzSzlFUQ?oc=5</link>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiywFBVV95cUxOWmx5RGJydkNJVlNneGNEMjh0eUJia19qTzh3am8ydFJPRmRlb1hES1hpU0RaaTYtWVNKdDIyVldWSTNKdTBJWEsxMlZ6X2NxMmhsbTVGNUlETThiTGcyU1lHYy1qZ2ZPcy1JcHFPbl9XaTYtc1FxbURhc0U3Z0psRzVVbFNuT2thZGk2cmNBV1hJZTlEb19INUlnLThBTmlMRnAtY1ZKSlozOVY5c3BsYWJ3LVpWR2k4LVJtM0MzUnM4ZUJWN2NzSzlFUQ?oc=5</guid>
       <pubDate>Wed, 02 Dec 2026 18:02:05 +0000</pubDate>
     </item>
     <item>
@@ -471,8 +495,8 @@
     </item>
     <item>
       <title>UK PM Burnham to delay decision on Rosebank oilfield until next year, Telegraph reports</title>
-      <link>https://www.reuters.com/business/energy/uk-pm-burnham-delay-decision-rosebank-oilfield-until-next-year-telegraph-reports-2026-12-02/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/energy/uk-pm-burnham-delay-decision-rosebank-oilfield-until-next-year-telegraph-reports-2026-12-02/</guid>
+      <link>https://news.google.com/rss/articles/CBMizAFBVV95cUxOZUVZdWlNZ2xocmJvMmUxb3o3aEk2R29GREZ5NFhvYVZZTUFuUXI3SHBYX1pzRnZSMjZqR1BJNGc3ZGdRTWIyMHBZYVM2SHpKZmpVUVFVbGdsbDEyVGMtbnMxUVQwQ3VtVkg0WGR5ejFqNy1uRlJheGZkREVSMXprVHFUUTlySHZCX1FyNjB1NHBBTWgwUW5XLW5HVE42dEJ1YnNoMUlOUERjWjRRWVdxWm9sU2Y3Z2lFSWNMU01lWXhTd3A4cmloQTRoQ1k?oc=5</link>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMizAFBVV95cUxOZUVZdWlNZ2xocmJvMmUxb3o3aEk2R29GREZ5NFhvYVZZTUFuUXI3SHBYX1pzRnZSMjZqR1BJNGc3ZGdRTWIyMHBZYVM2SHpKZmpVUVFVbGdsbDEyVGMtbnMxUVQwQ3VtVkg0WGR5ejFqNy1uRlJheGZkREVSMXprVHFUUTlySHZCX1FyNjB1NHBBTWgwUW5XLW5HVE42dEJ1YnNoMUlOUERjWjRRWVdxWm9sU2Y3Z2lFSWNMU01lWXhTd3A4cmloQTRoQ1k?oc=5</guid>
       <pubDate>Wed, 02 Dec 2026 15:51:14 +0000</pubDate>
     </item>
     <item>
@@ -492,12 +516,6 @@
       <link>https://www.reuters.com/business/fed-raise-interest-rates-this-month-again-early-next-year-2026-12-02/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/fed-raise-interest-rates-this-month-again-early-next-year-2026-12-02/</guid>
       <pubDate>Wed, 02 Dec 2026 13:49:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>Chile&apos;s ENAP, Spain&apos;s Ignis sign MOU on potential data center supply</title>
-      <link>https://www.reuters.com/business/energy/chiles-enap-spains-ignis-sign-mou-potential-data-center-supply-2026-12-02/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/energy/chiles-enap-spains-ignis-sign-mou-potential-data-center-supply-2026-12-02/</guid>
-      <pubDate>Wed, 02 Dec 2026 13:44:36 +0000</pubDate>
     </item>
     <item>
       <title>Airbus, Boeing need busy December to hit 2026 jet delivery targets</title>
@@ -528,12 +546,6 @@
       <link>https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/</guid>
       <pubDate>Wed, 02 Dec 2026 10:54:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Canada&apos;s Scotiabank reports higher quarterly profit on interest income boost</title>
-      <link>https://www.reuters.com/business/canadas-scotiabank-reports-higher-quarterly-profit-interest-income-boost-2026-12-02/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/canadas-scotiabank-reports-higher-quarterly-profit-interest-income-boost-2026-12-02/</guid>
-      <pubDate>Wed, 02 Dec 2026 10:48:11 +0000</pubDate>
     </item>
     <item>
       <title>For King Dollar, big tech is friend, and foe</title>
@@ -590,22 +602,10 @@
       <pubDate>Tue, 01 Dec 2026 14:00:52 +0000</pubDate>
     </item>
     <item>
-      <title>Pope Leo firmly rejects appeals of excommunicated rebel Catholic group</title>
-      <link>https://www.reuters.com/business/media-telecom/pope-leo-firmly-rejects-appeals-excommunicated-rebel-catholic-group-2026-12-01/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/media-telecom/pope-leo-firmly-rejects-appeals-excommunicated-rebel-catholic-group-2026-12-01/</guid>
-      <pubDate>Tue, 01 Dec 2026 12:27:43 +0000</pubDate>
-    </item>
-    <item>
       <title>Major brokerages expect S&amp;P 500 index to extend gains in 2027</title>
       <link>https://www.reuters.com/business/finance/major-brokerages-see-sp-500-index-extending-gains-2027-2026-12-01/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/finance/major-brokerages-see-sp-500-index-extending-gains-2027-2026-12-01/</guid>
       <pubDate>Tue, 01 Dec 2026 11:28:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Wall St ends higher as bruised AI trade steadies</title>
-      <link>https://www.reuters.com/business/wall-st-futures-gain-ai-stocks-extend-recovery-2026-12-01/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/wall-st-futures-gain-ai-stocks-extend-recovery-2026-12-01/</guid>
-      <pubDate>Tue, 01 Dec 2026 10:23:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
