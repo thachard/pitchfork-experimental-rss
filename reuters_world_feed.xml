@@ -5,13 +5,13 @@
     <link>https://www.reuters.com/world/</link>
     <description>Reuters World news.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 16:51:43 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 18:00:16 +0000</lastBuildDate>
     <atom:link href="https://www.reuters.com/world/" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Drone strikes Riyadh&apos;s Faisaliah Tower, no injuries reported</title>
+      <title>Riyadh&apos;s Faisaliah Tower struck by drone in Houthi attack</title>
       <link>https://www.reuters.com/world/middle-east/drone-strikes-riyadhs-landmark-faisaliah-tower-2026-12-06/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/middle-east/drone-strikes-riyadhs-landmark-faisaliah-tower-2026-12-06/</guid>
-      <pubDate>Sun, 06 Dec 2026 16:11:44 +0000</pubDate>
+      <pubDate>Sun, 06 Dec 2026 16:50:36 +0000</pubDate>
     </item>
     <item>
       <title>The execution of Nidal Hasan: a Reuters eyewitness account</title>
@@ -72,12 +72,6 @@
       <link>https://www.reuters.com/world/europe/elon-musks-father-errol-hospitalised-rome-after-suspected-mini-stroke-2026-12-05/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/europe/elon-musks-father-errol-hospitalised-rome-after-suspected-mini-stroke-2026-12-05/</guid>
       <pubDate>Sat, 05 Dec 2026 14:43:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>Kremlin says it wants Europeans to clarify their position on Ukraine talks, state media report</title>
-      <link>https://www.reuters.com/world/europe/kremlin-says-it-wants-europeans-clarify-their-position-ukraine-talks-state-media-2026-12-05/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/europe/kremlin-says-it-wants-europeans-clarify-their-position-ukraine-talks-state-media-2026-12-05/</guid>
-      <pubDate>Sat, 05 Dec 2026 13:05:43 +0000</pubDate>
     </item>
     <item>
       <title>Stocks slip on Nvidia filing delay</title>
@@ -168,6 +162,12 @@
       <link>https://www.reuters.com/world/zelenskiy-says-ukraine-hit-russian-explosives-maker-other-military-targets-2026-12-04/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/zelenskiy-says-ukraine-hit-russian-explosives-maker-other-military-targets-2026-12-04/</guid>
       <pubDate>Fri, 04 Dec 2026 12:36:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>FTSE hits record, set for best performance against Nasdaq in 20 years</title>
+      <link>https://www.reuters.com/world/uk/britains-ftse-100-hits-intraday-record-first-time-since-july-2026-12-04/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/uk/britains-ftse-100-hits-intraday-record-first-time-since-july-2026-12-04/</guid>
+      <pubDate>Fri, 04 Dec 2026 11:42:06 +0000</pubDate>
     </item>
     <item>
       <title>OECD lifts global growth forecasts as economy weathers energy shock</title>
