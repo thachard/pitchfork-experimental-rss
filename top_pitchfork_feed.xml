@@ -5,8 +5,16 @@
     <link>https://pitchfork.com/reviews/best/high-scoring-albums/</link>
     <description>Latest folk album reviews from Pitchfork.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 18:46:48 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 16:49:09 +0000</lastBuildDate>
     <atom:link href="https://pitchfork.com/reviews/best/high-scoring-albums/" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>American Music Club – Everclear</title>
+      <link>https://pitchfork.com/reviews/albums/american-music-club-everclear/</link>
+      <guid isPermaLink="true">https://pitchfork.com/reviews/albums/american-music-club-everclear/</guid>
+      <description>A review by Sam Sodomsky</description>
+      <author>Sam Sodomsky</author>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Slayyyter – wor$t man in america</title>
       <link>https://pitchfork.com/reviews/albums/slayyyter-worst-man-in-america/</link>
@@ -237,14 +245,6 @@
       <guid isPermaLink="true">https://pitchfork.com/reviews/albums/worldpeace-dmt-stick-around-for-tea/</guid>
       <description>A review by Samuel Hyland</description>
       <author>Samuel Hyland</author>
-      <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Teller Bank$ – NOAH</title>
-      <link>https://pitchfork.com/reviews/albums/teller-banks-noah/</link>
-      <guid isPermaLink="true">https://pitchfork.com/reviews/albums/teller-banks-noah/</guid>
-      <description>A review by Olivier Lafontant</description>
-      <author>Olivier Lafontant</author>
       <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
