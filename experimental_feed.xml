@@ -5,8 +5,16 @@
     <link>https://pitchfork.com/genre/experimental/review/</link>
     <description>Latest experimental album reviews from Pitchfork.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 18:43:09 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 21:22:26 +0000</lastBuildDate>
     <atom:link href="https://pitchfork.com/genre/experimental/review/" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Damon Locks / D-Composed – Dawning</title>
+      <link>https://pitchfork.com/reviews/albums/damon-locks-d-composed-dawning/</link>
+      <guid isPermaLink="true">https://pitchfork.com/reviews/albums/damon-locks-d-composed-dawning/</guid>
+      <description>A review by Matthew Blackwell</description>
+      <author>Matthew Blackwell</author>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Torture Methods – Dark Realities for the Quasi-Angelic</title>
       <link>https://pitchfork.com/reviews/albums/torture-methods-dark-realities-for-the-quasi-angelic/</link>
@@ -189,14 +197,6 @@
       <guid isPermaLink="true">https://pitchfork.com/reviews/albums/kaitlyn-aurelia-smith-ruin-its-not-just-music/</guid>
       <description>A review by Andrew Ryce</description>
       <author>Andrew Ryce</author>
-      <pubDate>Mon, 12 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Maxime Denuc – Club Imperiale</title>
-      <link>https://pitchfork.com/reviews/albums/maxime-denuc-club-imperiale/</link>
-      <guid isPermaLink="true">https://pitchfork.com/reviews/albums/maxime-denuc-club-imperiale/</guid>
-      <description>A review by Philip Sherburne</description>
-      <author>Philip Sherburne</author>
       <pubDate>Mon, 12 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

@@ -5,8 +5,15 @@
     <link>https://www.ft.com/fiction</link>
     <description>Fiction reviews and articles from the Financial Times.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 06 Dec 2026 18:43:31 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 21:22:45 +0000</lastBuildDate>
     <atom:link href="https://www.ft.com/fiction" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Sequels for John le Carré and Frederick Forsyth keep spy fiction out of the cold</title>
+      <link>https://www.ft.com/content/dbcc973a-95b5-441e-bcac-f6a1e6b52366</link>
+      <guid isPermaLink="true">https://www.ft.com/content/dbcc973a-95b5-441e-bcac-f6a1e6b52366</guid>
+      <description>The late great espionage novelists are honoured with continuation stories — along with a crop of thrillers involving Nazis, private eyes and the Pentagon</description>
+      <pubDate>Mon, 07 Dec 2026 05:00:15 +0000</pubDate>
+    </item>
     <item>
       <title>The best books of the week</title>
       <link>https://www.ft.com/content/19b2cbcf-4db2-4f7c-ba36-94270de66989</link>
@@ -174,13 +181,6 @@
       <guid isPermaLink="true">https://www.ft.com/content/1a38f77e-395e-4ac6-ac92-52f32385ec8b?syn-25a6b1a6=1</guid>
       <description>The author follows up ‘Lessons in Chemistry’ with an absurdist coming-of-age tale of publishing, Trumpian editors and trampled dreams</description>
       <pubDate>Mon, 02 Nov 2026 05:00:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Rhyl Poster — inside a traitor’s mind</title>
-      <link>https://www.ft.com/content/ecd04346-ab3c-4698-98fb-2e5ec01d4bca</link>
-      <guid isPermaLink="true">https://www.ft.com/content/ecd04346-ab3c-4698-98fb-2e5ec01d4bca</guid>
-      <description>Tom McCarthy’s slow-burn, hallucinatory thriller is a plausible portrait of the traumatised psyche of a legal expert turned spy</description>
-      <pubDate>Thu, 29 Oct 2026 12:00:11 +0000</pubDate>
     </item>
   </channel>
 </rss>
