@@ -5,8 +5,16 @@
     <link>https://pitchfork.com/reviews/best/high-scoring-albums/</link>
     <description>Latest folk album reviews from Pitchfork.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 23:49:36 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 20:01:47 +0000</lastBuildDate>
     <atom:link href="https://pitchfork.com/reviews/best/high-scoring-albums/" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Rockie Rode – Babylon</title>
+      <link>https://pitchfork.com/reviews/albums/rockie-rode-babylon/</link>
+      <guid isPermaLink="true">https://pitchfork.com/reviews/albums/rockie-rode-babylon/</guid>
+      <description>A review by Shaad D’Souza</description>
+      <author>Shaad D’Souza</author>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>amil raja – ephemera</title>
       <link>https://pitchfork.com/reviews/albums/amil-raja-ephemera/</link>
@@ -238,14 +246,6 @@
       <description>A review by Lily Goldberg</description>
       <author>Lily Goldberg</author>
       <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Avalanches – No Bad Memories</title>
-      <link>https://pitchfork.com/reviews/albums/the-avalanches-no-bad-memories/</link>
-      <guid isPermaLink="true">https://pitchfork.com/reviews/albums/the-avalanches-no-bad-memories/</guid>
-      <description>A review by Philip Sherburne</description>
-      <author>Philip Sherburne</author>
-      <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

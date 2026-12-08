@@ -5,8 +5,22 @@
     <link>https://www.ft.com/fiction</link>
     <description>Fiction reviews and articles from the Financial Times.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 07 Dec 2026 23:48:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 20:00:20 +0000</lastBuildDate>
     <atom:link href="https://www.ft.com/fiction" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Welcome back to Dawn Powell’s searing satires of New York literary life</title>
+      <link>https://www.ft.com/content/ab0dfbde-998a-4c14-8403-599d11b67b1b</link>
+      <guid isPermaLink="true">https://www.ft.com/content/ab0dfbde-998a-4c14-8403-599d11b67b1b</guid>
+      <description>Her darkly comic style made her Hemingway’s favourite writer of the day but, as these timely reissues show, there was warmth behind the cynicism</description>
+      <pubDate>Tue, 08 Dec 2026 17:00:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>Alone with a Book by Tessa Hadley — a personal temple to literacy and literature</title>
+      <link>https://www.ft.com/content/1eb0a542-d1ba-4c1b-bc13-20a7451df668</link>
+      <guid isPermaLink="true">https://www.ft.com/content/1eb0a542-d1ba-4c1b-bc13-20a7451df668</guid>
+      <description>The author explores the influences that have shaped her fiction, from childhood encounters with Ladybird books to the complexities of Alice Munro</description>
+      <pubDate>Tue, 08 Dec 2026 12:00:04 +0000</pubDate>
+    </item>
     <item>
       <title>Sequels for John le Carré and Frederick Forsyth keep spy fiction out of the cold</title>
       <link>https://www.ft.com/content/dbcc973a-95b5-441e-bcac-f6a1e6b52366</link>
@@ -167,20 +181,6 @@
       <guid isPermaLink="true">https://www.ft.com/content/5e49f0f3-f66e-44fd-989a-c1fdeec9b433</guid>
       <description>Tracy Daugherty’s biography dismantles the legend of the solitary, blood-soaked gunslinger and finds a writer shaped by privilege, patronage and literary connections</description>
       <pubDate>Fri, 06 Nov 2026 13:02:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>Lessons in Harmony by Jonathan Coe — notes between nations</title>
-      <link>https://www.ft.com/content/109ece27-5b98-4cea-8b11-c95e29267d53</link>
-      <guid isPermaLink="true">https://www.ft.com/content/109ece27-5b98-4cea-8b11-c95e29267d53</guid>
-      <description>A witty historical novel turns the real-life relationship between Ralph Vaughan Williams and Maurice Ravel into a meditation on art, nationhood and love</description>
-      <pubDate>Thu, 05 Nov 2026 05:00:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>Peck &amp; Peck by Bonnie Garmus — poetry and posturing in ’80s New York</title>
-      <link>https://www.ft.com/content/1a38f77e-395e-4ac6-ac92-52f32385ec8b?syn-25a6b1a6=1</link>
-      <guid isPermaLink="true">https://www.ft.com/content/1a38f77e-395e-4ac6-ac92-52f32385ec8b?syn-25a6b1a6=1</guid>
-      <description>The author follows up ‘Lessons in Chemistry’ with an absurdist coming-of-age tale of publishing, Trumpian editors and trampled dreams</description>
-      <pubDate>Mon, 02 Nov 2026 05:00:08 +0000</pubDate>
     </item>
   </channel>
 </rss>

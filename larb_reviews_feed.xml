@@ -5,7 +5,7 @@
     <link>https://lareviewofbooks.org/articles/reviews/</link>
     <description>Book reviews from the Los Angeles Review of Books.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 23:49:57 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 20:02:08 +0000</lastBuildDate>
     <atom:link href="https://lareviewofbooks.org/articles/reviews/" rel="self" type="application/rss+xml"/>
     <item>
       <title>Murky Effects</title>
@@ -13,6 +13,20 @@
       <guid isPermaLink="true">https://lareviewofbooks.org/article/gwendoline-riley-palm-house-friendship-london-novel-review/</guid>
       <description>A novel of desire and domestic disorder amid a disintegrating literary establishment.</description>
       <pubDate>Mon, 18 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>History Cried over My Tears</title>
+      <link>https://lareviewofbooks.org/article/relations-circle-elias-khoury-yasmeen-hanoosh-lebanese-novel/</link>
+      <guid isPermaLink="true">https://lareviewofbooks.org/article/relations-circle-elias-khoury-yasmeen-hanoosh-lebanese-novel/</guid>
+      <description>Lebanese author Elias Khoury’s newly translated novel is a surreal prose poem about identity and belonging.</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Next Manifestations of the Ancient Now</title>
+      <link>https://lareviewofbooks.org/article/armand-schwerner-tablets-translated-peter-oleary-onlikenesses-poetry/</link>
+      <guid isPermaLink="true">https://lareviewofbooks.org/article/armand-schwerner-tablets-translated-peter-oleary-onlikenesses-poetry/</guid>
+      <description>Two recently issued poetry books capture a ‘startling attunement to the starling-quick wonderment’ of witnessing, understanding, and translating the world around us.</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>The Good Long Look</title>
@@ -29,6 +43,13 @@
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>California Sons: Miriam Pawel’s “The Browns of California”</title>
+      <link>https://lareviewofbooks.org/article/california-sons-miriam-pawels-the-browns-of-california/</link>
+      <guid isPermaLink="true">https://lareviewofbooks.org/article/california-sons-miriam-pawels-the-browns-of-california/</guid>
+      <description>Jake Wertz reviews “The Browns of California,” a four-generation biography of the Brown family and a portrait of the state they shaped.</description>
+      <pubDate>Wed, 17 Oct 2018 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>The Origins of Genre</title>
       <link>https://lareviewofbooks.org/article/michael-dirda-great-age-storytelling-genre-fiction-victorian/</link>
       <guid isPermaLink="true">https://lareviewofbooks.org/article/michael-dirda-great-age-storytelling-genre-fiction-victorian/</guid>
@@ -41,13 +62,6 @@
       <guid isPermaLink="true">https://lareviewofbooks.org/article/paradis-burns-pol-guasch-love-disease-sex-climate/</guid>
       <description>A not-so-speculative novel that untangles friendship, sex, climate catastrophe, and a mysterious virus.</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>California Sons: Miriam Pawel’s “The Browns of California”</title>
-      <link>https://lareviewofbooks.org/article/california-sons-miriam-pawels-the-browns-of-california/</link>
-      <guid isPermaLink="true">https://lareviewofbooks.org/article/california-sons-miriam-pawels-the-browns-of-california/</guid>
-      <description>Jake Wertz reviews “The Browns of California,” a four-generation biography of the Brown family and a portrait of the state they shaped.</description>
-      <pubDate>Wed, 17 Oct 2018 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>The Gigantic Wheel of History</title>
@@ -90,20 +104,6 @@
       <guid isPermaLink="true">https://lareviewofbooks.org/article/on-future-species-adrian-woolfson-alive-melanie-challenger/</guid>
       <description>Two new books by major biological theorists show how little we agree on the nature of life.</description>
       <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>You Will Just Have to Make Do with the Rest of Your Life</title>
-      <link>https://lareviewofbooks.org/article/anita-brookner-art-life-hermione-lee-novelist-biography/</link>
-      <guid isPermaLink="true">https://lareviewofbooks.org/article/anita-brookner-art-life-hermione-lee-novelist-biography/</guid>
-      <description>A new biography of Anita Brookner gives us tantalizing glimpses of the novelist’s resolutely solitary life.</description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Mr. Fielder, I’m Ready for My Close-Up</title>
-      <link>https://lareviewofbooks.org/article/elizabeth-holmes-you-can-see-everything-fielder-seyfriend/</link>
-      <guid isPermaLink="true">https://lareviewofbooks.org/article/elizabeth-holmes-you-can-see-everything-fielder-seyfriend/</guid>
-      <description>They’re playing a character Elizabeth Holmes created.</description>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
