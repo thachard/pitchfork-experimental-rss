@@ -5,8 +5,15 @@
     <link>https://www.ft.com/fiction</link>
     <description>Fiction reviews and articles from the Financial Times.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 21:56:07 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 23:02:50 +0000</lastBuildDate>
     <atom:link href="https://www.ft.com/fiction" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>On Thin Ice by Peter Stamm — fragile relationships in an uncertain world</title>
+      <link>https://www.ft.com/content/a78beef7-9387-40c3-8ff6-95b8769aa46e</link>
+      <guid isPermaLink="true">https://www.ft.com/content/a78beef7-9387-40c3-8ff6-95b8769aa46e</guid>
+      <description>In the Swiss writer’s latest set of sparely written short stories, often random encounters play out against a typically pervasive existential angst</description>
+      <pubDate>Wed, 09 Dec 2026 13:30:01 +0000</pubDate>
+    </item>
     <item>
       <title>Welcome back to Dawn Powell’s searing satires of New York literary life</title>
       <link>https://www.ft.com/content/ab0dfbde-998a-4c14-8403-599d11b67b1b</link>
@@ -174,13 +181,6 @@
       <guid isPermaLink="true">https://www.ft.com/content/b72d6b46-4f8c-4149-8b20-f758d9c82d23?syn-25a6b1a6=1</guid>
       <description>The 81-year-old science fiction author who has won acclaim as a genre-busting prose stylist is the oldest winner of the award, for a post-apocalyptic novel that ‘leaves you with a twinge of optimism’</description>
       <pubDate>Mon, 09 Nov 2026 21:57:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>Cormac McCarthy: A Legacy Revisited — the making of a myth</title>
-      <link>https://www.ft.com/content/5e49f0f3-f66e-44fd-989a-c1fdeec9b433</link>
-      <guid isPermaLink="true">https://www.ft.com/content/5e49f0f3-f66e-44fd-989a-c1fdeec9b433</guid>
-      <description>Tracy Daugherty’s biography dismantles the legend of the solitary, blood-soaked gunslinger and finds a writer shaped by privilege, patronage and literary connections</description>
-      <pubDate>Fri, 06 Nov 2026 13:02:07 +0000</pubDate>
     </item>
   </channel>
 </rss>

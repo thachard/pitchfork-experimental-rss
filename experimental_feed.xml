@@ -5,8 +5,16 @@
     <link>https://pitchfork.com/genre/experimental/review/</link>
     <description>Latest experimental album reviews from Pitchfork.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 21:55:47 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 23:02:31 +0000</lastBuildDate>
     <atom:link href="https://pitchfork.com/genre/experimental/review/" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Éliane Radigue – Occam XIII, Occam River XI, Occam V</title>
+      <link>https://pitchfork.com/reviews/albums/eliane-radigue-occam-xiii-occam-river-xi-occam-v/</link>
+      <guid isPermaLink="true">https://pitchfork.com/reviews/albums/eliane-radigue-occam-xiii-occam-river-xi-occam-v/</guid>
+      <description>A review by Vanessa Ague</description>
+      <author>Vanessa Ague</author>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Damon Locks / D-Composed – Dawning</title>
       <link>https://pitchfork.com/reviews/albums/damon-locks-d-composed-dawning/</link>
@@ -189,14 +197,6 @@
       <guid isPermaLink="true">https://pitchfork.com/reviews/albums/marina-herlop-dja-dja/</guid>
       <description>A review by Matthew Blackwell</description>
       <author>Matthew Blackwell</author>
-      <pubDate>Mon, 12 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Kaitlyn Aurelia Smith – RUIN: It’s Not Just Music</title>
-      <link>https://pitchfork.com/reviews/albums/kaitlyn-aurelia-smith-ruin-its-not-just-music/</link>
-      <guid isPermaLink="true">https://pitchfork.com/reviews/albums/kaitlyn-aurelia-smith-ruin-its-not-just-music/</guid>
-      <description>A review by Andrew Ryce</description>
-      <author>Andrew Ryce</author>
       <pubDate>Mon, 12 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
