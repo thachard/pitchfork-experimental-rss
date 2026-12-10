@@ -5,13 +5,20 @@
     <link>https://www.ctvnews.ca/toronto/politics/toronto-city-hall/</link>
     <description>Toronto City Hall coverage from CTV News Toronto.</description>
     <language>en-ca</language>
-    <lastBuildDate>Wed, 09 Dec 2026 23:04:08 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:09:54 +0000</lastBuildDate>
     <atom:link href="https://www.ctvnews.ca/toronto/politics/toronto-city-hall/" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Doug Ford says Queen’s Park could put minister in charge of Toronto amid financial woes</title>
+      <link>https://www.ctvnews.ca/toronto/article/ford-says-government-could-put-minister-in-charge-of-toronto-to-straighten-out-their-house/</link>
+      <guid isPermaLink="true">https://www.ctvnews.ca/toronto/article/ford-says-government-could-put-minister-in-charge-of-toronto-to-straighten-out-their-house/</guid>
+      <description></description>
+      <pubDate>Wed, 09 Dec 2026 23:52:07 +0000</pubDate>
+    </item>
     <item>
       <title>FIFA World Cup in Toronto estimated to come in nearly $10 million under budget: staff report</title>
       <link>https://www.ctvnews.ca/toronto/politics/toronto-city-hall/article/fifa-world-cup-in-toronto-estimated-to-come-in-nearly-10-million-under-budget-staff-report/</link>
       <guid isPermaLink="true">https://www.ctvnews.ca/toronto/politics/toronto-city-hall/article/fifa-world-cup-in-toronto-estimated-to-come-in-nearly-10-million-under-budget-staff-report/</guid>
-      <description></description>
+      <description>The final cost of hosting the 2026 FIFA World Cup in Toronto is estimated to come in below the projected $380 million, according to a newly released report from city staff.</description>
       <pubDate>Wed, 09 Dec 2026 14:24:26 +0000</pubDate>
     </item>
     <item>
@@ -104,13 +111,6 @@
       <guid isPermaLink="true">https://www.ctvnews.ca/toronto/politics/toronto-city-hall/article/mayor-chow-lays-out-vision-for-new-term-malik-elected-as-new-speaker/</guid>
       <description>Toronto Mayor Olivia Chow says she is planning to fulfill in the next four years the mandate given to her by residents: to make the city “more caring, more affordable, and safer.”</description>
       <pubDate>Thu, 19 Nov 2026 11:33:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>Can advocates elected to Toronto council help fix housing and homelessness crisis?</title>
-      <link>https://www.ctvnews.ca/toronto/local/article/can-advocates-elected-to-toronto-council-help-fix-housing-and-homelessness-crisis/</link>
-      <guid isPermaLink="true">https://www.ctvnews.ca/toronto/local/article/can-advocates-elected-to-toronto-council-help-fix-housing-and-homelessness-crisis/</guid>
-      <description>Toronto’s newly elected council includes several prominent tenant and housing rights activists and advocates for the city’s homeless population who say they will bring the kind of first-hand outreach experience to the table that council needs.</description>
-      <pubDate>Wed, 18 Nov 2026 11:55:30 +0000</pubDate>
     </item>
   </channel>
 </rss>
