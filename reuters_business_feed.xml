@@ -5,8 +5,14 @@
     <link>https://www.reuters.com/business/</link>
     <description>Reuters Business news.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 02:46:36 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 03:27:07 +0000</lastBuildDate>
     <atom:link href="https://www.reuters.com/business/" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>US lawmakers blast Nvidia despite new move to fight chip smuggling</title>
+      <link>https://www.reuters.com/business/us-lawmakers-grill-nvidia-ceo-classified-intelligence-briefing-2026-12-10/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/us-lawmakers-grill-nvidia-ceo-classified-intelligence-briefing-2026-12-10/</guid>
+      <pubDate>Fri, 11 Dec 2026 02:34:38 +0000</pubDate>
+    </item>
     <item>
       <title>Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen</title>
       <link>https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/</link>
@@ -36,12 +42,6 @@
       <link>https://www.reuters.com/business/aerospace-defense/canada-says-it-wants-airbus-make-stretched-version-a220-jet-2026-12-10/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/aerospace-defense/canada-says-it-wants-airbus-make-stretched-version-a220-jet-2026-12-10/</guid>
       <pubDate>Thu, 10 Dec 2026 23:47:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Nvidia CEO vows tighter chip security as lawmakers blast weaknesses in safeguards</title>
-      <link>https://www.reuters.com/business/us-lawmakers-grill-nvidia-ceo-classified-intelligence-briefing-2026-12-10/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/us-lawmakers-grill-nvidia-ceo-classified-intelligence-briefing-2026-12-10/</guid>
-      <pubDate>Thu, 10 Dec 2026 22:57:24 +0000</pubDate>
     </item>
     <item>
       <title>Britain tightens rules for lower-skilled hiring from abroad</title>
@@ -86,12 +86,6 @@
       <pubDate>Thu, 10 Dec 2026 20:30:45 +0000</pubDate>
     </item>
     <item>
-      <title>Oil settles higher as tanker attacks outweigh oversupply concerns</title>
-      <link>https://www.reuters.com/business/energy/oil-drifts-down-supply-outlook-stronger-dollar-2026-12-10/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/energy/oil-drifts-down-supply-outlook-stronger-dollar-2026-12-10/</guid>
-      <pubDate>Thu, 10 Dec 2026 20:20:01 +0000</pubDate>
-    </item>
-    <item>
       <title>Nvidia-backed Nscale halts work on Anthropic data center over funding crunch</title>
       <link>https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/</guid>
@@ -134,12 +128,6 @@
       <pubDate>Thu, 10 Dec 2026 16:41:06 +0000</pubDate>
     </item>
     <item>
-      <title>Fed raises rates, sees more hikes coming; Warsh says inflation is too high</title>
-      <link>https://www.reuters.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-2026-12-09/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-2026-12-09/</guid>
-      <pubDate>Thu, 10 Dec 2026 16:40:42 +0000</pubDate>
-    </item>
-    <item>
       <title>Putin on Ukraine war, the Russian economy and relations with the US</title>
       <link>https://www.reuters.com/business/aerospace-defense/putin-takes-questions-ukraine-war-annual-press-conference-phone-in-2026-12-10/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/aerospace-defense/putin-takes-questions-ukraine-war-annual-press-conference-phone-in-2026-12-10/</guid>
@@ -177,8 +165,8 @@
     </item>
     <item>
       <title>Romania&apos;s Nuclearelectrica drops US NuScale from SMR nuclear power plant project</title>
-      <link>https://www.reuters.com/business/energy/romanias-nuclearelectrica-drops-us-nuscale-smr-nuclear-power-plant-project-2026-12-09/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/energy/romanias-nuclearelectrica-drops-us-nuscale-smr-nuclear-power-plant-project-2026-12-09/</guid>
+      <link>https://news.google.com/rss/articles/CBMixAFBVV95cUxQeFl3WHliVlh0VTdSSmFhQmdRMHlFWEVtR2Z0OVJoZ2xiOGhMY2hlVWN4M0xBNXMySnNiME5DUWJKWFNGX2R6SUZwN2FmWTh2Rnpid3NXV2x6emVOSzBESXdQZVBFLU5TMl9LR0t3VHAtbVR4Yk1BMnBiVXpkMnlEaXQ2WGR3UzQ2MGZmdTk0blhJNWtvb1d2MUIwZU9ENXp6OFJUVmpZRi02dktxSF9xa2dMcVM0UUoxeWVnQ2NtVTV4ODdf?oc=5</link>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMixAFBVV95cUxQeFl3WHliVlh0VTdSSmFhQmdRMHlFWEVtR2Z0OVJoZ2xiOGhMY2hlVWN4M0xBNXMySnNiME5DUWJKWFNGX2R6SUZwN2FmWTh2Rnpid3NXV2x6emVOSzBESXdQZVBFLU5TMl9LR0t3VHAtbVR4Yk1BMnBiVXpkMnlEaXQ2WGR3UzQ2MGZmdTk0blhJNWtvb1d2MUIwZU9ENXp6OFJUVmpZRi02dktxSF9xa2dMcVM0UUoxeWVnQ2NtVTV4ODdf?oc=5</guid>
       <pubDate>Thu, 10 Dec 2026 10:52:33 +0000</pubDate>
     </item>
     <item>
@@ -186,6 +174,12 @@
       <link>https://www.reuters.com/business/aerospace-defense/china-flexes-military-muscle-zhuhai-air-show-us-rivalry-intensifies-2026-12-10/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/aerospace-defense/china-flexes-military-muscle-zhuhai-air-show-us-rivalry-intensifies-2026-12-10/</guid>
       <pubDate>Thu, 10 Dec 2026 06:50:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>Oil settles higher as tanker attacks outweigh oversupply concerns</title>
+      <link>https://www.reuters.com/business/energy/oil-drifts-down-supply-outlook-stronger-dollar-2026-12-10/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/energy/oil-drifts-down-supply-outlook-stronger-dollar-2026-12-10/</guid>
+      <pubDate>Thu, 10 Dec 2026 02:35:00 +0000</pubDate>
     </item>
     <item>
       <title>S&amp;P 500 finishes near flat after Fed raises rates, flags more hikes</title>
@@ -206,6 +200,12 @@
       <pubDate>Wed, 09 Dec 2026 23:15:23 +0000</pubDate>
     </item>
     <item>
+      <title>Oil settles $1 lower on hefty US crude stock build</title>
+      <link>https://www.reuters.com/business/energy/oil-edges-lower-us-crude-fuel-inventories-rise-2026-12-09/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/energy/oil-edges-lower-us-crude-fuel-inventories-rise-2026-12-09/</guid>
+      <pubDate>Wed, 09 Dec 2026 22:26:59 +0000</pubDate>
+    </item>
+    <item>
       <title>Chinese brands take aim at Australia&apos;s beloved &apos;ute&apos; trucks</title>
       <link>https://www.reuters.com/business/autos-transportation/chinese-brands-take-aim-australias-beloved-ute-trucks-2026-12-09/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/autos-transportation/chinese-brands-take-aim-australias-beloved-ute-trucks-2026-12-09/</guid>
@@ -222,12 +222,6 @@
       <link>https://www.reuters.com/business/energy/shell-talks-with-buyers-looking-to-restart-idled-louisiana-refinery-sources-say-2026-12-09/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/energy/shell-talks-with-buyers-looking-to-restart-idled-louisiana-refinery-sources-say-2026-12-09/</guid>
       <pubDate>Wed, 09 Dec 2026 21:14:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>Oil settles $1 lower on hefty US crude stock build</title>
-      <link>https://www.reuters.com/business/energy/oil-edges-lower-us-crude-fuel-inventories-rise-2026-12-09/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/energy/oil-edges-lower-us-crude-fuel-inventories-rise-2026-12-09/</guid>
-      <pubDate>Wed, 09 Dec 2026 20:29:49 +0000</pubDate>
     </item>
     <item>
       <title>Venezuela warns Guyana against resuming exploration in offshore oil block</title>
@@ -308,6 +302,12 @@
       <pubDate>Wed, 09 Dec 2026 11:15:44 +0000</pubDate>
     </item>
     <item>
+      <title>Fed raises rates, sees more hikes coming; Warsh says inflation is too high</title>
+      <link>https://www.reuters.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-2026-12-09/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-2026-12-09/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:04:00 +0000</pubDate>
+    </item>
+    <item>
       <title>US crude production to hit record high for fourth straight year in 2026, EIA says</title>
       <link>https://www.reuters.com/business/energy/us-crude-production-hit-record-high-fourth-straight-year-2026-eia-says-2026-12-09/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/energy/us-crude-production-hit-record-high-fourth-straight-year-2026-eia-says-2026-12-09/</guid>
@@ -342,12 +342,6 @@
       <link>https://www.reuters.com/business/energy/north-asian-refiners-sell-2027-diesel-jet-fuel-higher-premiums-2026-12-09/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/energy/north-asian-refiners-sell-2027-diesel-jet-fuel-higher-premiums-2026-12-09/</guid>
       <pubDate>Wed, 09 Dec 2026 04:43:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Authorities race to contain spread of Nipah virus in southern India</title>
-      <link>https://www.reuters.com/business/healthcare-pharmaceuticals/authorities-race-contain-spread-nipah-southern-india-2026-12-09/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/healthcare-pharmaceuticals/authorities-race-contain-spread-nipah-southern-india-2026-12-09/</guid>
-      <pubDate>Wed, 09 Dec 2026 04:19:27 +0000</pubDate>
     </item>
     <item>
       <title>Trump aide emails Fed board members seeking rate cuts, CNBC reports</title>
@@ -447,8 +441,8 @@
     </item>
     <item>
       <title>Wall Street indexes advance as tech rebounds, investors await Fed decision</title>
-      <link>https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1FneVpBMk4tTDlmeVlqeWFZRkZfMFBlMnBmUFZlQkZ6cXFpQzRldDBweGVrWVlkYnF6UDA1bHJFbGdWSENkZTFyeDNrVFlqVUlfQXNYMmZwY0ZlVWtFNTYzWHpYUFo3Yy1BYkNJQ1ZpeVNXVVFuVTZXdEc3eWZ3WjV5X0xqRlZuM0FLMlNZMTZqSzVHRGFZR0Ywaw?oc=5</link>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1FneVpBMk4tTDlmeVlqeWFZRkZfMFBlMnBmUFZlQkZ6cXFpQzRldDBweGVrWVlkYnF6UDA1bHJFbGdWSENkZTFyeDNrVFlqVUlfQXNYMmZwY0ZlVWtFNTYzWHpYUFo3Yy1BYkNJQ1ZpeVNXVVFuVTZXdEc3eWZ3WjV5X0xqRlZuM0FLMlNZMTZqSzVHRGFZR0Ywaw?oc=5</guid>
+      <link>https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/</guid>
       <pubDate>Tue, 08 Dec 2026 11:02:00 +0000</pubDate>
     </item>
     <item>
@@ -471,8 +465,8 @@
     </item>
     <item>
       <title>US in talks with Glencore, First Quantum to build copper smelter, FT reports</title>
-      <link>https://www.reuters.com/business/retail-consumer/us-talks-with-glencore-first-quantum-build-copper-smelter-ft-reports-2026-12-08/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/retail-consumer/us-talks-with-glencore-first-quantum-build-copper-smelter-ft-reports-2026-12-08/</guid>
+      <link>https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMFhWbTM0NWJxR1NuUkFIWVJLdVY0V1UxRlV2LXk4UHZqM0d4ZHRzNk05bGdYSy1TSkJqSHVYTGdweGVPOVB5cVU2YTdISkFZcWxMVUpZd3VnaG0tcHdBYVlfVnFGWTdNOEVyTGVJUDNvZGFaQm1qTWhpQldzdXFiRnFIWkEzR2hDYUx3OXJlclQxdmtiLXdpdnloVmFIeUVKMmU1LURNdmNiWTVEUmJxQ25SM2NsRm45YmFTUkFfVnF3cmtCVnR0TA?oc=5</link>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMFhWbTM0NWJxR1NuUkFIWVJLdVY0V1UxRlV2LXk4UHZqM0d4ZHRzNk05bGdYSy1TSkJqSHVYTGdweGVPOVB5cVU2YTdISkFZcWxMVUpZd3VnaG0tcHdBYVlfVnFGWTdNOEVyTGVJUDNvZGFaQm1qTWhpQldzdXFiRnFIWkEzR2hDYUx3OXJlclQxdmtiLXdpdnloVmFIeUVKMmU1LURNdmNiWTVEUmJxQ25SM2NsRm45YmFTUkFfVnF3cmtCVnR0TA?oc=5</guid>
       <pubDate>Tue, 08 Dec 2026 05:48:07 +0000</pubDate>
     </item>
     <item>
@@ -498,6 +492,12 @@
       <link>https://www.reuters.com/business/healthcare-pharmaceuticals/toronto-public-health-agency-declares-mpox-outbreak-urges-vaccination-2026-12-07/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/healthcare-pharmaceuticals/toronto-public-health-agency-declares-mpox-outbreak-urges-vaccination-2026-12-07/</guid>
       <pubDate>Mon, 07 Dec 2026 22:32:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>Oil settles down almost 2% on mixed supply outlook</title>
+      <link>https://www.reuters.com/business/energy/oil-slips-third-session-concerns-about-rising-supplies-us-economy-2026-12-07/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/energy/oil-slips-third-session-concerns-about-rising-supplies-us-economy-2026-12-07/</guid>
+      <pubDate>Mon, 07 Dec 2026 22:04:39 +0000</pubDate>
     </item>
     <item>
       <title>UN water talks seek momentum after climate summit divisions</title>

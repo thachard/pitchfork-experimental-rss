@@ -5,8 +5,14 @@
     <link>https://www.reuters.com/world/</link>
     <description>Reuters World news.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 02:44:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 03:25:14 +0000</lastBuildDate>
     <atom:link href="https://www.reuters.com/world/" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>EXCLUSIVE: Megaspeed disavowed indicted Chinese exec, but records show business dealings</title>
+      <link>https://www.reuters.com/world/china/megaspeed-disavowed-indicted-chinese-exec-records-show-business-dealings-2026-12-10/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/china/megaspeed-disavowed-indicted-chinese-exec-records-show-business-dealings-2026-12-10/</guid>
+      <pubDate>Fri, 11 Dec 2026 02:59:28 +0000</pubDate>
+    </item>
     <item>
       <title>Britain publishes draft AI safety standards before G20 talks</title>
       <link>https://www.reuters.com/world/britain-publishes-draft-ai-safety-standards-before-g20-talks-2026-12-10/</link>
@@ -20,16 +26,10 @@
       <pubDate>Fri, 11 Dec 2026 01:47:52 +0000</pubDate>
     </item>
     <item>
-      <title>Stocks slide on AI financing worries; bonds and dollar gain</title>
-      <link>https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/</guid>
-      <pubDate>Fri, 11 Dec 2026 01:31:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>EXCLUSIVE: Megaspeed disavowed indicted Chinese exec, but records show business dealings</title>
-      <link>https://www.reuters.com/world/china/megaspeed-disavowed-indicted-chinese-exec-records-show-business-dealings-2026-12-10/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/china/megaspeed-disavowed-indicted-chinese-exec-records-show-business-dealings-2026-12-10/</guid>
-      <pubDate>Fri, 11 Dec 2026 00:33:37 +0000</pubDate>
+      <title>Poll on next UN leader delayed as Britain holds firm against UAE, sources say</title>
+      <link>https://www.reuters.com/world/china/un-delay-poll-next-leader-britain-holds-firm-against-uae-candidate-sources-say-2026-12-10/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/china/un-delay-poll-next-leader-britain-holds-firm-against-uae-candidate-sources-say-2026-12-10/</guid>
+      <pubDate>Fri, 11 Dec 2026 00:15:15 +0000</pubDate>
     </item>
     <item>
       <title>Trump congratulates Israel&apos;s new PM Eisenkot</title>
@@ -182,12 +182,6 @@
       <pubDate>Thu, 10 Dec 2026 11:24:20 +0000</pubDate>
     </item>
     <item>
-      <title>Humanoid robot soldier wows China air show, but combat use may be years away</title>
-      <link>https://www.reuters.com/world/china/humanoid-robot-soldier-wows-china-air-show-combat-use-may-be-years-away-2026-12-10/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/china/humanoid-robot-soldier-wows-china-air-show-combat-use-may-be-years-away-2026-12-10/</guid>
-      <pubDate>Thu, 10 Dec 2026 10:56:48 +0000</pubDate>
-    </item>
-    <item>
       <title>India, Canada seek safeguards for intelligence sharing after 2023 rupture</title>
       <link>https://www.reuters.com/world/americas/india-canada-seek-safeguards-intelligence-sharing-after-2023-rupture-2026-12-10/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/americas/india-canada-seek-safeguards-intelligence-sharing-after-2023-rupture-2026-12-10/</guid>
@@ -218,6 +212,12 @@
       <pubDate>Thu, 10 Dec 2026 05:43:08 +0000</pubDate>
     </item>
     <item>
+      <title>Humanoid robot soldier wows China air show, but combat use may be years away</title>
+      <link>https://www.reuters.com/world/china/humanoid-robot-soldier-wows-china-air-show-combat-use-may-be-years-away-2026-12-10/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/china/humanoid-robot-soldier-wows-china-air-show-combat-use-may-be-years-away-2026-12-10/</guid>
+      <pubDate>Thu, 10 Dec 2026 01:47:00 +0000</pubDate>
+    </item>
+    <item>
       <title>UK RICS house price gauge falls to lowest since late 2023 as demand ebbs</title>
       <link>https://www.reuters.com/world/uk/uk-rics-house-price-gauge-falls-lowest-since-late-2023-demand-ebbs-2026-12-10/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/uk/uk-rics-house-price-gauge-falls-lowest-since-late-2023-demand-ebbs-2026-12-10/</guid>
@@ -227,7 +227,7 @@
       <title>US Senate fails to advance its own government funding bill to avert a shutdown</title>
       <link>https://www.reuters.com/world/us/us-senate-fails-advance-its-own-government-funding-bill-avert-shutdown-2026-12-10/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/us/us-senate-fails-advance-its-own-government-funding-bill-avert-shutdown-2026-12-10/</guid>
-      <pubDate>Thu, 10 Dec 2026 00:04:00 +0000</pubDate>
+      <pubDate>Thu, 10 Dec 2026 00:06:10 +0000</pubDate>
     </item>
     <item>
       <title>Brazil holds rates again, keeps cautious stance despite slowing economy</title>
@@ -363,8 +363,8 @@
     </item>
     <item>
       <title>EXCLUSIVE: China approves first US gallium shipment since 2023, sources say</title>
-      <link>https://www.reuters.com/world/china/china-approves-first-us-gallium-shipment-since-2023-sources-say-2026-12-08/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/china/china-approves-first-us-gallium-shipment-since-2023-sources-say-2026-12-08/</guid>
+      <link>https://news.google.com/rss/articles/CBMisAFBVV95cUxNWUtwUnZSSnJsNlVMalFrWmtwZGdrMC1qbnRpU3ktSl9yN0xzN1h3QnZhOFphUV8xb01DT0NTWDFmZ05QcFlQSFN5WWZVUmp5Skd4TXN4SjhPSU12M2FDbl82NGMyVGpWWXVtbmViMExJTFJHOFZqTW8tYk1CTUtjQWpCRkU3RW9FSFo4djlFWlRDR2JZUnc0WnIwNzBrT1JHdGY5Ry1wcV9MRVU5cmpaWQ?oc=5</link>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMisAFBVV95cUxNWUtwUnZSSnJsNlVMalFrWmtwZGdrMC1qbnRpU3ktSl9yN0xzN1h3QnZhOFphUV8xb01DT0NTWDFmZ05QcFlQSFN5WWZVUmp5Skd4TXN4SjhPSU12M2FDbl82NGMyVGpWWXVtbmViMExJTFJHOFZqTW8tYk1CTUtjQWpCRkU3RW9FSFo4djlFWlRDR2JZUnc0WnIwNzBrT1JHdGY5Ry1wcV9MRVU5cmpaWQ?oc=5</guid>
       <pubDate>Tue, 08 Dec 2026 15:12:21 +0000</pubDate>
     </item>
     <item>
@@ -519,8 +519,8 @@
     </item>
     <item>
       <title>Ecuador court extends suspension of opposition Citizen Revolution movement by 15 months</title>
-      <link>https://www.reuters.com/world/americas/ecuador-court-extends-suspension-opposition-citizen-revolution-movement-by-15-2026-12-06/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/americas/ecuador-court-extends-suspension-opposition-citizen-revolution-movement-by-15-2026-12-06/</guid>
+      <link>https://news.google.com/rss/articles/CBMixwFBVV95cUxPS00yVHJFUVdnVktQbW1QQUpsWDZOcGQwU2JMYmY0aDZXSHZEel91TnJZVlI5V01EcVRJRmRBZldjWU45enZaVkRiY0h5VFdFNkhHM3c4MXpmVHVORm5zajNLX1BERE1GX2VFeDlvZktXWi10ODR0WGN4LUlCb1ZsTEpvOG0wdDZibUhIdFpyRGdnbl9taHZlYTByWE9XSlVUWEhRbXNhUnRWWHcxUTUyOTVBR2J4dnA2RFlfLUMtcURwTjVrNVdZ?oc=5</link>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMixwFBVV95cUxPS00yVHJFUVdnVktQbW1QQUpsWDZOcGQwU2JMYmY0aDZXSHZEel91TnJZVlI5V01EcVRJRmRBZldjWU45enZaVkRiY0h5VFdFNkhHM3c4MXpmVHVORm5zajNLX1BERE1GX2VFeDlvZktXWi10ODR0WGN4LUlCb1ZsTEpvOG0wdDZibUhIdFpyRGdnbl9taHZlYTByWE9XSlVUWEhRbXNhUnRWWHcxUTUyOTVBR2J4dnA2RFlfLUMtcURwTjVrNVdZ?oc=5</guid>
       <pubDate>Sun, 06 Dec 2026 21:25:43 +0000</pubDate>
     </item>
     <item>
@@ -543,8 +543,8 @@
     </item>
     <item>
       <title>WHO&apos;s Tedros says two workers killed carrying Congo relief supplies</title>
-      <link>https://www.reuters.com/world/africa/two-workers-transporting-ebola-supplies-killed-congo-attack-whos-tedros-says-2026-12-06/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/africa/two-workers-transporting-ebola-supplies-killed-congo-attack-whos-tedros-says-2026-12-06/</guid>
+      <link>https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSlpzVWdPX1BRQms5VnVDdGVEbUU0U3JfSUhSR2VrdkxIdVoxZWw3eWFjREwtcldsOUp4azZrMFFKd0t3WVJCYTNJaS04TllHVm9kWUptZkRvaDREVHVxOWNRcDFfMjFtV0Fka1U3YXI3cEJfQVQ5NzFHN29XSnQ0Qm9BUlFYdFhka0pEMi1tQ1oxOERXeUExUXVFQUxKelp5cGMwdDFlYnp3UW9vZlhpNEltdmI5RXpOVmpBbHM2VEhXUzQ?oc=5</link>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSlpzVWdPX1BRQms5VnVDdGVEbUU0U3JfSUhSR2VrdkxIdVoxZWw3eWFjREwtcldsOUp4azZrMFFKd0t3WVJCYTNJaS04TllHVm9kWUptZkRvaDREVHVxOWNRcDFfMjFtV0Fka1U3YXI3cEJfQVQ5NzFHN29XSnQ0Qm9BUlFYdFhka0pEMi1tQ1oxOERXeUExUXVFQUxKelp5cGMwdDFlYnp3UW9vZlhpNEltdmI5RXpOVmpBbHM2VEhXUzQ?oc=5</guid>
       <pubDate>Sun, 06 Dec 2026 11:52:26 +0000</pubDate>
     </item>
     <item>
@@ -591,8 +591,8 @@
     </item>
     <item>
       <title>Kremlin says it wants Europeans to clarify their position on Ukraine talks, state media report</title>
-      <link>https://www.reuters.com/world/europe/kremlin-says-it-wants-europeans-clarify-their-position-ukraine-talks-state-media-2026-12-05/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/europe/kremlin-says-it-wants-europeans-clarify-their-position-ukraine-talks-state-media-2026-12-05/</guid>
+      <link>https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYXk5anlRUTRfQ3pmanVFWS1YMXlKbF9DNmMzV1dIamlreFU5aE9uTHowYUE1RWNJT1YxeC1fNC1vRjNneTFCQnJfcUk3VHBnWUg1UkMxZWYydWpTSVRKR25Ca2xiZFY0d2dSRi1tT29xS1pROUNmc1NLb2dIS1F6ZGxqQmNlZWpPWnkzS0xaUE1GTG9kLUNGRjYyOUZwck5IVXhTdnlVdzRIOGY1VnMtVVB1VEo0U2FjbDdOZGlZTi1WU3VuSktaag?oc=5</link>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYXk5anlRUTRfQ3pmanVFWS1YMXlKbF9DNmMzV1dIamlreFU5aE9uTHowYUE1RWNJT1YxeC1fNC1vRjNneTFCQnJfcUk3VHBnWUg1UkMxZWYydWpTSVRKR25Ca2xiZFY0d2dSRi1tT29xS1pROUNmc1NLb2dIS1F6ZGxqQmNlZWpPWnkzS0xaUE1GTG9kLUNGRjYyOUZwck5IVXhTdnlVdzRIOGY1VnMtVVB1VEo0U2FjbDdOZGlZTi1WU3VuSktaag?oc=5</guid>
       <pubDate>Sat, 05 Dec 2026 13:05:43 +0000</pubDate>
     </item>
     <item>
