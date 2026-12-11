@@ -5,7 +5,7 @@
     <link>https://www.reuters.com/business/</link>
     <description>Reuters Business news.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 01:09:38 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 02:46:36 +0000</lastBuildDate>
     <atom:link href="https://www.reuters.com/business/" rel="self" type="application/rss+xml"/>
     <item>
       <title>Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen</title>
@@ -17,7 +17,7 @@
       <title>Microsoft issues emergency fix for critical flaw under active attack</title>
       <link>https://www.reuters.com/business/microsoft-issues-emergency-fix-critical-flaw-under-active-attack-2026-12-10/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/microsoft-issues-emergency-fix-critical-flaw-under-active-attack-2026-12-10/</guid>
-      <pubDate>Fri, 11 Dec 2026 00:25:50 +0000</pubDate>
+      <pubDate>Fri, 11 Dec 2026 00:26:09 +0000</pubDate>
     </item>
     <item>
       <title>&apos;Dunesday&apos; box office showdown could smash Hollywood record</title>
@@ -30,6 +30,12 @@
       <link>https://www.reuters.com/business/retail-consumer/costco-beats-quarterly-estimates-resilient-demand-2026-12-10/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/retail-consumer/costco-beats-quarterly-estimates-resilient-demand-2026-12-10/</guid>
       <pubDate>Fri, 11 Dec 2026 00:17:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>Canada pitches stretched version of Airbus A220 jet, as key customer conserves cash</title>
+      <link>https://www.reuters.com/business/aerospace-defense/canada-says-it-wants-airbus-make-stretched-version-a220-jet-2026-12-10/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/aerospace-defense/canada-says-it-wants-airbus-make-stretched-version-a220-jet-2026-12-10/</guid>
+      <pubDate>Thu, 10 Dec 2026 23:47:00 +0000</pubDate>
     </item>
     <item>
       <title>Nvidia CEO vows tighter chip security as lawmakers blast weaknesses in safeguards</title>
@@ -48,6 +54,12 @@
       <link>https://www.reuters.com/business/environment/rainstorm-kills-three-including-child-gaza-floods-wash-away-tents-displaced-2026-12-10/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/environment/rainstorm-kills-three-including-child-gaza-floods-wash-away-tents-displaced-2026-12-10/</guid>
       <pubDate>Thu, 10 Dec 2026 21:29:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>El Nino rains flood coastal Ecuador, causing deaths, heavy property losses</title>
+      <link>https://www.reuters.com/business/environment/el-nino-rains-flood-coastal-ecuador-causing-deaths-heavy-property-losses-2026-12-10/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/environment/el-nino-rains-flood-coastal-ecuador-causing-deaths-heavy-property-losses-2026-12-10/</guid>
+      <pubDate>Thu, 10 Dec 2026 21:25:43 +0000</pubDate>
     </item>
     <item>
       <title>Trump&apos;s efforts to influence the Fed were almost all in vain</title>
@@ -182,12 +194,6 @@
       <pubDate>Thu, 10 Dec 2026 01:16:36 +0000</pubDate>
     </item>
     <item>
-      <title>Chinese brands take aim at Australia&apos;s beloved &apos;ute&apos; trucks</title>
-      <link>https://www.reuters.com/business/autos-transportation/chinese-brands-take-aim-australias-beloved-ute-trucks-2026-12-09/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/autos-transportation/chinese-brands-take-aim-australias-beloved-ute-trucks-2026-12-09/</guid>
-      <pubDate>Thu, 10 Dec 2026 00:48:25 +0000</pubDate>
-    </item>
-    <item>
       <title>Broadcom raises fiscal 2027 AI revenue forecast on strong chip demand</title>
       <link>https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/</guid>
@@ -200,10 +206,10 @@
       <pubDate>Wed, 09 Dec 2026 23:15:23 +0000</pubDate>
     </item>
     <item>
-      <title>Nvidia shares rise after it files its delayed quarterly report, slashes CEO Huang&apos;s pay</title>
-      <link>https://www.reuters.com/business/finance/nvidia-shares-rise-after-it-files-its-delayed-quarterly-report-slashes-ceo-2026-12-09/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/finance/nvidia-shares-rise-after-it-files-its-delayed-quarterly-report-slashes-ceo-2026-12-09/</guid>
-      <pubDate>Wed, 09 Dec 2026 22:57:10 +0000</pubDate>
+      <title>Chinese brands take aim at Australia&apos;s beloved &apos;ute&apos; trucks</title>
+      <link>https://www.reuters.com/business/autos-transportation/chinese-brands-take-aim-australias-beloved-ute-trucks-2026-12-09/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/autos-transportation/chinese-brands-take-aim-australias-beloved-ute-trucks-2026-12-09/</guid>
+      <pubDate>Wed, 09 Dec 2026 22:07:00 +0000</pubDate>
     </item>
     <item>
       <title>Boeing says layoffs will not affect 737 MAX production</title>
@@ -332,6 +338,12 @@
       <pubDate>Wed, 09 Dec 2026 04:49:11 +0000</pubDate>
     </item>
     <item>
+      <title>North Asian refiners sell 2027 diesel, jet fuel at higher premiums</title>
+      <link>https://www.reuters.com/business/energy/north-asian-refiners-sell-2027-diesel-jet-fuel-higher-premiums-2026-12-09/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/energy/north-asian-refiners-sell-2027-diesel-jet-fuel-higher-premiums-2026-12-09/</guid>
+      <pubDate>Wed, 09 Dec 2026 04:43:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Authorities race to contain spread of Nipah virus in southern India</title>
       <link>https://www.reuters.com/business/healthcare-pharmaceuticals/authorities-race-contain-spread-nipah-southern-india-2026-12-09/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/healthcare-pharmaceuticals/authorities-race-contain-spread-nipah-southern-india-2026-12-09/</guid>
@@ -435,15 +447,9 @@
     </item>
     <item>
       <title>Wall Street indexes advance as tech rebounds, investors await Fed decision</title>
-      <link>https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/</guid>
+      <link>https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1FneVpBMk4tTDlmeVlqeWFZRkZfMFBlMnBmUFZlQkZ6cXFpQzRldDBweGVrWVlkYnF6UDA1bHJFbGdWSENkZTFyeDNrVFlqVUlfQXNYMmZwY0ZlVWtFNTYzWHpYUFo3Yy1BYkNJQ1ZpeVNXVVFuVTZXdEc3eWZ3WjV5X0xqRlZuM0FLMlNZMTZqSzVHRGFZR0Ywaw?oc=5</link>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1FneVpBMk4tTDlmeVlqeWFZRkZfMFBlMnBmUFZlQkZ6cXFpQzRldDBweGVrWVlkYnF6UDA1bHJFbGdWSENkZTFyeDNrVFlqVUlfQXNYMmZwY0ZlVWtFNTYzWHpYUFo3Yy1BYkNJQ1ZpeVNXVVFuVTZXdEc3eWZ3WjV5X0xqRlZuM0FLMlNZMTZqSzVHRGFZR0Ywaw?oc=5</guid>
       <pubDate>Tue, 08 Dec 2026 11:02:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Bharat Biotech, Biofabri to start late-stage TB vaccine trial in India, eye 2031 launch</title>
-      <link>https://www.reuters.com/business/healthcare-pharmaceuticals/bharat-biotech-biofabri-start-late-stage-tb-vaccine-trial-india-eye-2031-launch-2026-12-08/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/healthcare-pharmaceuticals/bharat-biotech-biofabri-start-late-stage-tb-vaccine-trial-india-eye-2031-launch-2026-12-08/</guid>
-      <pubDate>Tue, 08 Dec 2026 09:49:25 +0000</pubDate>
     </item>
     <item>
       <title>Ferrari CEO admits wrong colour used for launch of Luce EV model</title>
@@ -492,12 +498,6 @@
       <link>https://www.reuters.com/business/healthcare-pharmaceuticals/toronto-public-health-agency-declares-mpox-outbreak-urges-vaccination-2026-12-07/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/healthcare-pharmaceuticals/toronto-public-health-agency-declares-mpox-outbreak-urges-vaccination-2026-12-07/</guid>
       <pubDate>Mon, 07 Dec 2026 22:32:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>Oil settles down almost 2% on mixed supply outlook</title>
-      <link>https://www.reuters.com/business/energy/oil-slips-third-session-concerns-about-rising-supplies-us-economy-2026-12-07/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/energy/oil-slips-third-session-concerns-about-rising-supplies-us-economy-2026-12-07/</guid>
-      <pubDate>Mon, 07 Dec 2026 22:04:39 +0000</pubDate>
     </item>
     <item>
       <title>UN water talks seek momentum after climate summit divisions</title>
