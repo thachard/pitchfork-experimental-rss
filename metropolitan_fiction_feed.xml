@@ -5,8 +5,15 @@
     <link>https://www.metropolitanreview.org/t/fiction</link>
     <description>Fiction reviews from The Metropolitan Review.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 00:53:48 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 01:04:52 +0000</lastBuildDate>
     <atom:link href="https://www.metropolitanreview.org/feed" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Consider the Ocean</title>
+      <link>https://www.metropolitanreview.org/p/consider-the-ocean</link>
+      <guid isPermaLink="true">https://www.metropolitanreview.org/p/consider-the-ocean</guid>
+      <description>On the Tragedy of Ocean Vuong</description>
+      <pubDate>Thu, 10 Dec 2026 04:19:25 +0000</pubDate>
+    </item>
     <item>
       <title>Ain’t Nothing But a Horn Dog</title>
       <link>https://www.metropolitanreview.org/p/aint-nothing-but-a-horn-dog</link>

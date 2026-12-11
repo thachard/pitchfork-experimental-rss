@@ -5,8 +5,16 @@
     <link>https://pitchfork.com/reviews/best/high-scoring-albums/</link>
     <description>Latest folk album reviews from Pitchfork.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 00:53:38 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 01:04:42 +0000</lastBuildDate>
     <atom:link href="https://pitchfork.com/reviews/best/high-scoring-albums/" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>HappyDranker – The Clean Up Crew - Volume 1</title>
+      <link>https://pitchfork.com/reviews/albums/happydranker-the-clean-up-crew-volume-1/</link>
+      <guid isPermaLink="true">https://pitchfork.com/reviews/albums/happydranker-the-clean-up-crew-volume-1/</guid>
+      <description>A review by Dylan Green</description>
+      <author>Dylan Green</author>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Rockie Rode – Babylon</title>
       <link>https://pitchfork.com/reviews/albums/rockie-rode-babylon/</link>
@@ -237,14 +245,6 @@
       <guid isPermaLink="true">https://pitchfork.com/reviews/albums/sophia-stel-the-greatest-album-of-all-time/</guid>
       <description>A review by Walden Green</description>
       <author>Walden Green</author>
-      <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Andy Shauf – The Party (10th Anniversary Edition)</title>
-      <link>https://pitchfork.com/reviews/albums/andy-shauf-the-party-10th-anniversary-edition/</link>
-      <guid isPermaLink="true">https://pitchfork.com/reviews/albums/andy-shauf-the-party-10th-anniversary-edition/</guid>
-      <description>A review by Lily Goldberg</description>
-      <author>Lily Goldberg</author>
       <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

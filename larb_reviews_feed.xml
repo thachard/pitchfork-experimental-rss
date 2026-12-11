@@ -5,7 +5,7 @@
     <link>https://lareviewofbooks.org/articles/reviews/</link>
     <description>Book reviews from the Los Angeles Review of Books.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 00:53:59 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 01:05:03 +0000</lastBuildDate>
     <atom:link href="https://lareviewofbooks.org/articles/reviews/" rel="self" type="application/rss+xml"/>
     <item>
       <title>Murky Effects</title>
@@ -13,6 +13,20 @@
       <guid isPermaLink="true">https://lareviewofbooks.org/article/gwendoline-riley-palm-house-friendship-london-novel-review/</guid>
       <description>A novel of desire and domestic disorder amid a disintegrating literary establishment.</description>
       <pubDate>Mon, 18 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Whose Tradition?</title>
+      <link>https://lareviewofbooks.org/article/constitution-practice-law-tradition-marc-o-degirolami-history/</link>
+      <guid isPermaLink="true">https://lareviewofbooks.org/article/constitution-practice-law-tradition-marc-o-degirolami-history/</guid>
+      <description>How fake historical ‘traditions’ shape constitutional law today.</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Some Subtle Remythologization</title>
+      <link>https://lareviewofbooks.org/article/valley-spiraling-winds-peter-oluloa-britos-hawaii-sf/</link>
+      <guid isPermaLink="true">https://lareviewofbooks.org/article/valley-spiraling-winds-peter-oluloa-britos-hawaii-sf/</guid>
+      <description>‘Valley of Spiraling Winds’ is a breakthrough in Native Hawaiian science fiction.</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Blood Is Thicker</title>
@@ -29,6 +43,13 @@
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>California Sons: Miriam Pawel’s “The Browns of California”</title>
+      <link>https://lareviewofbooks.org/article/california-sons-miriam-pawels-the-browns-of-california/</link>
+      <guid isPermaLink="true">https://lareviewofbooks.org/article/california-sons-miriam-pawels-the-browns-of-california/</guid>
+      <description>Jake Wertz reviews “The Browns of California,” a four-generation biography of the Brown family and a portrait of the state they shaped.</description>
+      <pubDate>Wed, 17 Oct 2018 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Next Manifestations of the Ancient Now</title>
       <link>https://lareviewofbooks.org/article/armand-schwerner-tablets-translated-peter-oleary-onlikenesses-poetry/</link>
       <guid isPermaLink="true">https://lareviewofbooks.org/article/armand-schwerner-tablets-translated-peter-oleary-onlikenesses-poetry/</guid>
@@ -41,13 +62,6 @@
       <guid isPermaLink="true">https://lareviewofbooks.org/article/wolf-cut-new-selected-poems-anna-journey/</guid>
       <description>Anna Journey’s new poetry collection captures the fractured Gen X consciousness of the 1980s.</description>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>California Sons: Miriam Pawel’s “The Browns of California”</title>
-      <link>https://lareviewofbooks.org/article/california-sons-miriam-pawels-the-browns-of-california/</link>
-      <guid isPermaLink="true">https://lareviewofbooks.org/article/california-sons-miriam-pawels-the-browns-of-california/</guid>
-      <description>Jake Wertz reviews “The Browns of California,” a four-generation biography of the Brown family and a portrait of the state they shaped.</description>
-      <pubDate>Wed, 17 Oct 2018 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Family Drama in China’s Forbidden City</title>
@@ -90,20 +104,6 @@
       <guid isPermaLink="true">https://lareviewofbooks.org/article/minjung-art-movement-decolonization-democracy-korea-sohl-lee/</guid>
       <description>Art and protest in South Korea.</description>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Unpleasant Surprises for Unlucky Tourists</title>
-      <link>https://lareviewofbooks.org/article/taormina-yves-ravey-mediterranean-noir-murder-tourism-italy/</link>
-      <guid isPermaLink="true">https://lareviewofbooks.org/article/taormina-yves-ravey-mediterranean-noir-murder-tourism-italy/</guid>
-      <description>Yves Ravey’s newly translated noir novel is a respectable addition to the wave of crime fiction arriving from overseas.</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Musk Who Could Have Worked Miracles</title>
-      <link>https://lareviewofbooks.org/article/elon-musk-alex-gibney-documentary-tesla-moral-intelligence/</link>
-      <guid isPermaLink="true">https://lareviewofbooks.org/article/elon-musk-alex-gibney-documentary-tesla-moral-intelligence/</guid>
-      <description>Alex Gibney’s new documentary on Elon Musk shows the danger of technological advance without corresponding evolution in moral intelligence.</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

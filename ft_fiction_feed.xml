@@ -5,8 +5,15 @@
     <link>https://www.ft.com/fiction</link>
     <description>Fiction reviews and articles from the Financial Times.</description>
     <language>en-gb</language>
-    <lastBuildDate>Thu, 10 Dec 2026 00:52:25 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 01:03:12 +0000</lastBuildDate>
     <atom:link href="https://www.ft.com/fiction" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>How Agatha Christie captured the world with the dark side of English life</title>
+      <link>https://www.ft.com/content/9ad010fe-c97a-4fb3-bc31-164cd8b1ccff</link>
+      <guid isPermaLink="true">https://www.ft.com/content/9ad010fe-c97a-4fb3-bc31-164cd8b1ccff</guid>
+      <description>Far from mere cosy whodunits, the queen of crime’s novels explore wealth, power and human nature in a literary tradition stretching back to the earliest gothic fiction</description>
+      <pubDate>Thu, 10 Dec 2026 05:00:04 +0000</pubDate>
+    </item>
     <item>
       <title>On Thin Ice by Peter Stamm — fragile relationships in an uncertain world</title>
       <link>https://www.ft.com/content/a78beef7-9387-40c3-8ff6-95b8769aa46e</link>
@@ -174,13 +181,6 @@
       <guid isPermaLink="true">https://www.ft.com/content/f5b39ce2-0309-48c0-8592-bdb362f63ca2?syn-25a6b1a6=1</guid>
       <description>M John Harrison is the oldest person, and the first science fiction writer, to win the prestigious literary prize</description>
       <pubDate>Wed, 11 Nov 2026 05:00:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>M John Harrison’s ‘The End of Everything’ wins the 2026 Booker Prize for fiction</title>
-      <link>https://www.ft.com/content/b72d6b46-4f8c-4149-8b20-f758d9c82d23?syn-25a6b1a6=1</link>
-      <guid isPermaLink="true">https://www.ft.com/content/b72d6b46-4f8c-4149-8b20-f758d9c82d23?syn-25a6b1a6=1</guid>
-      <description>The 81-year-old science fiction author who has won acclaim as a genre-busting prose stylist is the oldest winner of the award, for a post-apocalyptic novel that ‘leaves you with a twinge of optimism’</description>
-      <pubDate>Mon, 09 Nov 2026 21:57:16 +0000</pubDate>
     </item>
   </channel>
 </rss>
