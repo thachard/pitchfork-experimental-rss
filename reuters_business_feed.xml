@@ -5,7 +5,7 @@
     <link>https://www.reuters.com/business/</link>
     <description>Reuters Business news.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 02:37:25 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 03:24:21 +0000</lastBuildDate>
     <atom:link href="https://www.reuters.com/business/" rel="self" type="application/rss+xml"/>
     <item>
       <title>Nasdaq, S&amp;P 500 end higher with pause in tech selling, decline in oil</title>
@@ -48,6 +48,12 @@
       <link>https://www.reuters.com/business/energy/us-democrats-seek-kpmg-records-trump-administration-venezuela-oil-funds-2026-12-11/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/energy/us-democrats-seek-kpmg-records-trump-administration-venezuela-oil-funds-2026-12-11/</guid>
       <pubDate>Fri, 11 Dec 2026 21:15:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>Fed policymakers express concerns about inflation path</title>
+      <link>https://www.reuters.com/business/fed-policymakers-express-concerns-about-inflation-path-2026-12-11/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/fed-policymakers-express-concerns-about-inflation-path-2026-12-11/</guid>
+      <pubDate>Fri, 11 Dec 2026 20:50:59 +0000</pubDate>
     </item>
     <item>
       <title>Sandoz warns estrogen patches to be unavailable in UK through 2028</title>
@@ -93,8 +99,8 @@
     </item>
     <item>
       <title>El Niño has devastating impact on Chile&apos;s bees and honey producers</title>
-      <link>https://www.reuters.com/business/environment/el-nio-has-devastating-impact-chiles-bees-honey-producers-2026-12-11/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/environment/el-nio-has-devastating-impact-chiles-bees-honey-producers-2026-12-11/</guid>
+      <link>https://news.google.com/rss/articles/CBMitAFBVV95cUxQY3o0cHdzV1FOdmxhODY2Wm15cEtDUlpfdGQtT1pPeXhYcWlEblV6WEltaTdMN01qSTd0SURwQkhMQ2dvLTlSZGJQUXU3V2dRVFFEd0d5bVFfSHZWRUlsclU3Y1lFdEZXT2stQ1JoYTFRTWZFUkRtYmhQZ3EyU25PWFk4UDZpYVpmUDlHazd6aVFMOUhtamVwOW5MSnBPZnRBX2ViNjU4U2FPbDV4aFJDdlczaFc?oc=5</link>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMitAFBVV95cUxQY3o0cHdzV1FOdmxhODY2Wm15cEtDUlpfdGQtT1pPeXhYcWlEblV6WEltaTdMN01qSTd0SURwQkhMQ2dvLTlSZGJQUXU3V2dRVFFEd0d5bVFfSHZWRUlsclU3Y1lFdEZXT2stQ1JoYTFRTWZFUkRtYmhQZ3EyU25PWFk4UDZpYVpmUDlHazd6aVFMOUhtamVwOW5MSnBPZnRBX2ViNjU4U2FPbDV4aFJDdlczaFc?oc=5</guid>
       <pubDate>Fri, 11 Dec 2026 11:14:20 +0000</pubDate>
     </item>
     <item>
@@ -138,12 +144,6 @@
       <link>https://www.reuters.com/business/media-telecom/grand-theft-auto-vi-caps-record-breaking-run-with-top-game-awards-win-2026-12-11/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/media-telecom/grand-theft-auto-vi-caps-record-breaking-run-with-top-game-awards-win-2026-12-11/</guid>
       <pubDate>Fri, 11 Dec 2026 06:13:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>Nvidia-backed Nscale halts work on Anthropic data center over funding crunch</title>
-      <link>https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/</guid>
-      <pubDate>Fri, 11 Dec 2026 04:32:53 +0000</pubDate>
     </item>
     <item>
       <title>Costco tops quarterly estimates on resilient demand heading into holidays</title>
@@ -290,6 +290,12 @@
       <pubDate>Thu, 10 Dec 2026 09:43:00 +0000</pubDate>
     </item>
     <item>
+      <title>Nvidia-backed Nscale halts work on Anthropic data center over funding crunch</title>
+      <link>https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/</guid>
+      <pubDate>Thu, 10 Dec 2026 01:23:00 +0000</pubDate>
+    </item>
+    <item>
       <title>BHP signs 36-month labor agreement at Chile&apos;s Spence mine</title>
       <link>https://www.reuters.com/business/world-at-work/bhp-signs-36-month-labor-agreement-chiles-spence-mine-2026-12-09/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/world-at-work/bhp-signs-36-month-labor-agreement-chiles-spence-mine-2026-12-09/</guid>
@@ -303,8 +309,8 @@
     </item>
     <item>
       <title>Boeing says layoffs will not affect 737 MAX production</title>
-      <link>https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOW5rdERNY3pscDdydkhyYWg1V0haLTBEaFJydTNqdjhPZ3FqVng2MjZfbjQzYnA1UjAwcTBzbDFYVi04UjJGRXBES293dGg0MUtYSS04aVg2UW1CMDFob0tnWW5FdFVmNXgyejNHM0N3MmdxbUxzdnVSUlQtLWVhVEhZcW02RlRMcTk4YUs1VHYyWXZFcnlsWC1wNzhBWV90UUJqa1pVM0JBeEw0TnRTLTcwaDlUZzVuZFNJM3AtOXNOdw?oc=5</link>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOW5rdERNY3pscDdydkhyYWg1V0haLTBEaFJydTNqdjhPZ3FqVng2MjZfbjQzYnA1UjAwcTBzbDFYVi04UjJGRXBES293dGg0MUtYSS04aVg2UW1CMDFob0tnWW5FdFVmNXgyejNHM0N3MmdxbUxzdnVSUlQtLWVhVEhZcW02RlRMcTk4YUs1VHYyWXZFcnlsWC1wNzhBWV90UUJqa1pVM0JBeEw0TnRTLTcwaDlUZzVuZFNJM3AtOXNOdw?oc=5</guid>
+      <link>https://www.reuters.com/business/world-at-work/boeing-prepares-issue-layoff-notices-amid-737-production-problems-2026-12-09/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/world-at-work/boeing-prepares-issue-layoff-notices-amid-737-production-problems-2026-12-09/</guid>
       <pubDate>Wed, 09 Dec 2026 21:42:38 +0000</pubDate>
     </item>
     <item>
@@ -345,8 +351,8 @@
     </item>
     <item>
       <title>Lululemon investors brace for prolonged turnaround despite new CEO&apos;s overhaul roadmap</title>
-      <link>https://news.google.com/rss/articles/CBMi2AFBVV95cUxPM0RZQW1XY1JteTFYeWtoaW5ZVnNMNExNbEJFRmFFT1FYMzY4MW9tYjVGekl0MmQ2VmJOOE82YTluMHlyaTFaM2I2RVB5cHJvZUo2N01iV2hZQUY1U2Iwd3g4Z3hLZkNZRmVkQjdtajl3Um9XTllSOFo5RGdqOGV3eURCVnozRHpJOVdqZzN1TS1pR21Vdk4tbU1lNzRoU0lnVUZwWWFjdlVxbUhEdXZOZ0s1STJiOGE1NTQzYXAxWUxzQmQ5NERQcEtMTmI5cEVqTUFHdDZMbWs?oc=5</link>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMi2AFBVV95cUxPM0RZQW1XY1JteTFYeWtoaW5ZVnNMNExNbEJFRmFFT1FYMzY4MW9tYjVGekl0MmQ2VmJOOE82YTluMHlyaTFaM2I2RVB5cHJvZUo2N01iV2hZQUY1U2Iwd3g4Z3hLZkNZRmVkQjdtajl3Um9XTllSOFo5RGdqOGV3eURCVnozRHpJOVdqZzN1TS1pR21Vdk4tbU1lNzRoU0lnVUZwWWFjdlVxbUhEdXZOZ0s1STJiOGE1NTQzYXAxWUxzQmQ5NERQcEtMTmI5cEVqTUFHdDZMbWs?oc=5</guid>
+      <link>https://www.reuters.com/business/retail-consumer/lululemon-shares-tumble-new-ceos-warning-stokes-worries-about-lengthy-turnaround-2026-12-09/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/retail-consumer/lululemon-shares-tumble-new-ceos-warning-stokes-worries-about-lengthy-turnaround-2026-12-09/</guid>
       <pubDate>Wed, 09 Dec 2026 15:15:32 +0000</pubDate>
     </item>
     <item>
@@ -357,8 +363,8 @@
     </item>
     <item>
       <title>Jamie Miller says &apos;one last try&apos; at music led to viral hit &apos;Babydoll&apos;</title>
-      <link>https://news.google.com/rss/articles/CBMiugFBVV95cUxOR1MyVUY1Ulc1dXJjeEItd0phelduWU5aY0I1cjZjdjZsb3djRkZrMTM1VktsUWxKNnVLOU5pTU13ajZ4VHNvOFpMUWJ2NEMxeE4weGNtaDlPUlFnVDdmRlRhSnZQV3R0emJ2NnVBR2dTS1VUaEdrZTRILW96OUd5UUZud01URmFvdTM0QU5sbW40blJ0ZDFSX3h6T0JxWG1xd2ZYemxhYUpHWHBFcUtWODdkR3ZUZkk0WEE?oc=5</link>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiugFBVV95cUxOR1MyVUY1Ulc1dXJjeEItd0phelduWU5aY0I1cjZjdjZsb3djRkZrMTM1VktsUWxKNnVLOU5pTU13ajZ4VHNvOFpMUWJ2NEMxeE4weGNtaDlPUlFnVDdmRlRhSnZQV3R0emJ2NnVBR2dTS1VUaEdrZTRILW96OUd5UUZud01URmFvdTM0QU5sbW40blJ0ZDFSX3h6T0JxWG1xd2ZYemxhYUpHWHBFcUtWODdkR3ZUZkk0WEE?oc=5</guid>
+      <link>https://www.reuters.com/business/media-telecom/jamie-miller-says-one-last-try-music-led-viral-hit-babydoll-2026-12-09/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/media-telecom/jamie-miller-says-one-last-try-music-led-viral-hit-babydoll-2026-12-09/</guid>
       <pubDate>Wed, 09 Dec 2026 14:00:32 +0000</pubDate>
     </item>
     <item>
@@ -390,12 +396,6 @@
       <link>https://www.reuters.com/business/energy/us-crude-production-hit-record-high-fourth-straight-year-2026-eia-says-2026-12-09/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/energy/us-crude-production-hit-record-high-fourth-straight-year-2026-eia-says-2026-12-09/</guid>
       <pubDate>Wed, 09 Dec 2026 07:35:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>Only half of euro zone workers find AI useful, ECB poll shows</title>
-      <link>https://www.reuters.com/business/world-at-work/only-half-euro-zone-workers-find-ai-useful-ecb-poll-shows-2026-12-09/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/world-at-work/only-half-euro-zone-workers-find-ai-useful-ecb-poll-shows-2026-12-09/</guid>
-      <pubDate>Wed, 09 Dec 2026 07:14:42 +0000</pubDate>
     </item>
     <item>
       <title>Wall Street sees the Fed walking a tightrope on rates after hikes</title>

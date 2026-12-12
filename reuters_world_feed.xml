@@ -5,19 +5,19 @@
     <link>https://www.reuters.com/world/</link>
     <description>Reuters World news.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 02:35:33 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 03:22:27 +0000</lastBuildDate>
     <atom:link href="https://www.reuters.com/world/" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Modi kicks off trip to repair Canada ties, boost trade with Toronto mega rally</title>
+      <link>https://www.reuters.com/world/americas/modi-seek-trade-deal-canada-carney-skips-rally-sikhs-plan-protests-2026-12-11/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/americas/modi-seek-trade-deal-canada-carney-skips-rally-sikhs-plan-protests-2026-12-11/</guid>
+      <pubDate>Sat, 12 Dec 2026 02:12:07 +0000</pubDate>
+    </item>
     <item>
       <title>US stocks end mostly higher and bonds gain as oil drops</title>
       <link>https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/</guid>
       <pubDate>Fri, 11 Dec 2026 23:32:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>Modi arrives in Canada for first visit in a decade as protesters gather outside Toronto rally</title>
-      <link>https://www.reuters.com/world/americas/modi-seek-trade-deal-canada-carney-skips-rally-sikhs-plan-protests-2026-12-11/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/americas/modi-seek-trade-deal-canada-carney-skips-rally-sikhs-plan-protests-2026-12-11/</guid>
-      <pubDate>Fri, 11 Dec 2026 23:12:25 +0000</pubDate>
     </item>
     <item>
       <title>Oil falls on US House vote to curb Iran war, Netanyahu departure</title>
@@ -38,10 +38,10 @@
       <pubDate>Fri, 11 Dec 2026 20:31:41 +0000</pubDate>
     </item>
     <item>
-      <title>Fed&apos;s Waller says he read email on rate demands from Trump, and &quot;deleted it&quot;</title>
-      <link>https://www.reuters.com/world/us/feds-waller-says-he-read-email-rate-demands-trump-deleted-it-2026-12-11/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/us/feds-waller-says-he-read-email-rate-demands-trump-deleted-it-2026-12-11/</guid>
-      <pubDate>Fri, 11 Dec 2026 20:01:14 +0000</pubDate>
+      <title>Iran announces second shutdown on Saturday to face gas shortages, flu spread</title>
+      <link>https://www.reuters.com/world/middle-east/iran-announces-second-shutdown-saturday-face-gas-shortages-flu-spread-2026-12-11/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/middle-east/iran-announces-second-shutdown-saturday-face-gas-shortages-flu-spread-2026-12-11/</guid>
+      <pubDate>Fri, 11 Dec 2026 19:50:59 +0000</pubDate>
     </item>
     <item>
       <title>FTSE 100 snaps two-week rally as energy, bank stocks fall</title>
@@ -122,12 +122,6 @@
       <pubDate>Fri, 11 Dec 2026 06:00:10 +0000</pubDate>
     </item>
     <item>
-      <title>Republican senator blocks fast-track approval of US Chinese car ban</title>
-      <link>https://www.reuters.com/world/fate-us-chinese-car-ban-remains-doubt-despite-house-vote-2026-12-10/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/fate-us-chinese-car-ban-remains-doubt-despite-house-vote-2026-12-10/</guid>
-      <pubDate>Fri, 11 Dec 2026 03:52:09 +0000</pubDate>
-    </item>
-    <item>
       <title>Britain publishes draft AI safety standards before G20 talks</title>
       <link>https://www.reuters.com/world/britain-publishes-draft-ai-safety-standards-before-g20-talks-2026-12-10/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/britain-publishes-draft-ai-safety-standards-before-g20-talks-2026-12-10/</guid>
@@ -146,6 +140,12 @@
       <pubDate>Thu, 10 Dec 2026 23:25:46 +0000</pubDate>
     </item>
     <item>
+      <title>Republican senator blocks fast-track approval of US Chinese car ban</title>
+      <link>https://www.reuters.com/world/fate-us-chinese-car-ban-remains-doubt-despite-house-vote-2026-12-10/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/fate-us-chinese-car-ban-remains-doubt-despite-house-vote-2026-12-10/</guid>
+      <pubDate>Thu, 10 Dec 2026 23:04:00 +0000</pubDate>
+    </item>
+    <item>
       <title>French poll shows Lisnard second, Melenchon third in presidential race</title>
       <link>https://www.reuters.com/world/french-poll-shows-lisnard-second-melenchon-third-presidential-race-2026-12-10/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/french-poll-shows-lisnard-second-melenchon-third-presidential-race-2026-12-10/</guid>
@@ -159,8 +159,8 @@
     </item>
     <item>
       <title>EXCLUSIVE: Chile regulator charges Codelco over mine accident, document shows</title>
-      <link>https://www.reuters.com/world/americas/chile-regulator-charges-codelco-over-mine-accident-document-shows-2026-12-10/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/americas/chile-regulator-charges-codelco-over-mine-accident-document-shows-2026-12-10/</guid>
+      <link>https://news.google.com/rss/articles/CBMitwFBVV95cUxQTkZDVzhsOWJueXpmQzB6N2Jmc3hSaTJrUUozdTlPaDJOSXBOclVxNldVbHRCWU56VzM3MWxVZUhQcVU4eEhpcmJKT2ppcjZkM04ySFlqa2I1bEZubTVWTGhlVDk0ZmYwZXp4TTFKd1NrSUR6TjViTEVfU2xpQU1KVW53MjFsU0tDOEVuTWhlNmxXaHc0d2FuUlBwSFdzNm9vOFBPZ0Z4a3dybkxCODRGSVJLQm55Y3M?oc=5</link>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMitwFBVV95cUxQTkZDVzhsOWJueXpmQzB6N2Jmc3hSaTJrUUozdTlPaDJOSXBOclVxNldVbHRCWU56VzM3MWxVZUhQcVU4eEhpcmJKT2ppcjZkM04ySFlqa2I1bEZubTVWTGhlVDk0ZmYwZXp4TTFKd1NrSUR6TjViTEVfU2xpQU1KVW53MjFsU0tDOEVuTWhlNmxXaHc0d2FuUlBwSFdzNm9vOFBPZ0Z4a3dybkxCODRGSVJLQm55Y3M?oc=5</guid>
       <pubDate>Thu, 10 Dec 2026 22:45:10 +0000</pubDate>
     </item>
     <item>
@@ -264,6 +264,12 @@
       <link>https://www.reuters.com/world/americas/brazil-holds-rates-steady-again-keeps-cautious-tone-2026-12-09/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/americas/brazil-holds-rates-steady-again-keeps-cautious-tone-2026-12-09/</guid>
       <pubDate>Wed, 09 Dec 2026 23:56:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>Mexico central bank warns of trade uncertainty, rising financial-market stress</title>
+      <link>https://www.reuters.com/world/americas/mexico-central-bank-warns-trade-uncertainty-rising-financial-market-stress-2026-12-09/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/americas/mexico-central-bank-warns-trade-uncertainty-rising-financial-market-stress-2026-12-09/</guid>
+      <pubDate>Wed, 09 Dec 2026 22:22:25 +0000</pubDate>
     </item>
     <item>
       <title>Qatar forecasts $5.4 billion budget deficit for 2027</title>
@@ -477,8 +483,8 @@
     </item>
     <item>
       <title>ICC states adopt resolution for trying to mitigate or delay US sanctions</title>
-      <link>https://www.reuters.com/world/china/icc-states-adopt-resolution-trying-mitigate-or-delay-us-sanctions-2026-12-07/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/china/icc-states-adopt-resolution-trying-mitigate-or-delay-us-sanctions-2026-12-07/</guid>
+      <link>https://news.google.com/rss/articles/CBMiswFBVV95cUxPYVJnZDRqSWp4ZlNBUHFuaXFaeklDdEQtZDA3dFdhT0ZTYWlGcXhTMUJLNFRhUmM1b0tFbDVSRHUxdm44MDNSeEt5eG1PbWZOMTNBUkF0SlJNbHA2QWVzQ01Ta1UwQXllWDRpbTF1aHAwUjFyVWMxVi1rREtaVmFRWDhDRFFBUTYwV0VBYXFESm96NER4QmxiSVpPQ1d6SDVDcV8tVVctdXBDcjB5b1B1VmxkMA?oc=5</link>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiswFBVV95cUxPYVJnZDRqSWp4ZlNBUHFuaXFaeklDdEQtZDA3dFdhT0ZTYWlGcXhTMUJLNFRhUmM1b0tFbDVSRHUxdm44MDNSeEt5eG1PbWZOMTNBUkF0SlJNbHA2QWVzQ01Ta1UwQXllWDRpbTF1aHAwUjFyVWMxVi1rREtaVmFRWDhDRFFBUTYwV0VBYXFESm96NER4QmxiSVpPQ1d6SDVDcV8tVVctdXBDcjB5b1B1VmxkMA?oc=5</guid>
       <pubDate>Mon, 07 Dec 2026 17:38:53 +0000</pubDate>
     </item>
     <item>
@@ -588,12 +594,6 @@
       <link>https://www.reuters.com/world/asia-pacific/new-zealand-acting-prime-minister-luxon-be-acting-finance-minister-2026-12-06/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/asia-pacific/new-zealand-acting-prime-minister-luxon-be-acting-finance-minister-2026-12-06/</guid>
       <pubDate>Sun, 06 Dec 2026 03:43:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>New Zealand&apos;s Labour wins second recount in setback for National</title>
-      <link>https://www.reuters.com/world/asia-pacific/new-zealands-labour-wins-second-recount-setback-national-2026-12-06/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/asia-pacific/new-zealands-labour-wins-second-recount-setback-national-2026-12-06/</guid>
-      <pubDate>Sun, 06 Dec 2026 01:22:00 +0000</pubDate>
     </item>
     <item>
       <title>Brazil ex-president Bolsonaro released from hospital</title>
