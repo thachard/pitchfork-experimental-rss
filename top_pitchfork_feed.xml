@@ -5,8 +5,16 @@
     <link>https://pitchfork.com/reviews/best/high-scoring-albums/</link>
     <description>Latest folk album reviews from Pitchfork.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 03:20:01 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 23:41:44 +0000</lastBuildDate>
     <atom:link href="https://pitchfork.com/reviews/best/high-scoring-albums/" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Silkworm – Firewater (30th Anniversary Edition)</title>
+      <link>https://pitchfork.com/reviews/albums/silkworm-firewater-30th-anniversary-edition/</link>
+      <guid isPermaLink="true">https://pitchfork.com/reviews/albums/silkworm-firewater-30th-anniversary-edition/</guid>
+      <description>A review by Jayson Greene</description>
+      <author>Jayson Greene</author>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Panda Bear – pb band live 25 at power station</title>
       <link>https://pitchfork.com/reviews/albums/panda-bear-pb-band-live-25-at-power-station/</link>
@@ -238,14 +246,6 @@
       <description>A review by Rich Juzwiak</description>
       <author>Rich Juzwiak</author>
       <pubDate>Sat, 24 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Fine – Jazz dreams</title>
-      <link>https://pitchfork.com/reviews/albums/fine-jazz-dreams/</link>
-      <guid isPermaLink="true">https://pitchfork.com/reviews/albums/fine-jazz-dreams/</guid>
-      <description>A review by Hattie Lindert</description>
-      <author>Hattie Lindert</author>
-      <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

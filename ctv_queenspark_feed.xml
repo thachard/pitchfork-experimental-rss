@@ -5,13 +5,20 @@
     <link>https://www.ctvnews.ca/toronto/politics/queens-park/</link>
     <description>Queen's Park coverage from CTV News Toronto.</description>
     <language>en-ca</language>
-    <lastBuildDate>Sat, 12 Dec 2026 03:19:24 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 23:41:17 +0000</lastBuildDate>
     <atom:link href="https://www.ctvnews.ca/toronto/politics/queens-park/" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Ontario&apos;s consumption site buffer deemed unconstitutional, province to appeal</title>
+      <link>https://www.ctvnews.ca/toronto/politics/queens-park/article/ontarios-consumption-site-buffer-deemed-unconstitutional-province-to-appeal/</link>
+      <guid isPermaLink="true">https://www.ctvnews.ca/toronto/politics/queens-park/article/ontarios-consumption-site-buffer-deemed-unconstitutional-province-to-appeal/</guid>
+      <description></description>
+      <pubDate>Sat, 12 Dec 2026 20:29:16 +0000</pubDate>
+    </item>
     <item>
       <title>Ford government slams Toronto as ‘unserious’ about its finances in wake of data centre ban</title>
       <link>https://www.ctvnews.ca/toronto/politics/toronto-city-hall/article/ford-government-slams-toronto-as-unserious-about-its-finances-in-wake-of-data-centre-ban/</link>
       <guid isPermaLink="true">https://www.ctvnews.ca/toronto/politics/toronto-city-hall/article/ford-government-slams-toronto-as-unserious-about-its-finances-in-wake-of-data-centre-ban/</guid>
-      <description>Video</description>
+      <description>The Ford government is slamming a decision by Toronto City Council to impose a moratorium on new data centres, saying it demonstrates the city is ‘fundamentally unserious’ about fixing its troubled financial situation.</description>
       <pubDate>Fri, 11 Dec 2026 21:04:00 +0000</pubDate>
     </item>
     <item>
@@ -104,13 +111,6 @@
       <guid isPermaLink="true">https://www.ctvnews.ca/toronto/politics/queens-park/article/ontario-to-overhaul-emergency-department-on-call-program-these-are-the-changes/</guid>
       <description>The Ford government says it is investing $80 million into a new framework for staffing Ontario’s emergency departments that will see an expanded roster of specialists available on-call to treat patients.</description>
       <pubDate>Fri, 04 Dec 2026 20:29:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ontario to allow billboard ads along rail corridors in Toronto</title>
-      <link>https://www.ctvnews.ca/toronto/politics/queens-park/article/ontario-to-allow-billboard-ads-along-rail-corridors-in-toronto/</link>
-      <guid isPermaLink="true">https://www.ctvnews.ca/toronto/politics/queens-park/article/ontario-to-allow-billboard-ads-along-rail-corridors-in-toronto/</guid>
-      <description>The Ontario government has slipped an amendment into a red tape bill that would allow Metrolinx to erect billboards along rail corridors in Toronto, overriding the city’s strict commercial signage bylaws.</description>
-      <pubDate>Thu, 03 Dec 2026 23:47:39 +0000</pubDate>
     </item>
   </channel>
 </rss>
