@@ -5,8 +5,14 @@
     <link>https://www.reuters.com/world/</link>
     <description>Reuters World news.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 01:11:36 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 02:35:33 +0000</lastBuildDate>
     <atom:link href="https://www.reuters.com/world/" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>US stocks end mostly higher and bonds gain as oil drops</title>
+      <link>https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/</guid>
+      <pubDate>Fri, 11 Dec 2026 23:32:38 +0000</pubDate>
+    </item>
     <item>
       <title>Modi arrives in Canada for first visit in a decade as protesters gather outside Toronto rally</title>
       <link>https://www.reuters.com/world/americas/modi-seek-trade-deal-canada-carney-skips-rally-sikhs-plan-protests-2026-12-11/</link>
@@ -38,12 +44,6 @@
       <pubDate>Fri, 11 Dec 2026 20:01:14 +0000</pubDate>
     </item>
     <item>
-      <title>France&apos;s RN withdraws threat to topple Lecornu after new pension tax concession</title>
-      <link>https://www.reuters.com/world/europe/french-pm-likely-survive-confidence-votes-then-ram-budget-through-parliament-2026-12-11/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/europe/french-pm-likely-survive-confidence-votes-then-ram-budget-through-parliament-2026-12-11/</guid>
-      <pubDate>Fri, 11 Dec 2026 17:47:40 +0000</pubDate>
-    </item>
-    <item>
       <title>FTSE 100 snaps two-week rally as energy, bank stocks fall</title>
       <link>https://www.reuters.com/world/uk/ftse-100-falls-over-1-bank-energy-stocks-decline-2026-12-11/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/uk/ftse-100-falls-over-1-bank-energy-stocks-decline-2026-12-11/</guid>
@@ -68,16 +68,16 @@
       <pubDate>Fri, 11 Dec 2026 16:44:32 +0000</pubDate>
     </item>
     <item>
-      <title>US stocks bounce back as oil prices tumble</title>
-      <link>https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/</guid>
-      <pubDate>Fri, 11 Dec 2026 16:23:03 +0000</pubDate>
-    </item>
-    <item>
       <title>Trump loyalist Laura Loomer escalates attacks on Vance as he eyes White House run</title>
       <link>https://www.reuters.com/world/us/trump-loyalist-laura-loomer-escalates-attacks-vance-he-eyes-white-house-run-2026-12-11/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/us/trump-loyalist-laura-loomer-escalates-attacks-vance-he-eyes-white-house-run-2026-12-11/</guid>
       <pubDate>Fri, 11 Dec 2026 16:08:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>Malinin makes skating history with record-breaking combination at Grand Prix Final</title>
+      <link>https://www.reuters.com/world/china/malinin-shakes-off-early-fall-claim-fourth-straight-grand-prix-final-title-2026-12-11/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/china/malinin-shakes-off-early-fall-claim-fourth-straight-grand-prix-final-title-2026-12-11/</guid>
+      <pubDate>Fri, 11 Dec 2026 14:43:05 +0000</pubDate>
     </item>
     <item>
       <title>China, Britain agree to expand military cooperation</title>
@@ -198,12 +198,6 @@
       <link>https://www.reuters.com/world/china/private-company-center-trumps-strategic-minerals-plan-2026-12-10/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/china/private-company-center-trumps-strategic-minerals-plan-2026-12-10/</guid>
       <pubDate>Thu, 10 Dec 2026 17:15:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>Trinidad police raid ex-PM&apos;s homes in party headquarters corruption probe</title>
-      <link>https://www.reuters.com/world/americas/trinidad-police-raid-ex-pms-homes-corruption-probe-2026-12-10/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/americas/trinidad-police-raid-ex-pms-homes-corruption-probe-2026-12-10/</guid>
-      <pubDate>Thu, 10 Dec 2026 17:10:19 +0000</pubDate>
     </item>
     <item>
       <title>US and Canada made no progress in trade talks since last month, says Carney</title>
@@ -576,6 +570,12 @@
       <link>https://www.reuters.com/world/china/search-missing-mh370-plane-resumes-families-say-2026-12-06/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/china/search-missing-mh370-plane-resumes-families-say-2026-12-06/</guid>
       <pubDate>Sun, 06 Dec 2026 13:49:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>Spanish police seize 98 smuggled elephant ivory figurines</title>
+      <link>https://www.reuters.com/world/spanish-police-seize-98-smuggled-elephant-ivory-figurines-2026-12-06/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/spanish-police-seize-98-smuggled-elephant-ivory-figurines-2026-12-06/</guid>
+      <pubDate>Sun, 06 Dec 2026 12:12:24 +0000</pubDate>
     </item>
     <item>
       <title>Lebanon&apos;s Aoun urges de-escalation after days of protests by Hezbollah supporters</title>

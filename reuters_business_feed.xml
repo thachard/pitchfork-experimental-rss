@@ -5,8 +5,14 @@
     <link>https://www.reuters.com/business/</link>
     <description>Reuters Business news.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 01:13:30 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 02:37:25 +0000</lastBuildDate>
     <atom:link href="https://www.reuters.com/business/" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Nasdaq, S&amp;P 500 end higher with pause in tech selling, decline in oil</title>
+      <link>https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/</guid>
+      <pubDate>Sat, 12 Dec 2026 01:16:40 +0000</pubDate>
+    </item>
     <item>
       <title>Family behind Lego to take full control of Legoland operator Merlin</title>
       <link>https://www.reuters.com/business/retail-consumer/lego-take-full-ownership-legoland-madame-tussauds-owner-merlin-2026-12-11/</link>
@@ -36,12 +42,6 @@
       <link>https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/</guid>
       <pubDate>Fri, 11 Dec 2026 21:45:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>Nasdaq, S&amp;P 500 end higher with pause in tech selling, decline in oil</title>
-      <link>https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/</guid>
-      <pubDate>Fri, 11 Dec 2026 21:44:14 +0000</pubDate>
     </item>
     <item>
       <title>US Democrats seek KPMG records on Trump administration and Venezuela oil funds</title>
@@ -98,6 +98,12 @@
       <pubDate>Fri, 11 Dec 2026 11:14:20 +0000</pubDate>
     </item>
     <item>
+      <title>EXCLUSIVE: Europeans split on Tesla&apos;s self-driving tech as EU vote nears</title>
+      <link>https://www.reuters.com/business/autos-transportation/europeans-split-teslas-self-driving-tech-eu-vote-nears-2026-12-11/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/autos-transportation/europeans-split-teslas-self-driving-tech-eu-vote-nears-2026-12-11/</guid>
+      <pubDate>Fri, 11 Dec 2026 11:12:05 +0000</pubDate>
+    </item>
+    <item>
       <title>Venezuela inflation reductions depend on oil sales, limits on business credit</title>
       <link>https://www.reuters.com/business/energy/venezuela-inflation-reductions-depend-oil-sales-limits-business-credit-2026-12-11/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/energy/venezuela-inflation-reductions-depend-oil-sales-limits-business-credit-2026-12-11/</guid>
@@ -132,12 +138,6 @@
       <link>https://www.reuters.com/business/media-telecom/grand-theft-auto-vi-caps-record-breaking-run-with-top-game-awards-win-2026-12-11/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/media-telecom/grand-theft-auto-vi-caps-record-breaking-run-with-top-game-awards-win-2026-12-11/</guid>
       <pubDate>Fri, 11 Dec 2026 06:13:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>&apos;Dunesday&apos; box office showdown could smash Hollywood record</title>
-      <link>https://www.reuters.com/business/media-telecom/dunesday-box-office-showdown-could-smash-hollywood-record-2026-12-10/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/media-telecom/dunesday-box-office-showdown-could-smash-hollywood-record-2026-12-10/</guid>
-      <pubDate>Fri, 11 Dec 2026 05:59:27 +0000</pubDate>
     </item>
     <item>
       <title>Nvidia-backed Nscale halts work on Anthropic data center over funding crunch</title>
@@ -180,6 +180,12 @@
       <link>https://www.reuters.com/business/environment/un-water-conference-draws-billions-financing-plans-focus-turns-delivery-2026-12-10/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/environment/un-water-conference-draws-billions-financing-plans-focus-turns-delivery-2026-12-10/</guid>
       <pubDate>Thu, 10 Dec 2026 21:12:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>Trump&apos;s efforts to influence the Fed were almost all in vain</title>
+      <link>https://www.reuters.com/business/finance/trumps-efforts-influence-fed-were-almost-all-vain-2026-12-10/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/finance/trumps-efforts-influence-fed-were-almost-all-vain-2026-12-10/</guid>
+      <pubDate>Thu, 10 Dec 2026 20:47:11 +0000</pubDate>
     </item>
     <item>
       <title>NATO&apos;s Rutte and senior diplomats visit French nuclear base</title>
@@ -254,6 +260,12 @@
       <pubDate>Thu, 10 Dec 2026 11:34:09 +0000</pubDate>
     </item>
     <item>
+      <title>&apos;Dunesday&apos; box office showdown could smash Hollywood record</title>
+      <link>https://www.reuters.com/business/media-telecom/dunesday-box-office-showdown-could-smash-hollywood-record-2026-12-10/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/media-telecom/dunesday-box-office-showdown-could-smash-hollywood-record-2026-12-10/</guid>
+      <pubDate>Thu, 10 Dec 2026 11:12:00 +0000</pubDate>
+    </item>
+    <item>
       <title>US lawmakers blast Nvidia despite new move to fight chip smuggling</title>
       <link>https://www.reuters.com/business/us-lawmakers-grill-nvidia-ceo-classified-intelligence-briefing-2026-12-10/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/us-lawmakers-grill-nvidia-ceo-classified-intelligence-briefing-2026-12-10/</guid>
@@ -291,8 +303,8 @@
     </item>
     <item>
       <title>Boeing says layoffs will not affect 737 MAX production</title>
-      <link>https://www.reuters.com/business/world-at-work/boeing-prepares-issue-layoff-notices-amid-737-production-problems-2026-12-09/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/world-at-work/boeing-prepares-issue-layoff-notices-amid-737-production-problems-2026-12-09/</guid>
+      <link>https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOW5rdERNY3pscDdydkhyYWg1V0haLTBEaFJydTNqdjhPZ3FqVng2MjZfbjQzYnA1UjAwcTBzbDFYVi04UjJGRXBES293dGg0MUtYSS04aVg2UW1CMDFob0tnWW5FdFVmNXgyejNHM0N3MmdxbUxzdnVSUlQtLWVhVEhZcW02RlRMcTk4YUs1VHYyWXZFcnlsWC1wNzhBWV90UUJqa1pVM0JBeEw0TnRTLTcwaDlUZzVuZFNJM3AtOXNOdw?oc=5</link>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOW5rdERNY3pscDdydkhyYWg1V0haLTBEaFJydTNqdjhPZ3FqVng2MjZfbjQzYnA1UjAwcTBzbDFYVi04UjJGRXBES293dGg0MUtYSS04aVg2UW1CMDFob0tnWW5FdFVmNXgyejNHM0N3MmdxbUxzdnVSUlQtLWVhVEhZcW02RlRMcTk4YUs1VHYyWXZFcnlsWC1wNzhBWV90UUJqa1pVM0JBeEw0TnRTLTcwaDlUZzVuZFNJM3AtOXNOdw?oc=5</guid>
       <pubDate>Wed, 09 Dec 2026 21:42:38 +0000</pubDate>
     </item>
     <item>
@@ -333,8 +345,8 @@
     </item>
     <item>
       <title>Lululemon investors brace for prolonged turnaround despite new CEO&apos;s overhaul roadmap</title>
-      <link>https://www.reuters.com/business/retail-consumer/lululemon-shares-tumble-new-ceos-warning-stokes-worries-about-lengthy-turnaround-2026-12-09/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/retail-consumer/lululemon-shares-tumble-new-ceos-warning-stokes-worries-about-lengthy-turnaround-2026-12-09/</guid>
+      <link>https://news.google.com/rss/articles/CBMi2AFBVV95cUxPM0RZQW1XY1JteTFYeWtoaW5ZVnNMNExNbEJFRmFFT1FYMzY4MW9tYjVGekl0MmQ2VmJOOE82YTluMHlyaTFaM2I2RVB5cHJvZUo2N01iV2hZQUY1U2Iwd3g4Z3hLZkNZRmVkQjdtajl3Um9XTllSOFo5RGdqOGV3eURCVnozRHpJOVdqZzN1TS1pR21Vdk4tbU1lNzRoU0lnVUZwWWFjdlVxbUhEdXZOZ0s1STJiOGE1NTQzYXAxWUxzQmQ5NERQcEtMTmI5cEVqTUFHdDZMbWs?oc=5</link>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMi2AFBVV95cUxPM0RZQW1XY1JteTFYeWtoaW5ZVnNMNExNbEJFRmFFT1FYMzY4MW9tYjVGekl0MmQ2VmJOOE82YTluMHlyaTFaM2I2RVB5cHJvZUo2N01iV2hZQUY1U2Iwd3g4Z3hLZkNZRmVkQjdtajl3Um9XTllSOFo5RGdqOGV3eURCVnozRHpJOVdqZzN1TS1pR21Vdk4tbU1lNzRoU0lnVUZwWWFjdlVxbUhEdXZOZ0s1STJiOGE1NTQzYXAxWUxzQmQ5NERQcEtMTmI5cEVqTUFHdDZMbWs?oc=5</guid>
       <pubDate>Wed, 09 Dec 2026 15:15:32 +0000</pubDate>
     </item>
     <item>
@@ -345,8 +357,8 @@
     </item>
     <item>
       <title>Jamie Miller says &apos;one last try&apos; at music led to viral hit &apos;Babydoll&apos;</title>
-      <link>https://www.reuters.com/business/media-telecom/jamie-miller-says-one-last-try-music-led-viral-hit-babydoll-2026-12-09/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/media-telecom/jamie-miller-says-one-last-try-music-led-viral-hit-babydoll-2026-12-09/</guid>
+      <link>https://news.google.com/rss/articles/CBMiugFBVV95cUxOR1MyVUY1Ulc1dXJjeEItd0phelduWU5aY0I1cjZjdjZsb3djRkZrMTM1VktsUWxKNnVLOU5pTU13ajZ4VHNvOFpMUWJ2NEMxeE4weGNtaDlPUlFnVDdmRlRhSnZQV3R0emJ2NnVBR2dTS1VUaEdrZTRILW96OUd5UUZud01URmFvdTM0QU5sbW40blJ0ZDFSX3h6T0JxWG1xd2ZYemxhYUpHWHBFcUtWODdkR3ZUZkk0WEE?oc=5</link>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiugFBVV95cUxOR1MyVUY1Ulc1dXJjeEItd0phelduWU5aY0I1cjZjdjZsb3djRkZrMTM1VktsUWxKNnVLOU5pTU13ajZ4VHNvOFpMUWJ2NEMxeE4weGNtaDlPUlFnVDdmRlRhSnZQV3R0emJ2NnVBR2dTS1VUaEdrZTRILW96OUd5UUZud01URmFvdTM0QU5sbW40blJ0ZDFSX3h6T0JxWG1xd2ZYemxhYUpHWHBFcUtWODdkR3ZUZkk0WEE?oc=5</guid>
       <pubDate>Wed, 09 Dec 2026 14:00:32 +0000</pubDate>
     </item>
     <item>
@@ -360,12 +372,6 @@
       <link>https://www.reuters.com/business/retail-consumer/us-makers-thc-infused-hemp-drinks-fight-suffer-federal-ban-looms-2026-12-09/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/retail-consumer/us-makers-thc-infused-hemp-drinks-fight-suffer-federal-ban-looms-2026-12-09/</guid>
       <pubDate>Wed, 09 Dec 2026 12:01:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>Fed raises rates, sees more hikes coming; Warsh says inflation is too high</title>
-      <link>https://www.reuters.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-2026-12-09/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-2026-12-09/</guid>
-      <pubDate>Wed, 09 Dec 2026 11:04:00 +0000</pubDate>
     </item>
     <item>
       <title>S&amp;P 500 finishes near flat after Fed raises rates, flags more hikes</title>
@@ -426,12 +432,6 @@
       <link>https://www.reuters.com/business/energy/us-lng-market-faces-high-development-costs-limits-expansion-gulfstream-lng-ceo-2026-12-08/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/energy/us-lng-market-faces-high-development-costs-limits-expansion-gulfstream-lng-ceo-2026-12-08/</guid>
       <pubDate>Tue, 08 Dec 2026 22:19:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>Oil prices rise as Middle East supply concerns offset demand fears</title>
-      <link>https://www.reuters.com/business/energy/oil-extends-decline-surplus-concern-outweighs-hormuz-shipping-risk-2026-12-08/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/energy/oil-extends-decline-surplus-concern-outweighs-hormuz-shipping-risk-2026-12-08/</guid>
-      <pubDate>Tue, 08 Dec 2026 21:58:59 +0000</pubDate>
     </item>
     <item>
       <title>Navan raises fiscal 2027 forecast on steady corporate travel demand</title>
