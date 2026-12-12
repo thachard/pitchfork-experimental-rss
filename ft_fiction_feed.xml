@@ -5,8 +5,22 @@
     <link>https://www.ft.com/fiction</link>
     <description>Fiction reviews and articles from the Financial Times.</description>
     <language>en-gb</language>
-    <lastBuildDate>Fri, 11 Dec 2026 03:21:55 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 01:08:09 +0000</lastBuildDate>
     <atom:link href="https://www.ft.com/fiction" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The best books of the week</title>
+      <link>https://www.ft.com/content/19b2cbcf-4db2-4f7c-ba36-94270de66989</link>
+      <guid isPermaLink="true">https://www.ft.com/content/19b2cbcf-4db2-4f7c-ba36-94270de66989</guid>
+      <description>From Agatha Christie and Edward Hopper to the AI boom’s thirst for data. Plus: case studies of financial inequality, Dawn Powell reissued, fiction by Peter Stamm and Mary Lawson — and Adam LeBor’s pick of spy thrillers</description>
+      <pubDate>Fri, 11 Dec 2026 13:20:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>Solace in Winter — Mary Lawson’s novel of human warmth in a cold climate</title>
+      <link>https://www.ft.com/content/81c5dcd8-e014-4453-be62-53440afec78d</link>
+      <guid isPermaLink="true">https://www.ft.com/content/81c5dcd8-e014-4453-be62-53440afec78d</guid>
+      <description>The Canadian writer embraces the beautiful but harsh landscape of her upbringing in a slow-burn story of connection between strangers</description>
+      <pubDate>Fri, 11 Dec 2026 13:00:41 +0000</pubDate>
+    </item>
     <item>
       <title>How Agatha Christie captured the world with the dark side of English life</title>
       <link>https://www.ft.com/content/9ad010fe-c97a-4fb3-bc31-164cd8b1ccff</link>
@@ -41,13 +55,6 @@
       <guid isPermaLink="true">https://www.ft.com/content/dbcc973a-95b5-441e-bcac-f6a1e6b52366</guid>
       <description>The late great espionage novelists are honoured with continuation stories — along with a crop of thrillers involving Nazis, private eyes and the Pentagon</description>
       <pubDate>Mon, 07 Dec 2026 05:00:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>The best books of the week</title>
-      <link>https://www.ft.com/content/19b2cbcf-4db2-4f7c-ba36-94270de66989</link>
-      <guid isPermaLink="true">https://www.ft.com/content/19b2cbcf-4db2-4f7c-ba36-94270de66989</guid>
-      <description>From legendary journalists Bob Woodward and Janet Malcolm to football legend Pelé and the geopolitical foresight of Hans Morgenthau. Plus: Catalan novelist Irene Solà’s bold debut, solace amid Gaza’s rubble, and top new crime fiction</description>
-      <pubDate>Fri, 04 Dec 2026 13:03:22 +0000</pubDate>
     </item>
     <item>
       <title>Dams by Irene Solà — a bravura patchwork of rural lives</title>
@@ -174,13 +181,6 @@
       <guid isPermaLink="true">https://www.ft.com/content/52b69e5d-09f5-4ec4-9dec-e5e8681d8a07</guid>
       <description>A fictionalised biography of Sergei Eisenstein turns the Soviet film-maker’s life into a study of art, censorship and psychological torment</description>
       <pubDate>Wed, 11 Nov 2026 12:17:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>Booker Prize winner says financial crash inspired his novel about alien invasion</title>
-      <link>https://www.ft.com/content/f5b39ce2-0309-48c0-8592-bdb362f63ca2?syn-25a6b1a6=1</link>
-      <guid isPermaLink="true">https://www.ft.com/content/f5b39ce2-0309-48c0-8592-bdb362f63ca2?syn-25a6b1a6=1</guid>
-      <description>M John Harrison is the oldest person, and the first science fiction writer, to win the prestigious literary prize</description>
-      <pubDate>Wed, 11 Nov 2026 05:00:32 +0000</pubDate>
     </item>
   </channel>
 </rss>

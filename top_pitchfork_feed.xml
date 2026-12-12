@@ -5,8 +5,24 @@
     <link>https://pitchfork.com/reviews/best/high-scoring-albums/</link>
     <description>Latest folk album reviews from Pitchfork.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 03:22:47 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 01:09:04 +0000</lastBuildDate>
     <atom:link href="https://pitchfork.com/reviews/best/high-scoring-albums/" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Panda Bear – pb band live 25 at power station</title>
+      <link>https://pitchfork.com/reviews/albums/panda-bear-pb-band-live-25-at-power-station/</link>
+      <guid isPermaLink="true">https://pitchfork.com/reviews/albums/panda-bear-pb-band-live-25-at-power-station/</guid>
+      <description>A review by Zach Schonfeld</description>
+      <author>Zach Schonfeld</author>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Lotti Tauber – Concern and Simplicity Volume 1: Original Recordings, 1981–1986</title>
+      <link>https://pitchfork.com/reviews/albums/lotti-tauber-concern-and-simplicity-volume-1-original-recordings-1981-1986/</link>
+      <guid isPermaLink="true">https://pitchfork.com/reviews/albums/lotti-tauber-concern-and-simplicity-volume-1-original-recordings-1981-1986/</guid>
+      <description>A review by Philip Sherburne</description>
+      <author>Philip Sherburne</author>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>HappyDranker – The Clean Up Crew - Volume 1</title>
       <link>https://pitchfork.com/reviews/albums/happydranker-the-clean-up-crew-volume-1/</link>
@@ -230,22 +246,6 @@
       <description>A review by Hattie Lindert</description>
       <author>Hattie Lindert</author>
       <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Alchemical Sisters – Alchemical Sisters</title>
-      <link>https://pitchfork.com/reviews/albums/alchemical-sisters-alchemical-sisters/</link>
-      <guid isPermaLink="true">https://pitchfork.com/reviews/albums/alchemical-sisters-alchemical-sisters/</guid>
-      <description>A review by Andrew Ryce</description>
-      <author>Andrew Ryce</author>
-      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Sophia Stel – the greatest album of all time</title>
-      <link>https://pitchfork.com/reviews/albums/sophia-stel-the-greatest-album-of-all-time/</link>
-      <guid isPermaLink="true">https://pitchfork.com/reviews/albums/sophia-stel-the-greatest-album-of-all-time/</guid>
-      <description>A review by Walden Green</description>
-      <author>Walden Green</author>
-      <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -5,8 +5,16 @@
     <link>https://pitchfork.com/genre/experimental/review/</link>
     <description>Latest experimental album reviews from Pitchfork.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 03:21:36 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 01:07:50 +0000</lastBuildDate>
     <atom:link href="https://pitchfork.com/genre/experimental/review/" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Lotti Tauber – Concern and Simplicity Volume 1: Original Recordings, 1981–1986</title>
+      <link>https://pitchfork.com/reviews/albums/lotti-tauber-concern-and-simplicity-volume-1-original-recordings-1981-1986/</link>
+      <guid isPermaLink="true">https://pitchfork.com/reviews/albums/lotti-tauber-concern-and-simplicity-volume-1-original-recordings-1981-1986/</guid>
+      <description>A review by Philip Sherburne</description>
+      <author>Philip Sherburne</author>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Éliane Radigue – Occam XIII, Occam River XI, Occam V</title>
       <link>https://pitchfork.com/reviews/albums/eliane-radigue-occam-xiii-occam-river-xi-occam-v/</link>
@@ -190,14 +198,6 @@
       <description>A review by Grayson Haver Currin</description>
       <author>Grayson Haver Currin</author>
       <pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Marina Herlop – Dja Dja</title>
-      <link>https://pitchfork.com/reviews/albums/marina-herlop-dja-dja/</link>
-      <guid isPermaLink="true">https://pitchfork.com/reviews/albums/marina-herlop-dja-dja/</guid>
-      <description>A review by Matthew Blackwell</description>
-      <author>Matthew Blackwell</author>
-      <pubDate>Mon, 12 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
