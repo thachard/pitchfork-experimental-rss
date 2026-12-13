@@ -5,7 +5,7 @@
     <link>https://www.reuters.com/business/</link>
     <description>Reuters Business news.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 01:18:50 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 02:04:58 +0000</lastBuildDate>
     <atom:link href="https://www.reuters.com/business/" rel="self" type="application/rss+xml"/>
     <item>
       <title>US-Mexico trade deal at G20 unlikely as Washington steps up tariff pressure</title>
@@ -50,12 +50,6 @@
       <pubDate>Sat, 12 Dec 2026 14:03:45 +0000</pubDate>
     </item>
     <item>
-      <title>OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic</title>
-      <link>https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/</guid>
-      <pubDate>Sat, 12 Dec 2026 08:59:46 +0000</pubDate>
-    </item>
-    <item>
       <title>SoftBank sold data center startup SkyVault over possible Alice Huang link, WSJ reports</title>
       <link>https://www.reuters.com/business/media-telecom/softbank-sold-data-center-startup-skyvault-over-possible-alice-huang-link-wsj-2026-12-12/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/media-telecom/softbank-sold-data-center-startup-skyvault-over-possible-alice-huang-link-wsj-2026-12-12/</guid>
@@ -72,6 +66,12 @@
       <link>https://www.reuters.com/business/retail-consumer/openai-will-not-reveal-hardware-device-2026-planned-fortune-reports-2026-12-12/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/retail-consumer/openai-will-not-reveal-hardware-device-2026-planned-fortune-reports-2026-12-12/</guid>
       <pubDate>Sat, 12 Dec 2026 02:23:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>Nasdaq, S&amp;P 500 end higher with pause in tech selling, decline in oil</title>
+      <link>https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/</guid>
+      <pubDate>Sat, 12 Dec 2026 01:16:40 +0000</pubDate>
     </item>
     <item>
       <title>Family behind Lego to take full control of Legoland operator Merlin</title>
@@ -114,6 +114,12 @@
       <link>https://www.reuters.com/business/fed-policymakers-express-concerns-about-inflation-path-2026-12-11/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/fed-policymakers-express-concerns-about-inflation-path-2026-12-11/</guid>
       <pubDate>Fri, 11 Dec 2026 20:50:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic</title>
+      <link>https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/</guid>
+      <pubDate>Fri, 11 Dec 2026 19:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Sandoz warns estrogen patches to be unavailable in UK through 2028</title>
@@ -176,12 +182,6 @@
       <pubDate>Fri, 11 Dec 2026 11:03:47 +0000</pubDate>
     </item>
     <item>
-      <title>Nasdaq, S&amp;P 500 end higher with pause in tech selling, decline in oil</title>
-      <link>https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/</guid>
-      <pubDate>Fri, 11 Dec 2026 10:46:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Sharp decline in China&apos;s oil consumption cements last year as demand peak, think tank says</title>
       <link>https://www.reuters.com/business/energy/sharp-decline-chinas-oil-consumption-cements-last-year-demand-peak-think-tank-2026-12-11/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/energy/sharp-decline-chinas-oil-consumption-cements-last-year-demand-peak-think-tank-2026-12-11/</guid>
@@ -204,6 +204,12 @@
       <link>https://www.reuters.com/business/world-at-work/bhp-signs-36-month-labor-agreement-chiles-spence-mine-2026-12-09/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/world-at-work/bhp-signs-36-month-labor-agreement-chiles-spence-mine-2026-12-09/</guid>
       <pubDate>Fri, 11 Dec 2026 07:04:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>&apos;Grand Theft Auto VI&apos; caps record-breaking run with top Game Awards win</title>
+      <link>https://www.reuters.com/business/media-telecom/grand-theft-auto-vi-caps-record-breaking-run-with-top-game-awards-win-2026-12-11/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/media-telecom/grand-theft-auto-vi-caps-record-breaking-run-with-top-game-awards-win-2026-12-11/</guid>
+      <pubDate>Fri, 11 Dec 2026 06:13:43 +0000</pubDate>
     </item>
     <item>
       <title>Microsoft issues emergency fix for critical flaw under active attack</title>
@@ -452,6 +458,12 @@
       <pubDate>Wed, 09 Dec 2026 04:44:00 +0000</pubDate>
     </item>
     <item>
+      <title>North Asian refiners sell 2027 diesel, jet fuel at higher premiums</title>
+      <link>https://www.reuters.com/business/energy/north-asian-refiners-sell-2027-diesel-jet-fuel-higher-premiums-2026-12-09/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/energy/north-asian-refiners-sell-2027-diesel-jet-fuel-higher-premiums-2026-12-09/</guid>
+      <pubDate>Wed, 09 Dec 2026 04:43:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Trump aide emails Fed board members seeking rate cuts, CNBC reports</title>
       <link>https://www.reuters.com/business/trump-aide-emails-fed-board-members-seeking-rate-cuts-cnbc-reports-2026-12-09/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/trump-aide-emails-fed-board-members-seeking-rate-cuts-cnbc-reports-2026-12-09/</guid>
@@ -528,18 +540,6 @@
       <link>https://www.reuters.com/business/energy/aviation-sector-faces-race-rebuild-jet-fuel-stocks-rethink-hedging-2026-12-08/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/energy/aviation-sector-faces-race-rebuild-jet-fuel-stocks-rethink-hedging-2026-12-08/</guid>
       <pubDate>Tue, 08 Dec 2026 13:49:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>WHO warns of Ebola flare-up in parts of eastern Congo after fighting</title>
-      <link>https://www.reuters.com/business/healthcare-pharmaceuticals/who-warns-ebola-flare-up-parts-eastern-congo-after-fighting-2026-12-08/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/healthcare-pharmaceuticals/who-warns-ebola-flare-up-parts-eastern-congo-after-fighting-2026-12-08/</guid>
-      <pubDate>Tue, 08 Dec 2026 13:10:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>Vista Energy studies Argentina methanol projects to tap Vaca Muerta gas</title>
-      <link>https://www.reuters.com/business/energy/vista-energy-studies-argentina-methanol-projects-tap-vaca-muerta-gas-2026-12-08/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/energy/vista-energy-studies-argentina-methanol-projects-tap-vaca-muerta-gas-2026-12-08/</guid>
-      <pubDate>Tue, 08 Dec 2026 13:01:48 +0000</pubDate>
     </item>
     <item>
       <title>Airline profits set for extended slide on record jet fuel costs, IATA says</title>
