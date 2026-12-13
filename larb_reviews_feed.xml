@@ -5,7 +5,7 @@
     <link>https://lareviewofbooks.org/articles/reviews/</link>
     <description>Book reviews from the Los Angeles Review of Books.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 02:00:55 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 23:30:37 +0000</lastBuildDate>
     <atom:link href="https://lareviewofbooks.org/articles/reviews/" rel="self" type="application/rss+xml"/>
     <item>
       <title>Murky Effects</title>
@@ -13,6 +13,13 @@
       <guid isPermaLink="true">https://lareviewofbooks.org/article/gwendoline-riley-palm-house-friendship-london-novel-review/</guid>
       <description>A novel of desire and domestic disorder amid a disintegrating literary establishment.</description>
       <pubDate>Mon, 18 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Extending Our Sense of the Real</title>
+      <link>https://lareviewofbooks.org/article/storytellers-reading-masterpieces-19th-century-fiction-michael-gorra/</link>
+      <guid isPermaLink="true">https://lareviewofbooks.org/article/storytellers-reading-masterpieces-19th-century-fiction-michael-gorra/</guid>
+      <description>Why we should all go back to reading 19th-century fiction.</description>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Whose Tradition?</title>
@@ -36,18 +43,18 @@
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>History Cried over My Tears</title>
-      <link>https://lareviewofbooks.org/article/relations-circle-elias-khoury-yasmeen-hanoosh-lebanese-novel/</link>
-      <guid isPermaLink="true">https://lareviewofbooks.org/article/relations-circle-elias-khoury-yasmeen-hanoosh-lebanese-novel/</guid>
-      <description>Lebanese author Elias Khoury’s newly translated novel is a surreal prose poem about identity and belonging.</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>California Sons: Miriam Pawel’s “The Browns of California”</title>
       <link>https://lareviewofbooks.org/article/california-sons-miriam-pawels-the-browns-of-california/</link>
       <guid isPermaLink="true">https://lareviewofbooks.org/article/california-sons-miriam-pawels-the-browns-of-california/</guid>
       <description>Jake Wertz reviews “The Browns of California,” a four-generation biography of the Brown family and a portrait of the state they shaped.</description>
       <pubDate>Wed, 17 Oct 2018 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>History Cried over My Tears</title>
+      <link>https://lareviewofbooks.org/article/relations-circle-elias-khoury-yasmeen-hanoosh-lebanese-novel/</link>
+      <guid isPermaLink="true">https://lareviewofbooks.org/article/relations-circle-elias-khoury-yasmeen-hanoosh-lebanese-novel/</guid>
+      <description>Lebanese author Elias Khoury’s newly translated novel is a surreal prose poem about identity and belonging.</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Next Manifestations of the Ancient Now</title>
@@ -97,13 +104,6 @@
       <guid isPermaLink="true">https://lareviewofbooks.org/article/undead-memoir-my-suicide-madeline-vosch-death-stigma/</guid>
       <description>Madeline Vosch’s memoir does not detail her descent into hell to warn others away from her path; rather, it offers company along the way.</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ten Thousand Figures and Thousand Pictures</title>
-      <link>https://lareviewofbooks.org/article/minjung-art-movement-decolonization-democracy-korea-sohl-lee/</link>
-      <guid isPermaLink="true">https://lareviewofbooks.org/article/minjung-art-movement-decolonization-democracy-korea-sohl-lee/</guid>
-      <description>Art and protest in South Korea.</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
