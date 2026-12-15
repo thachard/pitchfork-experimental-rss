@@ -5,8 +5,16 @@
     <link>https://pitchfork.com/reviews/best/high-scoring-albums/</link>
     <description>Latest folk album reviews from Pitchfork.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 01:53:53 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 04:28:54 +0000</lastBuildDate>
     <atom:link href="https://pitchfork.com/reviews/best/high-scoring-albums/" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Able Baker – Able Baker</title>
+      <link>https://pitchfork.com/reviews/albums/able-baker-able-baker/</link>
+      <guid isPermaLink="true">https://pitchfork.com/reviews/albums/able-baker-able-baker/</guid>
+      <description>A review by Nina Corcoran</description>
+      <author>Nina Corcoran</author>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Kraftwerk – Ralf &amp; Florian</title>
       <link>https://pitchfork.com/reviews/albums/kraftwerk-ralf-and-florian/</link>
@@ -238,14 +246,6 @@
       <description>A review by Kieran Press-Reynolds</description>
       <author>Kieran Press-Reynolds</author>
       <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ne-Yo – In My Own Words</title>
-      <link>https://pitchfork.com/reviews/albums/ne-yo-in-my-own-words/</link>
-      <guid isPermaLink="true">https://pitchfork.com/reviews/albums/ne-yo-in-my-own-words/</guid>
-      <description>A review by Clover Hope</description>
-      <author>Clover Hope</author>
-      <pubDate>Sun, 25 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

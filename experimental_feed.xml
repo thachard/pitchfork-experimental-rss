@@ -5,8 +5,16 @@
     <link>https://pitchfork.com/genre/experimental/review/</link>
     <description>Latest experimental album reviews from Pitchfork.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 01:52:11 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 04:27:16 +0000</lastBuildDate>
     <atom:link href="https://pitchfork.com/genre/experimental/review/" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>LUCY (Cooper B. Handy) – CITIZEN’S ARREST</title>
+      <link>https://pitchfork.com/reviews/albums/lucy-cooper-b-handy-citizens-arrest/</link>
+      <guid isPermaLink="true">https://pitchfork.com/reviews/albums/lucy-cooper-b-handy-citizens-arrest/</guid>
+      <description>A review by Raphael Helfand</description>
+      <author>Raphael Helfand</author>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Lotti Tauber – Concern and Simplicity Volume 1: Original Recordings, 1981–1986</title>
       <link>https://pitchfork.com/reviews/albums/lotti-tauber-concern-and-simplicity-volume-1-original-recordings-1981-1986/</link>
@@ -190,14 +198,6 @@
       <description>A review by Mark Richardson</description>
       <author>Mark Richardson</author>
       <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Oren Ambarchi – Cooked</title>
-      <link>https://pitchfork.com/reviews/albums/oren-ambarchi-cooked/</link>
-      <guid isPermaLink="true">https://pitchfork.com/reviews/albums/oren-ambarchi-cooked/</guid>
-      <description>A review by Grayson Haver Currin</description>
-      <author>Grayson Haver Currin</author>
-      <pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

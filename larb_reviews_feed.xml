@@ -5,7 +5,7 @@
     <link>https://lareviewofbooks.org/articles/reviews/</link>
     <description>Book reviews from the Los Angeles Review of Books.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 01:54:13 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 04:29:15 +0000</lastBuildDate>
     <atom:link href="https://lareviewofbooks.org/articles/reviews/" rel="self" type="application/rss+xml"/>
     <item>
       <title>Murky Effects</title>
@@ -13,6 +13,13 @@
       <guid isPermaLink="true">https://lareviewofbooks.org/article/gwendoline-riley-palm-house-friendship-london-novel-review/</guid>
       <description>A novel of desire and domestic disorder amid a disintegrating literary establishment.</description>
       <pubDate>Mon, 18 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Future Foreclosed</title>
+      <link>https://lareviewofbooks.org/article/chuck-wendig-calamities-novel-demon-capitalism-inheritance-nepo/</link>
+      <guid isPermaLink="true">https://lareviewofbooks.org/article/chuck-wendig-calamities-novel-demon-capitalism-inheritance-nepo/</guid>
+      <description>Chuck Wendig’s new novel suggests that the most frightening ghosts today may be the futures we did not choose but will nonetheless inherit.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Extending Our Sense of the Real</title>
@@ -36,18 +43,18 @@
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Blood Is Thicker</title>
-      <link>https://lareviewofbooks.org/article/love-terror-helterskelter-history-manson-murders-claudia-verhoeven/</link>
-      <guid isPermaLink="true">https://lareviewofbooks.org/article/love-terror-helterskelter-history-manson-murders-claudia-verhoeven/</guid>
-      <description>The historical prism of the Manson murders.</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>California Sons: Miriam Pawel’s “The Browns of California”</title>
       <link>https://lareviewofbooks.org/article/california-sons-miriam-pawels-the-browns-of-california/</link>
       <guid isPermaLink="true">https://lareviewofbooks.org/article/california-sons-miriam-pawels-the-browns-of-california/</guid>
       <description>Jake Wertz reviews “The Browns of California,” a four-generation biography of the Brown family and a portrait of the state they shaped.</description>
       <pubDate>Wed, 17 Oct 2018 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Blood Is Thicker</title>
+      <link>https://lareviewofbooks.org/article/love-terror-helterskelter-history-manson-murders-claudia-verhoeven/</link>
+      <guid isPermaLink="true">https://lareviewofbooks.org/article/love-terror-helterskelter-history-manson-murders-claudia-verhoeven/</guid>
+      <description>The historical prism of the Manson murders.</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>History Cried over My Tears</title>
@@ -97,13 +104,6 @@
       <guid isPermaLink="true">https://lareviewofbooks.org/article/love-revolution-unfinished-novel-aleksandr-solzhenitsyn-soviet-union/</guid>
       <description>An early unfinished work shows flashes of the moral complexity that characterizes Aleksandr Solzhenitsyn’s mature writings.</description>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Living with Death</title>
-      <link>https://lareviewofbooks.org/article/undead-memoir-my-suicide-madeline-vosch-death-stigma/</link>
-      <guid isPermaLink="true">https://lareviewofbooks.org/article/undead-memoir-my-suicide-madeline-vosch-death-stigma/</guid>
-      <description>Madeline Vosch’s memoir does not detail her descent into hell to warn others away from her path; rather, it offers company along the way.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
