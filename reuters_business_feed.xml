@@ -5,19 +5,13 @@
     <link>https://www.reuters.com/business/</link>
     <description>Reuters Business news.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 06:49:21 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 07:42:31 +0000</lastBuildDate>
     <atom:link href="https://www.reuters.com/business/" rel="self" type="application/rss+xml"/>
     <item>
       <title>North Korea to revise nuclear buildup plans, names Japan as target</title>
       <link>https://www.reuters.com/business/aerospace-defense/north-korea-revise-nuclear-buildup-plans-names-japan-target-2026-12-14/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/aerospace-defense/north-korea-revise-nuclear-buildup-plans-names-japan-target-2026-12-14/</guid>
       <pubDate>Tue, 15 Dec 2026 04:06:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>Earthquake in northwest China kills at least 62, damages thousands of houses</title>
-      <link>https://www.reuters.com/business/environment/earthquake-northwest-china-kills-14-state-media-reports-2026-12-14/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/environment/earthquake-northwest-china-kills-14-state-media-reports-2026-12-14/</guid>
-      <pubDate>Tue, 15 Dec 2026 00:46:21 +0000</pubDate>
     </item>
     <item>
       <title>Wall Street indexes fall 1% as AI concerns persist</title>
@@ -146,12 +140,6 @@
       <pubDate>Mon, 14 Dec 2026 07:49:22 +0000</pubDate>
     </item>
     <item>
-      <title>South Korea to launch free homegrown AI service taking on foreign rivals</title>
-      <link>https://www.reuters.com/business/media-telecom/south-korea-launch-free-homegrown-ai-service-challenge-foreign-rivals-2026-12-14/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/media-telecom/south-korea-launch-free-homegrown-ai-service-challenge-foreign-rivals-2026-12-14/</guid>
-      <pubDate>Mon, 14 Dec 2026 07:07:54 +0000</pubDate>
-    </item>
-    <item>
       <title>TotalEnergies to sell 65% stake in Yanga-Sendji oil fields</title>
       <link>https://www.reuters.com/business/energy/totalenergies-sell-65-stake-yanga-sendji-oil-fields-2026-12-14/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/energy/totalenergies-sell-65-stake-yanga-sendji-oil-fields-2026-12-14/</guid>
@@ -164,16 +152,28 @@
       <pubDate>Mon, 14 Dec 2026 06:37:33 +0000</pubDate>
     </item>
     <item>
+      <title>South Korea to launch free homegrown AI service taking on foreign rivals</title>
+      <link>https://www.reuters.com/business/media-telecom/south-korea-launch-free-homegrown-ai-service-challenge-foreign-rivals-2026-12-14/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/media-telecom/south-korea-launch-free-homegrown-ai-service-challenge-foreign-rivals-2026-12-14/</guid>
+      <pubDate>Mon, 14 Dec 2026 05:10:00 +0000</pubDate>
+    </item>
+    <item>
       <title>GE Aerospace to revise approach to fix engine issue for Boeing 777X</title>
       <link>https://www.reuters.com/business/aerospace-defense/ge-aerospace-revise-engine-seal-design-boeing-777x-air-current-reports-2026-12-14/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/aerospace-defense/ge-aerospace-revise-engine-seal-design-boeing-777x-air-current-reports-2026-12-14/</guid>
       <pubDate>Mon, 14 Dec 2026 03:41:39 +0000</pubDate>
     </item>
     <item>
+      <title>Earthquake in northwest China kills at least 62, damages thousands of houses</title>
+      <link>https://www.reuters.com/business/environment/earthquake-northwest-china-kills-14-state-media-reports-2026-12-14/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/environment/earthquake-northwest-china-kills-14-state-media-reports-2026-12-14/</guid>
+      <pubDate>Mon, 14 Dec 2026 01:04:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Russia to intensify Ukraine attacks and hybrid warfare in 2027, UK military chief to warn</title>
       <link>https://www.reuters.com/business/aerospace-defense/russia-intensify-ukraine-attacks-hybrid-warfare-2027-uk-military-chief-warn-2026-12-14/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/aerospace-defense/russia-intensify-ukraine-attacks-hybrid-warfare-2027-uk-military-chief-warn-2026-12-14/</guid>
-      <pubDate>Mon, 14 Dec 2026 00:06:00 +0000</pubDate>
+      <pubDate>Mon, 14 Dec 2026 00:06:28 +0000</pubDate>
     </item>
     <item>
       <title>Doubt abounds in Asia&apos;s once-hot AI trade as governments step in</title>
@@ -207,8 +207,8 @@
     </item>
     <item>
       <title>J&amp;J blood cancer drug combo shrank cancer in all patients in small study</title>
-      <link>https://www.reuters.com/business/healthcare-pharmaceuticals/jj-blood-cancer-drug-combo-shrank-cancer-all-patients-small-study-2026-12-12/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/healthcare-pharmaceuticals/jj-blood-cancer-drug-combo-shrank-cancer-all-patients-small-study-2026-12-12/</guid>
+      <link>https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTWItaE1nWFNLMkt4NENwWlZIdkJXUGxicjZxTElLajdjZElYVDZHTm5aZkRuSHVhenpTTUtCcEF5cFR6QjFsT25yVGQwWkhBSDRBWEZTbmxSNmZEQ2lrM3AyYzdDLW1QZ0RNemFUVmlldmdudzZYZS01ZEZvTnZTSWdJYlRMMTVvUDFtQ0Q5RUxzcmw4SGFRRmxFUEdFOVBQanVwQTVidnhrXy1USEt3cXZwdUZ3OW12Z3MzNlg3b1Fkc253TGstZWYydWtudTExaVU4?oc=5</link>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTWItaE1nWFNLMkt4NENwWlZIdkJXUGxicjZxTElLajdjZElYVDZHTm5aZkRuSHVhenpTTUtCcEF5cFR6QjFsT25yVGQwWkhBSDRBWEZTbmxSNmZEQ2lrM3AyYzdDLW1QZ0RNemFUVmlldmdudzZYZS01ZEZvTnZTSWdJYlRMMTVvUDFtQ0Q5RUxzcmw4SGFRRmxFUEdFOVBQanVwQTVidnhrXy1USEt3cXZwdUZ3OW12Z3MzNlg3b1Fkc253TGstZWYydWtudTExaVU4?oc=5</guid>
       <pubDate>Sat, 12 Dec 2026 13:36:09 +0000</pubDate>
     </item>
     <item>
@@ -219,8 +219,8 @@
     </item>
     <item>
       <title>More than just a game? Ukrainian brings defence of Kyiv&apos;s skies to computer screens</title>
-      <link>https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZFFXTnRfZlI4amM1Qm1LMFhFenh6X3ZTVnZvTTJIMGhHSnlSTGZEYklobllCZnpxenNNOXFwTTZNZEtRbHlMc3BsYUcyMFhtc2tmRUVBczZpSUxaaUlWZWdMOG1kaGI4VmYyN2ZaSHlLR0ZxRHV0dzhaZWNoOGg3WldGU1JhSDJRNjBmdUVsRjFaaXc4aHhNRGVlZ2pNNFYxb0dJSHRMenNfVEFCd2FTbktIVTdxempReWt3cG5ZYjZoRzNXNnNmbFpSaUtaeDd2T0E?oc=5</link>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZFFXTnRfZlI4amM1Qm1LMFhFenh6X3ZTVnZvTTJIMGhHSnlSTGZEYklobllCZnpxenNNOXFwTTZNZEtRbHlMc3BsYUcyMFhtc2tmRUVBczZpSUxaaUlWZWdMOG1kaGI4VmYyN2ZaSHlLR0ZxRHV0dzhaZWNoOGg3WldGU1JhSDJRNjBmdUVsRjFaaXc4aHhNRGVlZ2pNNFYxb0dJSHRMenNfVEFCd2FTbktIVTdxempReWt3cG5ZYjZoRzNXNnNmbFpSaUtaeDd2T0E?oc=5</guid>
+      <link>https://www.reuters.com/business/aerospace-defense/more-than-just-game-ukrainian-brings-defence-kyivs-skies-computer-screens-2026-12-12/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/aerospace-defense/more-than-just-game-ukrainian-brings-defence-kyivs-skies-computer-screens-2026-12-12/</guid>
       <pubDate>Sat, 12 Dec 2026 09:03:00 +0000</pubDate>
     </item>
     <item>
@@ -441,8 +441,8 @@
     </item>
     <item>
       <title>Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen</title>
-      <link>https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/</guid>
+      <link>https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5</link>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5</guid>
       <pubDate>Thu, 10 Dec 2026 10:54:00 +0000</pubDate>
     </item>
     <item>
@@ -495,8 +495,8 @@
     </item>
     <item>
       <title>CIBC forecasts higher return on equity, expects savings as it bets on advice-led business</title>
-      <link>https://news.google.com/rss/articles/CBMizAFBVV95cUxOM09mWXhUV1B2ZHI5WmpucmZnTU9BYlFkZF93TXdIc1YzRWhIcm1yVUNFZlo5U3FDUzR0Zk16QnNqQUtIT1ROdUJVaW9HWEpqQmw5eERFV01pUFJHWnl5bHI4WWF2aWdwTno3NDg4eEJBQTBhSzBSMzYxbkVQdG9GU2NDcndRWEdja1FsVWdDdmV0dW9PejBTb29IdGFDZlRJMUR5ejYwSG9icGZ3Z25MUEo3SGc2amVjbzF2c1VOS2V2NnUxRWZ2ODNfMUM?oc=5</link>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMizAFBVV95cUxOM09mWXhUV1B2ZHI5WmpucmZnTU9BYlFkZF93TXdIc1YzRWhIcm1yVUNFZlo5U3FDUzR0Zk16QnNqQUtIT1ROdUJVaW9HWEpqQmw5eERFV01pUFJHWnl5bHI4WWF2aWdwTno3NDg4eEJBQTBhSzBSMzYxbkVQdG9GU2NDcndRWEdja1FsVWdDdmV0dW9PejBTb29IdGFDZlRJMUR5ejYwSG9icGZ3Z25MUEo3SGc2amVjbzF2c1VOS2V2NnUxRWZ2ODNfMUM?oc=5</guid>
+      <link>https://www.reuters.com/business/finance/cibc-forecasts-higher-return-equity-expects-savings-it-bets-advice-led-business-2026-12-09/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/finance/cibc-forecasts-higher-return-equity-expects-savings-it-bets-advice-led-business-2026-12-09/</guid>
       <pubDate>Wed, 09 Dec 2026 18:57:35 +0000</pubDate>
     </item>
     <item>
@@ -537,8 +537,8 @@
     </item>
     <item>
       <title>US makers of THC-infused hemp drinks fight and suffer as federal ban looms</title>
-      <link>https://www.reuters.com/business/retail-consumer/us-makers-thc-infused-hemp-drinks-fight-suffer-federal-ban-looms-2026-12-09/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/retail-consumer/us-makers-thc-infused-hemp-drinks-fight-suffer-federal-ban-looms-2026-12-09/</guid>
+      <link>https://news.google.com/rss/articles/CBMiwwFBVV95cUxObWI4VTYxUVNmbFJPaGM1aHJKQzBOTjI3LVp0dnlIUzRGbTRmRG5iXzhMVU9CV2ZzdVFwenVfNkFlWC1IWG9Wd2FfeFdaVDNFY1c1bDFRNmJDYVA4ajBKS1JEMUpnUmpqejdlM0lJQzlkZzBGUV9SalpEZkJ0TFpyN05SWmV5RlJKSTdsZ2JlSmxkcFk1MFAzSnE5V2ladDg1T3l5U2JGSzQwcEJRYndQMldkcHpTMHNtYmhFWEhpYmxXZHM?oc=5</link>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiwwFBVV95cUxObWI4VTYxUVNmbFJPaGM1aHJKQzBOTjI3LVp0dnlIUzRGbTRmRG5iXzhMVU9CV2ZzdVFwenVfNkFlWC1IWG9Wd2FfeFdaVDNFY1c1bDFRNmJDYVA4ajBKS1JEMUpnUmpqejdlM0lJQzlkZzBGUV9SalpEZkJ0TFpyN05SWmV5RlJKSTdsZ2JlSmxkcFk1MFAzSnE5V2ladDg1T3l5U2JGSzQwcEJRYndQMldkcHpTMHNtYmhFWEhpYmxXZHM?oc=5</guid>
       <pubDate>Wed, 09 Dec 2026 12:01:33 +0000</pubDate>
     </item>
     <item>
@@ -549,8 +549,8 @@
     </item>
     <item>
       <title>Spotify cuts 5% of jobs as it reshapes operations for AI era</title>
-      <link>https://www.reuters.com/business/world-at-work/spotify-cuts-5-its-jobs-2026-12-09/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/world-at-work/spotify-cuts-5-its-jobs-2026-12-09/</guid>
+      <link>https://news.google.com/rss/articles/CBMiigFBVV95cUxOYUhTU0FCNlIyd082c0Fsam5feU9BTEhPb0dSRW1VRHl0WXJibkZUWDNuMzFHRlpBTU9mbThYbndfcFg0NXpsdXVoczBLNkRhNC1OSVd5ZFdyb1pBOGd4eDVvM0tpaGRuTUhsdDY1V0thOUU2bENjelhrTTJjeWpHRndrNDgwZmpXM0E?oc=5</link>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiigFBVV95cUxOYUhTU0FCNlIyd082c0Fsam5feU9BTEhPb0dSRW1VRHl0WXJibkZUWDNuMzFHRlpBTU9mbThYbndfcFg0NXpsdXVoczBLNkRhNC1OSVd5ZFdyb1pBOGd4eDVvM0tpaGRuTUhsdDY1V0thOUU2bENjelhrTTJjeWpHRndrNDgwZmpXM0E?oc=5</guid>
       <pubDate>Wed, 09 Dec 2026 08:56:01 +0000</pubDate>
     </item>
     <item>
