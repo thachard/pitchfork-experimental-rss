@@ -5,7 +5,7 @@
     <link>https://www.reuters.com/business/</link>
     <description>Reuters Business news.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 04:28:28 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 04:50:24 +0000</lastBuildDate>
     <atom:link href="https://www.reuters.com/business/" rel="self" type="application/rss+xml"/>
     <item>
       <title>Oil prices edge higher on US inventory draw</title>
@@ -36,12 +36,6 @@
       <link>https://www.reuters.com/business/retail-consumer/nvidia-provided-oracles-157-billion-equipment-financing-semafor-reports-2026-12-15/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/retail-consumer/nvidia-provided-oracles-157-billion-equipment-financing-semafor-reports-2026-12-15/</guid>
       <pubDate>Tue, 15 Dec 2026 22:05:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>Oil prices fall to four-month low as demand worries outweigh shipping threats</title>
-      <link>https://www.reuters.com/business/energy/oil-slips-surplus-concerns-even-saudi-arabia-cuts-output-2026-12-15/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/energy/oil-slips-surplus-concerns-even-saudi-arabia-cuts-output-2026-12-15/</guid>
-      <pubDate>Tue, 15 Dec 2026 20:27:43 +0000</pubDate>
     </item>
     <item>
       <title>Mexico leaves G20 without US trade deal as tariffs weigh on manufacturers</title>
@@ -122,6 +116,12 @@
       <pubDate>Tue, 15 Dec 2026 06:19:36 +0000</pubDate>
     </item>
     <item>
+      <title>Oil prices fall to four-month low as demand worries outweigh shipping threats</title>
+      <link>https://www.reuters.com/business/energy/oil-slips-surplus-concerns-even-saudi-arabia-cuts-output-2026-12-15/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/energy/oil-slips-surplus-concerns-even-saudi-arabia-cuts-output-2026-12-15/</guid>
+      <pubDate>Tue, 15 Dec 2026 01:42:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Supply of NASAMS missile interceptors delayed, Zelenskiy says</title>
       <link>https://www.reuters.com/business/aerospace-defense/supply-nasams-missile-interceptors-delayed-zelenskiy-says-2026-12-14/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/aerospace-defense/supply-nasams-missile-interceptors-delayed-zelenskiy-says-2026-12-14/</guid>
@@ -168,12 +168,6 @@
       <link>https://www.reuters.com/business/aerospace-defense/around-50-french-troops-arrive-chad-defence-cooperation-ramps-up-2026-12-14/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/aerospace-defense/around-50-french-troops-arrive-chad-defence-cooperation-ramps-up-2026-12-14/</guid>
       <pubDate>Mon, 14 Dec 2026 19:55:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>Trump says US working on deal to send oil to China</title>
-      <link>https://www.reuters.com/business/energy/trump-says-he-is-working-oil-deal-with-china-2026-12-14/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/energy/trump-says-he-is-working-oil-deal-with-china-2026-12-14/</guid>
-      <pubDate>Mon, 14 Dec 2026 19:33:59 +0000</pubDate>
     </item>
     <item>
       <title>Google launches Gemini AI assistant to handle emails and errands</title>
@@ -224,9 +218,15 @@
       <pubDate>Mon, 14 Dec 2026 12:06:35 +0000</pubDate>
     </item>
     <item>
+      <title>Explainer: Why is Fukushima Daiichi operator TEPCO seeking external investment?</title>
+      <link>https://www.reuters.com/business/energy/why-is-fukushima-daiichi-operator-tepco-seeking-external-investment-2026-12-14/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/energy/why-is-fukushima-daiichi-operator-tepco-seeking-external-investment-2026-12-14/</guid>
+      <pubDate>Mon, 14 Dec 2026 07:42:44 +0000</pubDate>
+    </item>
+    <item>
       <title>Ukraine&apos;s farmers face &apos;perfect storm&apos; for next year</title>
-      <link>https://www.reuters.com/business/environment/ukraines-farmers-face-perfect-storm-next-year-2026-12-14/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/environment/ukraines-farmers-face-perfect-storm-next-year-2026-12-14/</guid>
+      <link>https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ1lyLTZ4a3ZJVEtWbi15UnllcGZ2UnhvbXJxSWYwVS1XbkkxdFE2dWxMVHBqSXR6UlRWdmxCQW13dXg2azVYWUlSN3hINl9RZktNZnB4S0pNSVNiOFk2YnBPeGJQWGkyeFQxeEhBOXo0MjhIZWo1ck9neW4tc0FjQkVvSmd0VkxtUktYTGZsVjZpbW5jbExNbnZhZEs1MmEtQWpUWQ?oc=5</link>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ1lyLTZ4a3ZJVEtWbi15UnllcGZ2UnhvbXJxSWYwVS1XbkkxdFE2dWxMVHBqSXR6UlRWdmxCQW13dXg2azVYWUlSN3hINl9RZktNZnB4S0pNSVNiOFk2YnBPeGJQWGkyeFQxeEhBOXo0MjhIZWo1ck9neW4tc0FjQkVvSmd0VkxtUktYTGZsVjZpbW5jbExNbnZhZEs1MmEtQWpUWQ?oc=5</guid>
       <pubDate>Mon, 14 Dec 2026 07:06:04 +0000</pubDate>
     </item>
     <item>
