@@ -5,13 +5,20 @@
     <link>https://www.ctvnews.ca/toronto/politics/queens-park/</link>
     <description>Queen's Park coverage from CTV News Toronto.</description>
     <language>en-ca</language>
-    <lastBuildDate>Wed, 16 Dec 2026 04:44:55 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 18:43:40 +0000</lastBuildDate>
     <atom:link href="https://www.ctvnews.ca/toronto/politics/queens-park/" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Ford government to introduce changes protecting homeowners who defend their property from intruders</title>
+      <link>https://www.ctvnews.ca/toronto/politics/queens-park/article/ford-government-to-introduce-changes-protecting-homeowners-who-defend-their-property-from-intruders/</link>
+      <guid isPermaLink="true">https://www.ctvnews.ca/toronto/politics/queens-park/article/ford-government-to-introduce-changes-protecting-homeowners-who-defend-their-property-from-intruders/</guid>
+      <description>Video</description>
+      <pubDate>Wed, 16 Dec 2026 18:25:55 +0000</pubDate>
+    </item>
     <item>
       <title>Municipalities ask Ontario for $53M to kick-start federal money for homelessness</title>
       <link>https://www.ctvnews.ca/toronto/politics/queens-park/article/municipalities-ask-ontario-for-53m-to-kick-start-federal-money-for-homelessness/</link>
       <guid isPermaLink="true">https://www.ctvnews.ca/toronto/politics/queens-park/article/municipalities-ask-ontario-for-53m-to-kick-start-federal-money-for-homelessness/</guid>
-      <description></description>
+      <description>Ontario’s municipalities are asking the province to pony up more than $50 million next year to kick-start the flow of federal funding to build homes for those who live without them.</description>
       <pubDate>Tue, 15 Dec 2026 19:23:18 +0000</pubDate>
     </item>
     <item>
@@ -104,13 +111,6 @@
       <guid isPermaLink="true">https://www.ctvnews.ca/toronto/politics/queens-park/article/coward-stiles-kicked-out-of-legislature-for-calling-out-premier-on-rare-cancer-cases/</guid>
       <description>Ontario Opposition Leader Marit Stiles was ejected from the Ontario legislature Wednesday after calling Premier Doug Ford a “coward” for refusing to answer questions about why the government denied life-saving out-of-country cancer treatments for two patients who may otherwise have months left to live.</description>
       <pubDate>Wed, 09 Dec 2026 22:18:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>Doug Ford calls Bank of Canada rate hike ‘completely unacceptable’</title>
-      <link>https://www.ctvnews.ca/toronto/politics/queens-park/article/doug-ford-calls-bank-of-canada-rate-hike-completely-unacceptable/</link>
-      <guid isPermaLink="true">https://www.ctvnews.ca/toronto/politics/queens-park/article/doug-ford-calls-bank-of-canada-rate-hike-completely-unacceptable/</guid>
-      <description>Ontario Premier Doug Ford says the second consecutive rate hike by the Bank of Canada is &apos;completely unacceptable.&apos;</description>
-      <pubDate>Wed, 09 Dec 2026 18:48:21 +0000</pubDate>
     </item>
   </channel>
 </rss>
