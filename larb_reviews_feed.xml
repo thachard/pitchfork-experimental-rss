@@ -5,7 +5,7 @@
     <link>https://lareviewofbooks.org/articles/reviews/</link>
     <description>Book reviews from the Los Angeles Review of Books.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 07:38:29 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 03:28:01 +0000</lastBuildDate>
     <atom:link href="https://lareviewofbooks.org/articles/reviews/" rel="self" type="application/rss+xml"/>
     <item>
       <title>Murky Effects</title>
@@ -13,6 +13,20 @@
       <guid isPermaLink="true">https://lareviewofbooks.org/article/gwendoline-riley-palm-house-friendship-london-novel-review/</guid>
       <description>A novel of desire and domestic disorder amid a disintegrating literary establishment.</description>
       <pubDate>Mon, 18 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Paradise Regained</title>
+      <link>https://lareviewofbooks.org/article/all-of-a-sudden-ryusuke-hamaguchi-capitalism-film/</link>
+      <guid isPermaLink="true">https://lareviewofbooks.org/article/all-of-a-sudden-ryusuke-hamaguchi-capitalism-film/</guid>
+      <description>The film ‘All of a Sudden’ reveals Ryusuke Hamaguchi’s faith in the humanities to lead where the empirical world of late-stage capitalism falters.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Homage to Catalonia</title>
+      <link>https://lareviewofbooks.org/article/the-bridge-colm-toibin-novel-progress-modernity-family/</link>
+      <guid isPermaLink="true">https://lareviewofbooks.org/article/the-bridge-colm-toibin-novel-progress-modernity-family/</guid>
+      <description>Colm Tóibín’s new novel succeeds in dramatizing the uneven and limited effects of progress.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>The Future Foreclosed</title>
@@ -29,6 +43,13 @@
       <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>California Sons: Miriam Pawel’s “The Browns of California”</title>
+      <link>https://lareviewofbooks.org/article/california-sons-miriam-pawels-the-browns-of-california/</link>
+      <guid isPermaLink="true">https://lareviewofbooks.org/article/california-sons-miriam-pawels-the-browns-of-california/</guid>
+      <description>Jake Wertz reviews “The Browns of California,” a four-generation biography of the Brown family and a portrait of the state they shaped.</description>
+      <pubDate>Wed, 17 Oct 2018 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Whose Tradition?</title>
       <link>https://lareviewofbooks.org/article/constitution-practice-law-tradition-marc-o-degirolami-history/</link>
       <guid isPermaLink="true">https://lareviewofbooks.org/article/constitution-practice-law-tradition-marc-o-degirolami-history/</guid>
@@ -41,13 +62,6 @@
       <guid isPermaLink="true">https://lareviewofbooks.org/article/valley-spiraling-winds-peter-oluloa-britos-hawaii-sf/</guid>
       <description>‘Valley of Spiraling Winds’ is a breakthrough in Native Hawaiian science fiction.</description>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>California Sons: Miriam Pawel’s “The Browns of California”</title>
-      <link>https://lareviewofbooks.org/article/california-sons-miriam-pawels-the-browns-of-california/</link>
-      <guid isPermaLink="true">https://lareviewofbooks.org/article/california-sons-miriam-pawels-the-browns-of-california/</guid>
-      <description>Jake Wertz reviews “The Browns of California,” a four-generation biography of the Brown family and a portrait of the state they shaped.</description>
-      <pubDate>Wed, 17 Oct 2018 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Blood Is Thicker</title>
@@ -90,20 +104,6 @@
       <guid isPermaLink="true">https://lareviewofbooks.org/article/michael-dirda-great-age-storytelling-genre-fiction-victorian/</guid>
       <description>Michael Dirda’s enthusiastic survey of late-Victorian and Edwardian genre fiction falls in a troublesome middle ground between a book-length study and a reference work.</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Love in the Time of Polycrisis</title>
-      <link>https://lareviewofbooks.org/article/paradis-burns-pol-guasch-love-disease-sex-climate/</link>
-      <guid isPermaLink="true">https://lareviewofbooks.org/article/paradis-burns-pol-guasch-love-disease-sex-climate/</guid>
-      <description>A not-so-speculative novel that untangles friendship, sex, climate catastrophe, and a mysterious virus.</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Gigantic Wheel of History</title>
-      <link>https://lareviewofbooks.org/article/love-revolution-unfinished-novel-aleksandr-solzhenitsyn-soviet-union/</link>
-      <guid isPermaLink="true">https://lareviewofbooks.org/article/love-revolution-unfinished-novel-aleksandr-solzhenitsyn-soviet-union/</guid>
-      <description>An early unfinished work shows flashes of the moral complexity that characterizes Aleksandr Solzhenitsyn’s mature writings.</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
