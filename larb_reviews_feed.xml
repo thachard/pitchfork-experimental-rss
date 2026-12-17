@@ -5,7 +5,7 @@
     <link>https://lareviewofbooks.org/articles/reviews/</link>
     <description>Book reviews from the Los Angeles Review of Books.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 19:56:41 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 14:53:30 +0000</lastBuildDate>
     <atom:link href="https://lareviewofbooks.org/articles/reviews/" rel="self" type="application/rss+xml"/>
     <item>
       <title>Murky Effects</title>
@@ -13,6 +13,13 @@
       <guid isPermaLink="true">https://lareviewofbooks.org/article/gwendoline-riley-palm-house-friendship-london-novel-review/</guid>
       <description>A novel of desire and domestic disorder amid a disintegrating literary establishment.</description>
       <pubDate>Mon, 18 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Under the Black Flag</title>
+      <link>https://lareviewofbooks.org/article/black-moon-stephen-wright-historical-fiction-postmodern-pirates/</link>
+      <guid isPermaLink="true">https://lareviewofbooks.org/article/black-moon-stephen-wright-historical-fiction-postmodern-pirates/</guid>
+      <description>Stephen Wright’s sixth novel, about a female pirate, is his most hopeful and utopic work.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Paradise Regained</title>
@@ -36,18 +43,18 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Extending Our Sense of the Real</title>
-      <link>https://lareviewofbooks.org/article/storytellers-reading-masterpieces-19th-century-fiction-michael-gorra/</link>
-      <guid isPermaLink="true">https://lareviewofbooks.org/article/storytellers-reading-masterpieces-19th-century-fiction-michael-gorra/</guid>
-      <description>Why we should all go back to reading 19th-century fiction.</description>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>California Sons: Miriam Pawel’s “The Browns of California”</title>
       <link>https://lareviewofbooks.org/article/california-sons-miriam-pawels-the-browns-of-california/</link>
       <guid isPermaLink="true">https://lareviewofbooks.org/article/california-sons-miriam-pawels-the-browns-of-california/</guid>
       <description>Jake Wertz reviews “The Browns of California,” a four-generation biography of the Brown family and a portrait of the state they shaped.</description>
       <pubDate>Wed, 17 Oct 2018 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Extending Our Sense of the Real</title>
+      <link>https://lareviewofbooks.org/article/storytellers-reading-masterpieces-19th-century-fiction-michael-gorra/</link>
+      <guid isPermaLink="true">https://lareviewofbooks.org/article/storytellers-reading-masterpieces-19th-century-fiction-michael-gorra/</guid>
+      <description>Why we should all go back to reading 19th-century fiction.</description>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Whose Tradition?</title>
@@ -97,13 +104,6 @@
       <guid isPermaLink="true">https://lareviewofbooks.org/article/sons-heaven-dynasty-china-last-emperor-forbidden-city/</guid>
       <description>Two new books offer contrasting perspectives on the lives of emperors.</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Origins of Genre</title>
-      <link>https://lareviewofbooks.org/article/michael-dirda-great-age-storytelling-genre-fiction-victorian/</link>
-      <guid isPermaLink="true">https://lareviewofbooks.org/article/michael-dirda-great-age-storytelling-genre-fiction-victorian/</guid>
-      <description>Michael Dirda’s enthusiastic survey of late-Victorian and Edwardian genre fiction falls in a troublesome middle ground between a book-length study and a reference work.</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
