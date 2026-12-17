@@ -5,13 +5,20 @@
     <link>https://www.thestar.com/politics/federal/</link>
     <description>Federal politics coverage from the Toronto Star.</description>
     <language>en-ca</language>
-    <lastBuildDate>Thu, 17 Dec 2026 14:53:05 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 15:52:53 +0000</lastBuildDate>
     <atom:link href="https://www.thestar.com/politics/federal/" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Jobs Minister Patty Hajdu says she understands unions’ anxiety over C-39</title>
+      <link>https://www.thestar.com/politics/jobs-minister-patty-hajdu-says-she-understands-unions-anxiety-over-c-39/article_2379012c-a6ef-5c26-a780-18b166eb1d67.html</link>
+      <guid isPermaLink="true">https://www.thestar.com/politics/jobs-minister-patty-hajdu-says-she-understands-unions-anxiety-over-c-39/article_2379012c-a6ef-5c26-a780-18b166eb1d67.html</guid>
+      <description>OTTAWA - Jobs Minister Patty Hajdu says she understands the fear and anxiety some unions are feeling over newly passed legislation affecting t…</description>
+      <pubDate>Thu, 17 Dec 2026 10:09:51 +0000</pubDate>
+    </item>
     <item>
       <title>Canadian tech company leaving country over Liberal ‘lawful access’ bill</title>
       <link>https://www.thestar.com/politics/federal/canadian-tech-company-leaving-country-over-liberal-lawful-access-bill/article_09cb4330-ef1d-5caa-bb26-db8909f0a8b4.html</link>
       <guid isPermaLink="true">https://www.thestar.com/politics/federal/canadian-tech-company-leaving-country-over-liberal-lawful-access-bill/article_09cb4330-ef1d-5caa-bb26-db8909f0a8b4.html</guid>
-      <description>Several companies, including NordVPN and Signal, have threatened to leave Canada over the legislation, arguing it compromises privacy protections.</description>
+      <description></description>
       <pubDate>Thu, 17 Dec 2026 05:52:01 +0000</pubDate>
     </item>
     <item>
@@ -33,7 +40,7 @@
       <link>https://www.thestar.com/politics/federal/ethics-commissioner-fines-mark-carney-100-for-delayed-disclosure/article_eda9ce8f-e730-48a5-942e-56488c294b7e.html</link>
       <guid isPermaLink="true">https://www.thestar.com/politics/federal/ethics-commissioner-fines-mark-carney-100-for-delayed-disclosure/article_eda9ce8f-e730-48a5-942e-56488c294b7e.html</guid>
       <description></description>
-      <pubDate>Thu, 17 Dec 2026 05:24:13 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 10:41:44 +0000</pubDate>
     </item>
     <item>
       <title>CSIS director links Iran to attacks on Canadian synagogues, U.S. consulate</title>
@@ -41,13 +48,6 @@
       <guid isPermaLink="true">https://www.thestar.com/politics/federal/csis-director-links-iran-to-attacks-on-canadian-synagogues-u-s-consulate/article_09ff68f6-3e8e-4e5d-a724-8db97bfbeec1.html</guid>
       <description></description>
       <pubDate>Thu, 17 Dec 2026 07:12:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>Group of senators assembles new ‘centrist coalition’ in the upper chamber</title>
-      <link>https://www.thestar.com/politics/federal/group-of-senators-assembles-new-centrist-coalition-in-the-upper-chamber/article_abea417d-b63c-52b5-b375-85f1a9dd18d9.html</link>
-      <guid isPermaLink="true">https://www.thestar.com/politics/federal/group-of-senators-assembles-new-centrist-coalition-in-the-upper-chamber/article_abea417d-b63c-52b5-b375-85f1a9dd18d9.html</guid>
-      <description></description>
-      <pubDate>Wed, 16 Dec 2026 16:05:17 +0000</pubDate>
     </item>
     <item>
       <title>Carney fast-tracks ‘Pacific Link’ pipeline with national-interest designation</title>
@@ -92,10 +92,17 @@
       <pubDate>Mon, 17 Aug 2026 12:29:12 +0000</pubDate>
     </item>
     <item>
+      <title>Group of senators assembles new ‘centrist coalition’ in the upper chamber</title>
+      <link>https://www.thestar.com/politics/federal/group-of-senators-assembles-new-centrist-coalition-in-the-upper-chamber/article_abea417d-b63c-52b5-b375-85f1a9dd18d9.html</link>
+      <guid isPermaLink="true">https://www.thestar.com/politics/federal/group-of-senators-assembles-new-centrist-coalition-in-the-upper-chamber/article_abea417d-b63c-52b5-b375-85f1a9dd18d9.html</guid>
+      <description>OTTAWA - Some 32 senators are coming together to form a new caucus of moderates in the upper chamber.</description>
+      <pubDate>Wed, 16 Dec 2026 16:05:17 +0000</pubDate>
+    </item>
+    <item>
       <title>Improving health care will be a government priority in 2027, Carney says</title>
       <link>https://www.thestar.com/politics/federal/cp-newsalert-improving-health-care-a-government-priority-in-2027-pm-carney-says/article_d7c83f60-d708-5635-aabc-f63c2afe5561.html</link>
       <guid isPermaLink="true">https://www.thestar.com/politics/federal/cp-newsalert-improving-health-care-a-government-priority-in-2027-pm-carney-says/article_d7c83f60-d708-5635-aabc-f63c2afe5561.html</guid>
-      <description>OTTAWA - Ensuring equal access to health care for all Canadians will be a primary focus of the federal government in 2027, Prime Minister Mark…</description>
+      <description></description>
       <pubDate>Wed, 16 Dec 2026 15:45:07 +0000</pubDate>
     </item>
     <item>
@@ -116,14 +123,14 @@
       <title>China poses less of a cyber threat to Canada than Russia, Iran, North Korea: Carney</title>
       <link>https://www.thestar.com/politics/federal/prime-minister-carney-to-address-reporters-in-year-end-news-conference/article_967c08bd-f47b-5e72-a320-4d302d44a283.html</link>
       <guid isPermaLink="true">https://www.thestar.com/politics/federal/prime-minister-carney-to-address-reporters-in-year-end-news-conference/article_967c08bd-f47b-5e72-a320-4d302d44a283.html</guid>
-      <description></description>
+      <description>OTTAWA - Russia, Iran and North Korea represent the biggest threats to Canada&apos;s cybersecurity because Ottawa has no dialogue or leverage with …</description>
       <pubDate>Wed, 16 Dec 2026 16:50:02 +0000</pubDate>
     </item>
     <item>
       <title>Major projects legislation C-39 passes Senate, receives royal assent</title>
       <link>https://www.thestar.com/politics/federal/cp-newsalert-senate-passes-major-projects-bill-c-39/article_a3792103-c77c-5fe8-a883-45b6c9fe4071.html</link>
       <guid isPermaLink="true">https://www.thestar.com/politics/federal/cp-newsalert-senate-passes-major-projects-bill-c-39/article_a3792103-c77c-5fe8-a883-45b6c9fe4071.html</guid>
-      <description>The Senate passed Bill C-39 without amendments by a vote of 58 to 21, with four abstentions, and it now awaits royal assent.</description>
+      <description></description>
       <pubDate>Wed, 16 Dec 2026 17:20:01 +0000</pubDate>
     </item>
     <item>
@@ -146,13 +153,6 @@
       <guid isPermaLink="true">https://www.thestar.com/politics/federal/keep-cash-on-hand-government-urges-as-canada-s-cyber-spy-agency-predicts-rash-of-attacks/article_d63e9e6b-b913-427b-b561-5b8f847ea954.html</guid>
       <description></description>
       <pubDate>Wed, 16 Dec 2026 19:11:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>Number of people who received MAID increased 8 per cent in 2025</title>
-      <link>https://www.thestar.com/politics/federal/number-of-people-who-received-maid-rose-8-per-cent-in-2025/article_5a44cd75-2f56-5652-870b-162138822b2d.html</link>
-      <guid isPermaLink="true">https://www.thestar.com/politics/federal/number-of-people-who-received-maid-rose-8-per-cent-in-2025/article_5a44cd75-2f56-5652-870b-162138822b2d.html</guid>
-      <description></description>
-      <pubDate>Tue, 15 Dec 2026 17:05:01 +0000</pubDate>
     </item>
   </channel>
 </rss>
