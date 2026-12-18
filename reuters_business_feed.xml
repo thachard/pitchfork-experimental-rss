@@ -5,8 +5,14 @@
     <link>https://www.reuters.com/business/</link>
     <description>Reuters Business news.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 15:54:13 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 16:19:17 +0000</lastBuildDate>
     <atom:link href="https://www.reuters.com/business/" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>From AI euphoria to anxiety: Nvidia&apos;s turbulent 2026 in five charts</title>
+      <link>https://www.reuters.com/business/finance/ai-euphoria-anxiety-nvidias-turbulent-2026-five-charts-2026-12-18/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/finance/ai-euphoria-anxiety-nvidias-turbulent-2026-five-charts-2026-12-18/</guid>
+      <pubDate>Fri, 18 Dec 2026 16:07:07 +0000</pubDate>
+    </item>
     <item>
       <title>Swiss chocolate maker Lindt dashes investor hopes for boardroom overhaul</title>
       <link>https://www.reuters.com/business/retail-consumer/swiss-chocolate-maker-lindt-proposes-new-board-member-chairman-stay-2026-12-18/</link>
@@ -20,16 +26,16 @@
       <pubDate>Fri, 18 Dec 2026 13:26:28 +0000</pubDate>
     </item>
     <item>
+      <title>Qualcomm confirms job cuts amid smartphone chip slump</title>
+      <link>https://www.reuters.com/business/world-at-work/qualcomm-confirms-it-is-cutting-jobs-2026-12-18/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/world-at-work/qualcomm-confirms-it-is-cutting-jobs-2026-12-18/</guid>
+      <pubDate>Fri, 18 Dec 2026 13:16:48 +0000</pubDate>
+    </item>
+    <item>
       <title>Oil prices pull back after gains on Middle East tanker attacks</title>
       <link>https://www.reuters.com/business/energy/oil-slips-middle-east-tanker-attacks-reboot-risk-premium-2026-12-18/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/energy/oil-slips-middle-east-tanker-attacks-reboot-risk-premium-2026-12-18/</guid>
       <pubDate>Fri, 18 Dec 2026 12:44:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>From AI euphoria to anxiety: Nvidia&apos;s turbulent 2026 in five charts</title>
-      <link>https://www.reuters.com/business/finance/ai-euphoria-anxiety-nvidias-turbulent-2026-five-charts-2026-12-18/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/finance/ai-euphoria-anxiety-nvidias-turbulent-2026-five-charts-2026-12-18/</guid>
-      <pubDate>Fri, 18 Dec 2026 11:34:51 +0000</pubDate>
     </item>
     <item>
       <title>Behind China&apos;s renewed push to turn geopolitical turmoil into yuan gains</title>
@@ -90,12 +96,6 @@
       <link>https://www.reuters.com/business/media-telecom/us-fcc-votes-ease-ownership-limits-local-tv-radio-stations-2026-12-17/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/media-telecom/us-fcc-votes-ease-ownership-limits-local-tv-radio-stations-2026-12-17/</guid>
       <pubDate>Thu, 17 Dec 2026 21:42:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>Oil prices settle up 4% as Middle East tanker attacks fan supply concerns</title>
-      <link>https://www.reuters.com/business/energy/oil-prices-rise-middle-east-tanker-attacks-revive-supply-concerns-2026-12-17/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/energy/oil-prices-rise-middle-east-tanker-attacks-revive-supply-concerns-2026-12-17/</guid>
-      <pubDate>Thu, 17 Dec 2026 20:01:35 +0000</pubDate>
     </item>
     <item>
       <title>EXCLUSIVE: US Senate panel threatens to compel Nvidia board to testify on China chip exports</title>
@@ -194,6 +194,12 @@
       <pubDate>Thu, 17 Dec 2026 06:05:41 +0000</pubDate>
     </item>
     <item>
+      <title>Oil prices settle up 4% as Middle East tanker attacks fan supply concerns</title>
+      <link>https://www.reuters.com/business/energy/oil-prices-rise-middle-east-tanker-attacks-revive-supply-concerns-2026-12-17/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/energy/oil-prices-rise-middle-east-tanker-attacks-revive-supply-concerns-2026-12-17/</guid>
+      <pubDate>Thu, 17 Dec 2026 01:28:00 +0000</pubDate>
+    </item>
+    <item>
       <title>US stocks rally, powered by tech shares</title>
       <link>https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/</guid>
@@ -270,12 +276,6 @@
       <link>https://www.reuters.com/business/healthcare-pharmaceuticals/chinese-medicine-maker-jpj-tcm-falls-hong-kong-debut-after-24-million-ipo-2026-12-16/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/healthcare-pharmaceuticals/chinese-medicine-maker-jpj-tcm-falls-hong-kong-debut-after-24-million-ipo-2026-12-16/</guid>
       <pubDate>Wed, 16 Dec 2026 08:59:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>Major brokerages expect S&amp;P 500 index to extend gains in 2027</title>
-      <link>https://www.reuters.com/business/finance/major-brokerages-see-sp-500-index-extending-gains-2027-2026-12-09/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/finance/major-brokerages-see-sp-500-index-extending-gains-2027-2026-12-09/</guid>
-      <pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
       <title>War-driven LNG squeeze drives up Asian coal power even as China uses less</title>
@@ -506,12 +506,6 @@
       <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Macron announces eight more French nuclear reactors despite cost, climate concerns</title>
-      <link>https://www.reuters.com/business/energy/french-president-macron-unveils-plan-eight-new-nuclear-reactors-2026-12-08/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/energy/french-president-macron-unveils-plan-eight-new-nuclear-reactors-2026-12-08/</guid>
-      <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Ukraine&apos;s farmers face &apos;perfect storm&apos; for next year</title>
       <link>https://www.reuters.com/business/environment/ukraines-farmers-face-perfect-storm-next-year-2026-12-14/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/environment/ukraines-farmers-face-perfect-storm-next-year-2026-12-14/</guid>
@@ -528,6 +522,12 @@
       <link>https://www.reuters.com/business/aerospace-defense/russia-intensify-ukraine-attacks-hybrid-warfare-2027-uk-military-chief-warn-2026-12-14/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/aerospace-defense/russia-intensify-ukraine-attacks-hybrid-warfare-2027-uk-military-chief-warn-2026-12-14/</guid>
       <pubDate>Mon, 14 Dec 2026 00:06:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Maas Group shares surge after near $900 million take-private offer from CEO</title>
+      <link>https://www.reuters.com/business/australias-maas-group-gets-near-900-million-take-private-offer-ceo-linked-entity-2026-12-13/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/australias-maas-group-gets-near-900-million-take-private-offer-ceo-linked-entity-2026-12-13/</guid>
+      <pubDate>Sun, 13 Dec 2026 23:48:00 +0000</pubDate>
     </item>
     <item>
       <title>Armani could seal by year-end deal for initial 15% stake sale, sources say</title>
