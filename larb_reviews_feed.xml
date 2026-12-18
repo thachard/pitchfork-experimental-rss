@@ -5,7 +5,7 @@
     <link>https://lareviewofbooks.org/articles/reviews/</link>
     <description>Book reviews from the Los Angeles Review of Books.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 16:32:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 14:42:02 +0000</lastBuildDate>
     <atom:link href="https://lareviewofbooks.org/articles/reviews/" rel="self" type="application/rss+xml"/>
     <item>
       <title>Murky Effects</title>
@@ -13,6 +13,13 @@
       <guid isPermaLink="true">https://lareviewofbooks.org/article/gwendoline-riley-palm-house-friendship-london-novel-review/</guid>
       <description>A novel of desire and domestic disorder amid a disintegrating literary establishment.</description>
       <pubDate>Mon, 18 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Change Is the Only Constant</title>
+      <link>https://lareviewofbooks.org/article/lee-krasner-past-continuous-metropolitan-museum-art-pollock/</link>
+      <guid isPermaLink="true">https://lareviewofbooks.org/article/lee-krasner-past-continuous-metropolitan-museum-art-pollock/</guid>
+      <description>Lee Krasner and Jackson Pollock at the Metropolitan Museum of Art.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Under the Black Flag</title>
@@ -36,18 +43,18 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>The Future Foreclosed</title>
-      <link>https://lareviewofbooks.org/article/chuck-wendig-calamities-novel-demon-capitalism-inheritance-nepo/</link>
-      <guid isPermaLink="true">https://lareviewofbooks.org/article/chuck-wendig-calamities-novel-demon-capitalism-inheritance-nepo/</guid>
-      <description>Chuck Wendig’s new novel suggests that the most frightening ghosts today may be the futures we did not choose but will nonetheless inherit.</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>California Sons: Miriam Pawel’s “The Browns of California”</title>
       <link>https://lareviewofbooks.org/article/california-sons-miriam-pawels-the-browns-of-california/</link>
       <guid isPermaLink="true">https://lareviewofbooks.org/article/california-sons-miriam-pawels-the-browns-of-california/</guid>
       <description>Jake Wertz reviews “The Browns of California,” a four-generation biography of the Brown family and a portrait of the state they shaped.</description>
       <pubDate>Wed, 17 Oct 2018 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Future Foreclosed</title>
+      <link>https://lareviewofbooks.org/article/chuck-wendig-calamities-novel-demon-capitalism-inheritance-nepo/</link>
+      <guid isPermaLink="true">https://lareviewofbooks.org/article/chuck-wendig-calamities-novel-demon-capitalism-inheritance-nepo/</guid>
+      <description>Chuck Wendig’s new novel suggests that the most frightening ghosts today may be the futures we did not choose but will nonetheless inherit.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Extending Our Sense of the Real</title>
@@ -97,13 +104,6 @@
       <guid isPermaLink="true">https://lareviewofbooks.org/article/wolf-cut-new-selected-poems-anna-journey/</guid>
       <description>Anna Journey’s new poetry collection captures the fractured Gen X consciousness of the 1980s.</description>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Family Drama in China’s Forbidden City</title>
-      <link>https://lareviewofbooks.org/article/sons-heaven-dynasty-china-last-emperor-forbidden-city/</link>
-      <guid isPermaLink="true">https://lareviewofbooks.org/article/sons-heaven-dynasty-china-last-emperor-forbidden-city/</guid>
-      <description>Two new books offer contrasting perspectives on the lives of emperors.</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
