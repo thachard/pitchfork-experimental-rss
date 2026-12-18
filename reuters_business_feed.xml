@@ -5,8 +5,14 @@
     <link>https://www.reuters.com/business/</link>
     <description>Reuters Business news.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 14:46:06 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 15:54:13 +0000</lastBuildDate>
     <atom:link href="https://www.reuters.com/business/" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Swiss chocolate maker Lindt dashes investor hopes for boardroom overhaul</title>
+      <link>https://www.reuters.com/business/retail-consumer/swiss-chocolate-maker-lindt-proposes-new-board-member-chairman-stay-2026-12-18/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/retail-consumer/swiss-chocolate-maker-lindt-proposes-new-board-member-chairman-stay-2026-12-18/</guid>
+      <pubDate>Fri, 18 Dec 2026 14:38:57 +0000</pubDate>
+    </item>
     <item>
       <title>Bank of Japan raises rates to 31-year high, signals more hikes as yen risks mount</title>
       <link>https://www.reuters.com/business/bank-japan-raise-rates-31-year-high-signal-more-hikes-2026-12-17/</link>
@@ -20,10 +26,22 @@
       <pubDate>Fri, 18 Dec 2026 12:44:22 +0000</pubDate>
     </item>
     <item>
+      <title>From AI euphoria to anxiety: Nvidia&apos;s turbulent 2026 in five charts</title>
+      <link>https://www.reuters.com/business/finance/ai-euphoria-anxiety-nvidias-turbulent-2026-five-charts-2026-12-18/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/finance/ai-euphoria-anxiety-nvidias-turbulent-2026-five-charts-2026-12-18/</guid>
+      <pubDate>Fri, 18 Dec 2026 11:34:51 +0000</pubDate>
+    </item>
+    <item>
       <title>Behind China&apos;s renewed push to turn geopolitical turmoil into yuan gains</title>
       <link>https://www.reuters.com/business/finance/behind-chinas-renewed-push-turn-geopolitical-turmoil-into-yuan-gains-2026-12-17/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/finance/behind-chinas-renewed-push-turn-geopolitical-turmoil-into-yuan-gains-2026-12-17/</guid>
       <pubDate>Fri, 18 Dec 2026 11:22:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>Stocks surge, Nasdaq leaps more than 4% as tech powers rally</title>
+      <link>https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/</guid>
+      <pubDate>Fri, 18 Dec 2026 11:11:53 +0000</pubDate>
     </item>
     <item>
       <title>Crypto ETFs could struggle for inflows in 2027 as encryption risks loom, Citi says</title>
@@ -36,18 +54,6 @@
       <link>https://www.reuters.com/business/aerospace-defense/czech-arms-magnate-strnad-sets-sights-space-future-warfare-looms-2026-12-18/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/aerospace-defense/czech-arms-magnate-strnad-sets-sights-space-future-warfare-looms-2026-12-18/</guid>
       <pubDate>Fri, 18 Dec 2026 06:08:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>Airlines turn to AI to boost ticket revenue, raising fears over fares and privacy</title>
-      <link>https://www.reuters.com/business/airlines-turn-ai-boost-ticket-revenue-raising-fears-over-fares-privacy-2026-12-17/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/airlines-turn-ai-boost-ticket-revenue-raising-fears-over-fares-privacy-2026-12-17/</guid>
-      <pubDate>Fri, 18 Dec 2026 04:07:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>Shipping costs to stay elevated until Mideast conflict ends, Goldman Sachs says</title>
-      <link>https://www.reuters.com/business/finance/shipping-costs-stay-elevated-until-mideast-conflict-ends-goldman-sachs-says-2026-12-18/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/finance/shipping-costs-stay-elevated-until-mideast-conflict-ends-goldman-sachs-says-2026-12-18/</guid>
-      <pubDate>Fri, 18 Dec 2026 03:38:12 +0000</pubDate>
     </item>
     <item>
       <title>Elon Musk says SpaceX and he will donate incremental shares monthly</title>
@@ -86,6 +92,12 @@
       <pubDate>Thu, 17 Dec 2026 21:42:27 +0000</pubDate>
     </item>
     <item>
+      <title>Oil prices settle up 4% as Middle East tanker attacks fan supply concerns</title>
+      <link>https://www.reuters.com/business/energy/oil-prices-rise-middle-east-tanker-attacks-revive-supply-concerns-2026-12-17/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/energy/oil-prices-rise-middle-east-tanker-attacks-revive-supply-concerns-2026-12-17/</guid>
+      <pubDate>Thu, 17 Dec 2026 20:01:35 +0000</pubDate>
+    </item>
+    <item>
       <title>EXCLUSIVE: US Senate panel threatens to compel Nvidia board to testify on China chip exports</title>
       <link>https://www.reuters.com/business/us-senate-panel-seek-testimony-nvidia-board-chair-directors-aide-says-2026-12-17/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/us-senate-panel-seek-testimony-nvidia-board-chair-directors-aide-says-2026-12-17/</guid>
@@ -108,6 +120,12 @@
       <link>https://www.reuters.com/business/energy/iran-hits-least-eight-oil-tankers-day-sources-say-2026-12-17/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/energy/iran-hits-least-eight-oil-tankers-day-sources-say-2026-12-17/</guid>
       <pubDate>Thu, 17 Dec 2026 18:40:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>SpaceX says Musk can gift shares to children after lock-up waiver</title>
+      <link>https://www.reuters.com/business/media-telecom/spacex-eases-musk-lock-up-restrictions-so-he-can-fund-child-trump-accounts-2026-12-17/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/media-telecom/spacex-eases-musk-lock-up-restrictions-so-he-can-fund-child-trump-accounts-2026-12-17/</guid>
+      <pubDate>Thu, 17 Dec 2026 18:19:36 +0000</pubDate>
     </item>
     <item>
       <title>Boeing 737 MAX crash victims&apos; family members urge board to focus on safety</title>
@@ -158,12 +176,6 @@
       <pubDate>Thu, 17 Dec 2026 10:26:06 +0000</pubDate>
     </item>
     <item>
-      <title>Stocks surge, Nasdaq leaps more than 4% as tech powers rally</title>
-      <link>https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/</guid>
-      <pubDate>Thu, 17 Dec 2026 10:19:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Peacemakers turned preppers, Nordics unite air power to deter Russia</title>
       <link>https://www.reuters.com/business/aerospace-defense/peacemakers-turned-preppers-nordics-unite-air-power-deter-russia-2026-12-17/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/aerospace-defense/peacemakers-turned-preppers-nordics-unite-air-power-deter-russia-2026-12-17/</guid>
@@ -180,18 +192,6 @@
       <link>https://www.reuters.com/business/energy/big-oil-faces-spending-tightrope-cash-piles-grow-2026-12-17/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/energy/big-oil-faces-spending-tightrope-cash-piles-grow-2026-12-17/</guid>
       <pubDate>Thu, 17 Dec 2026 06:05:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>SpaceX says Musk can gift shares to children after lock-up waiver</title>
-      <link>https://www.reuters.com/business/media-telecom/spacex-eases-musk-lock-up-restrictions-so-he-can-fund-child-trump-accounts-2026-12-17/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/media-telecom/spacex-eases-musk-lock-up-restrictions-so-he-can-fund-child-trump-accounts-2026-12-17/</guid>
-      <pubDate>Thu, 17 Dec 2026 04:40:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Oil prices settle up 4% as Middle East tanker attacks fan supply concerns</title>
-      <link>https://www.reuters.com/business/energy/oil-prices-rise-middle-east-tanker-attacks-revive-supply-concerns-2026-12-17/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/energy/oil-prices-rise-middle-east-tanker-attacks-revive-supply-concerns-2026-12-17/</guid>
-      <pubDate>Thu, 17 Dec 2026 01:28:00 +0000</pubDate>
     </item>
     <item>
       <title>US stocks rally, powered by tech shares</title>
@@ -342,12 +342,6 @@
       <link>https://www.reuters.com/business/energy/surging-us-power-demand-bolsters-gas-to-nuclear-strategy--reeii-2026-12-15/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/energy/surging-us-power-demand-bolsters-gas-to-nuclear-strategy--reeii-2026-12-15/</guid>
       <pubDate>Tue, 15 Dec 2026 17:31:10 +0000</pubDate>
-    </item>
-    <item>
-      <title>NEWSLETTER: China chases Aussie utes</title>
-      <link>https://www.reuters.com/business/autos-transportation/china-chases-aussie-utes-2026-12-16/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/autos-transportation/china-chases-aussie-utes-2026-12-16/</guid>
-      <pubDate>Tue, 15 Dec 2026 17:15:58 +0000</pubDate>
     </item>
     <item>
       <title>European Commission proposes new recycling rules to boost industry, security</title>
@@ -512,6 +506,12 @@
       <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Macron announces eight more French nuclear reactors despite cost, climate concerns</title>
+      <link>https://www.reuters.com/business/energy/french-president-macron-unveils-plan-eight-new-nuclear-reactors-2026-12-08/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/energy/french-president-macron-unveils-plan-eight-new-nuclear-reactors-2026-12-08/</guid>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Ukraine&apos;s farmers face &apos;perfect storm&apos; for next year</title>
       <link>https://www.reuters.com/business/environment/ukraines-farmers-face-perfect-storm-next-year-2026-12-14/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/environment/ukraines-farmers-face-perfect-storm-next-year-2026-12-14/</guid>
@@ -537,8 +537,8 @@
     </item>
     <item>
       <title>Ukraine hits back on battlefield while suffering under Russian strikes</title>
-      <link>https://news.google.com/rss/articles/CBMiygFBVV95cUxQZUpsYWx0cmoyVXkyTDZNSjVGYXpUekdKMGVobzhmNWV6Q0lxM1Q0cERMTlNWc2ZMSzNWRFZrVldtYU1XZnVVS09SNUIta1VGcTJnaU9nbDc2clhQYTRGOVFCOUJkb2xQODlCb3lDYlFaLVhmVTQtc2dtYlJnOC1MbDg3aWZLVnNfNWRYbUw2bWkzRlVBcmVERTNFMVJEQW9kdlhES282MTUtYjlxM1JVaVdfZ3RlZzczbU52a3o4SUtZSWROeExDUTJ3?oc=5</link>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiygFBVV95cUxQZUpsYWx0cmoyVXkyTDZNSjVGYXpUekdKMGVobzhmNWV6Q0lxM1Q0cERMTlNWc2ZMSzNWRFZrVldtYU1XZnVVS09SNUIta1VGcTJnaU9nbDc2clhQYTRGOVFCOUJkb2xQODlCb3lDYlFaLVhmVTQtc2dtYlJnOC1MbDg3aWZLVnNfNWRYbUw2bWkzRlVBcmVERTNFMVJEQW9kdlhES282MTUtYjlxM1JVaVdfZ3RlZzczbU52a3o4SUtZSWROeExDUTJ3?oc=5</guid>
+      <link>https://www.reuters.com/business/aerospace-defense/ukraine-hits-back-battlefield-while-suffering-under-russian-strikes-2026-12-13/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/aerospace-defense/ukraine-hits-back-battlefield-while-suffering-under-russian-strikes-2026-12-13/</guid>
       <pubDate>Sun, 13 Dec 2026 09:15:00 +0000</pubDate>
     </item>
     <item>
@@ -567,8 +567,8 @@
     </item>
     <item>
       <title>More than just a game? Ukrainian brings defence of Kyiv&apos;s skies to computer screens</title>
-      <link>https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZFFXTnRfZlI4amM1Qm1LMFhFenh6X3ZTVnZvTTJIMGhHSnlSTGZEYklobllCZnpxenNNOXFwTTZNZEtRbHlMc3BsYUcyMFhtc2tmRUVBczZpSUxaaUlWZWdMOG1kaGI4VmYyN2ZaSHlLR0ZxRHV0dzhaZWNoOGg3WldGU1JhSDJRNjBmdUVsRjFaaXc4aHhNRGVlZ2pNNFYxb0dJSHRMenNfVEFCd2FTbktIVTdxempReWt3cG5ZYjZoRzNXNnNmbFpSaUtaeDd2T0E?oc=5</link>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZFFXTnRfZlI4amM1Qm1LMFhFenh6X3ZTVnZvTTJIMGhHSnlSTGZEYklobllCZnpxenNNOXFwTTZNZEtRbHlMc3BsYUcyMFhtc2tmRUVBczZpSUxaaUlWZWdMOG1kaGI4VmYyN2ZaSHlLR0ZxRHV0dzhaZWNoOGg3WldGU1JhSDJRNjBmdUVsRjFaaXc4aHhNRGVlZ2pNNFYxb0dJSHRMenNfVEFCd2FTbktIVTdxempReWt3cG5ZYjZoRzNXNnNmbFpSaUtaeDd2T0E?oc=5</guid>
+      <link>https://www.reuters.com/business/aerospace-defense/more-than-just-game-ukrainian-brings-defence-kyivs-skies-computer-screens-2026-12-12/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/aerospace-defense/more-than-just-game-ukrainian-brings-defence-kyivs-skies-computer-screens-2026-12-12/</guid>
       <pubDate>Sat, 12 Dec 2026 09:03:00 +0000</pubDate>
     </item>
     <item>
@@ -579,8 +579,8 @@
     </item>
     <item>
       <title>Anthropic to join ​tech heavyweights in Nasdaq 100 on December 21</title>
-      <link>https://news.google.com/rss/articles/CBMivgFBVV95cUxNd05pdGF0ajNBM1RackVyYnR1cHFGSDZTaGRfdlBqWjQ1NGtVSWlYWlcwanpHY2xVYm1IRTVuNnFXb2EwbGlPdmtWeEVMbkp6SFF4UXE5QVd2NV9BSXBWSnl6b3pyOTZCMEJjOGRhUFdpREZtSW16bWt5WlV1a2NRODRyWTBmaGRVc05IRmcxYkpqTmFBUzRkbHpGRkRTT2JIU1NaT3RteFNqUHBEUlBNbGY4UGhkbDVLX3V6NV9R?oc=5</link>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMivgFBVV95cUxNd05pdGF0ajNBM1RackVyYnR1cHFGSDZTaGRfdlBqWjQ1NGtVSWlYWlcwanpHY2xVYm1IRTVuNnFXb2EwbGlPdmtWeEVMbkp6SFF4UXE5QVd2NV9BSXBWSnl6b3pyOTZCMEJjOGRhUFdpREZtSW16bWt5WlV1a2NRODRyWTBmaGRVc05IRmcxYkpqTmFBUzRkbHpGRkRTT2JIU1NaT3RteFNqUHBEUlBNbGY4UGhkbDVLX3V6NV9R?oc=5</guid>
+      <link>https://www.reuters.com/business/autos-transportation/anthropic-join-tech-heavyweights-nasdaq-100-december-21-2026-12-12/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/autos-transportation/anthropic-join-tech-heavyweights-nasdaq-100-december-21-2026-12-12/</guid>
       <pubDate>Sat, 12 Dec 2026 04:04:00 +0000</pubDate>
     </item>
     <item>
