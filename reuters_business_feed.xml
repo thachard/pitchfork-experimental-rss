@@ -5,8 +5,14 @@
     <link>https://www.reuters.com/business/</link>
     <description>Reuters Business news.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 15:06:53 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 15:33:54 +0000</lastBuildDate>
     <atom:link href="https://www.reuters.com/business/" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Mexican waterways choked with waste from booming tequila industry</title>
+      <link>https://www.reuters.com/business/environment/mexican-waterways-choked-with-waste-booming-tequila-industry-2026-12-19/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/environment/mexican-waterways-choked-with-waste-booming-tequila-industry-2026-12-19/</guid>
+      <pubDate>Sat, 19 Dec 2026 14:09:32 +0000</pubDate>
+    </item>
     <item>
       <title>Russian state-backed blockbuster glorifies tsar praised by Putin for war of conquest</title>
       <link>https://www.reuters.com/business/media-telecom/russian-state-backed-blockbuster-glorifies-tsar-praised-by-putin-war-conquest-2026-12-19/</link>
@@ -152,12 +158,6 @@
       <pubDate>Fri, 18 Dec 2026 06:08:03 +0000</pubDate>
     </item>
     <item>
-      <title>Behind China&apos;s renewed push to turn geopolitical turmoil into yuan gains</title>
-      <link>https://www.reuters.com/business/finance/behind-chinas-renewed-push-turn-geopolitical-turmoil-into-yuan-gains-2026-12-17/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/finance/behind-chinas-renewed-push-turn-geopolitical-turmoil-into-yuan-gains-2026-12-17/</guid>
-      <pubDate>Fri, 18 Dec 2026 03:39:35 +0000</pubDate>
-    </item>
-    <item>
       <title>Shipping costs to stay elevated until Mideast conflict ends, Goldman Sachs says</title>
       <link>https://www.reuters.com/business/finance/shipping-costs-stay-elevated-until-mideast-conflict-ends-goldman-sachs-says-2026-12-18/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/finance/shipping-costs-stay-elevated-until-mideast-conflict-ends-goldman-sachs-says-2026-12-18/</guid>
@@ -167,7 +167,7 @@
       <title>Elon Musk says SpaceX and he will donate incremental shares monthly</title>
       <link>https://www.reuters.com/business/media-telecom/elon-musk-says-spacex-he-will-donate-incremental-shares-monthly-2026-12-18/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/media-telecom/elon-musk-says-spacex-he-will-donate-incremental-shares-monthly-2026-12-18/</guid>
-      <pubDate>Fri, 18 Dec 2026 02:41:17 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 02:38:00 +0000</pubDate>
     </item>
     <item>
       <title>Nike misses sales estimates as record China slump clouds Hill&apos;s turnaround</title>
@@ -186,6 +186,12 @@
       <link>https://www.reuters.com/business/retail-consumer/micron-forecasts-second-quarter-revenue-above-estimates-steady-memory-chip-2026-12-17/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/retail-consumer/micron-forecasts-second-quarter-revenue-above-estimates-steady-memory-chip-2026-12-17/</guid>
       <pubDate>Thu, 17 Dec 2026 23:39:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>Behind China&apos;s renewed push to turn geopolitical turmoil into yuan gains</title>
+      <link>https://www.reuters.com/business/finance/behind-chinas-renewed-push-turn-geopolitical-turmoil-into-yuan-gains-2026-12-17/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/finance/behind-chinas-renewed-push-turn-geopolitical-turmoil-into-yuan-gains-2026-12-17/</guid>
+      <pubDate>Thu, 17 Dec 2026 23:05:00 +0000</pubDate>
     </item>
     <item>
       <title>Activist investor Elliott ramps up pressure on PepsiCo, WSJ reports</title>
@@ -279,8 +285,8 @@
     </item>
     <item>
       <title>Big Oil faces spending tightrope as cash piles grow</title>
-      <link>https://news.google.com/rss/articles/CBMiogFBVV95cUxORG9ad0d4b0dPUFdzZ0Z2Q0VvN2dvQ2lXN0hYZzVPR012VzVfTzVFUXY4Uko3VGRGS2J2NGthSmMyXzZta0tBVS0zWlFOMW53eUFmSWF5S2FZSGtGclNHOXh3YnFJQlpZei1TekwwU2ctRW1Kd2xwYm1sLWxrc09xWWxVMk1DUmM0TnFmRmNFNFRYN1AwODBzSDZpSEZ1Z0lacGc?oc=5</link>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiogFBVV95cUxORG9ad0d4b0dPUFdzZ0Z2Q0VvN2dvQ2lXN0hYZzVPR012VzVfTzVFUXY4Uko3VGRGS2J2NGthSmMyXzZta0tBVS0zWlFOMW53eUFmSWF5S2FZSGtGclNHOXh3YnFJQlpZei1TekwwU2ctRW1Kd2xwYm1sLWxrc09xWWxVMk1DUmM0TnFmRmNFNFRYN1AwODBzSDZpSEZ1Z0lacGc?oc=5</guid>
+      <link>https://www.reuters.com/business/energy/big-oil-faces-spending-tightrope-cash-piles-grow-2026-12-17/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/energy/big-oil-faces-spending-tightrope-cash-piles-grow-2026-12-17/</guid>
       <pubDate>Thu, 17 Dec 2026 06:05:41 +0000</pubDate>
     </item>
     <item>
@@ -381,8 +387,8 @@
     </item>
     <item>
       <title>Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks</title>
-      <link>https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V?oc=5</link>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V?oc=5</guid>
+      <link>https://www.reuters.com/business/energy/oil-prices-edge-higher-us-inventory-draw-2026-12-16/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/energy/oil-prices-edge-higher-us-inventory-draw-2026-12-16/</guid>
       <pubDate>Wed, 16 Dec 2026 02:09:53 +0000</pubDate>
     </item>
     <item>
@@ -540,12 +546,6 @@
       <link>https://www.reuters.com/business/aerospace-defense/around-50-french-troops-arrive-chad-defence-cooperation-ramps-up-2026-12-14/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/aerospace-defense/around-50-french-troops-arrive-chad-defence-cooperation-ramps-up-2026-12-14/</guid>
       <pubDate>Mon, 14 Dec 2026 19:55:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>Top Vatican cardinal holds call with Iranian president, urges dialogue for peace</title>
-      <link>https://www.reuters.com/business/media-telecom/top-vatican-cardinal-holds-call-with-iranian-president-urges-dialogue-peace-2026-12-14/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/media-telecom/top-vatican-cardinal-holds-call-with-iranian-president-urges-dialogue-peace-2026-12-14/</guid>
-      <pubDate>Mon, 14 Dec 2026 19:01:42 +0000</pubDate>
     </item>
     <item>
       <title>Google launches Gemini AI assistant to handle emails and errands</title>
