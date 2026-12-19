@@ -5,8 +5,16 @@
     <link>https://pitchfork.com/reviews/best/high-scoring-albums/</link>
     <description>Latest folk album reviews from Pitchfork.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 16:14:59 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 13:51:32 +0000</lastBuildDate>
     <atom:link href="https://pitchfork.com/reviews/best/high-scoring-albums/" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Joanne Robertson – Wildflower</title>
+      <link>https://pitchfork.com/reviews/albums/joanne-robertson-wildflower/</link>
+      <guid isPermaLink="true">https://pitchfork.com/reviews/albums/joanne-robertson-wildflower/</guid>
+      <description>A review by Philip Sherburne</description>
+      <author>Philip Sherburne</author>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Able Baker – Able Baker</title>
       <link>https://pitchfork.com/reviews/albums/able-baker-able-baker/</link>
@@ -238,14 +246,6 @@
       <description>A review by Daniel Bromfield</description>
       <author>Daniel Bromfield</author>
       <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>heavensouls – cantu of the sowerEP</title>
-      <link>https://pitchfork.com/reviews/albums/heavensouls-cantu-of-the-sower-ep/</link>
-      <guid isPermaLink="true">https://pitchfork.com/reviews/albums/heavensouls-cantu-of-the-sower-ep/</guid>
-      <description>A review by Kieran Press-Reynolds</description>
-      <author>Kieran Press-Reynolds</author>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

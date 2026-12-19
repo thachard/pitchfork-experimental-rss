@@ -5,14 +5,21 @@
     <link>https://www.thestar.com/politics/provincial/</link>
     <description>Ontario politics coverage from the Toronto Star.</description>
     <language>en-ca</language>
-    <lastBuildDate>Fri, 18 Dec 2026 14:41:33 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 13:51:22 +0000</lastBuildDate>
     <atom:link href="https://www.thestar.com/politics/provincial/" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Ontario daycare construction deadline gets 11th-hour extension: ‘Tremendous relief’</title>
+      <link>https://www.thestar.com/politics/provincial/ontario-daycare-construction-deadline-gets-11th-hour-extension-tremendous-relief/article_f0096f2d-6ee0-477f-846c-ffa7f1af5b1e.html</link>
+      <guid isPermaLink="true">https://www.thestar.com/politics/provincial/ontario-daycare-construction-deadline-gets-11th-hour-extension-tremendous-relief/article_f0096f2d-6ee0-477f-846c-ffa7f1af5b1e.html</guid>
+      <description>Provincial, federal government agree on deal as many operators said they couldn&apos;t make Dec. 31 date.</description>
+      <pubDate>Fri, 18 Dec 2026 20:23:23 +0000</pubDate>
+    </item>
     <item>
       <title>Navdeep Bains puts stamp on Liberal party as executive director leaves</title>
       <link>https://www.thestar.com/politics/provincial/navdeep-bains-puts-stamp-on-liberal-party-as-executive-director-leaves/article_099c6380-3292-4977-b659-ae60038d3488.html</link>
       <guid isPermaLink="true">https://www.thestar.com/politics/provincial/navdeep-bains-puts-stamp-on-liberal-party-as-executive-director-leaves/article_099c6380-3292-4977-b659-ae60038d3488.html</guid>
-      <description>Navdeep Bains has reached into Prime Minister Mark Carney&apos;s office for someone to run the party&apos;s day-to-day operations as it prepares for the…</description>
-      <pubDate>Thu, 17 Dec 2026 23:04:40 +0000</pubDate>
+      <description></description>
+      <pubDate>Fri, 18 Dec 2026 11:20:23 +0000</pubDate>
     </item>
     <item>
       <title>Elementary teachers union a step closer to strike by seeking conciliation in talks</title>
@@ -39,7 +46,7 @@
       <title>Homelessness ‘takes you piece by piece,’ former MPP warns</title>
       <link>https://www.thestar.com/politics/provincial/homelessness-takes-you-piece-by-piece-former-mpp-warns/article_9c3f7b41-8fc3-4ada-9f77-43c441b71c32.html</link>
       <guid isPermaLink="true">https://www.thestar.com/politics/provincial/homelessness-takes-you-piece-by-piece-former-mpp-warns/article_9c3f7b41-8fc3-4ada-9f77-43c441b71c32.html</guid>
-      <description></description>
+      <description>Lorenzo Berardinetti hopes the spotlight on his period of homelessness will encourage governments to do more to help society&apos;s most vulnerable people.</description>
       <pubDate>Tue, 15 Dec 2026 20:37:27 +0000</pubDate>
     </item>
     <item>
@@ -48,13 +55,6 @@
       <guid isPermaLink="true">https://www.thestar.com/politics/provincial/environment-minister-todd-mccarthy-steps-down-from-doug-ford-s-cabinet/article_bd1e86af-31cf-4c52-a483-2e1a033d884d.html</guid>
       <description>Ford said Red Tape Reduction Minister Andrea Khanjin will take on the environment portfolio.</description>
       <pubDate>Tue, 15 Dec 2026 17:05:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ontario prepared to use notwithstanding clause to override decision on supervised drug use sites</title>
-      <link>https://www.thestar.com/politics/provincial/ontario-prepared-to-use-notwithstanding-clause-to-override-decision-on-supervised-drug-use-sites/article_5a977979-b81a-4c7e-95c3-dd9a1c95822e.html</link>
-      <guid isPermaLink="true">https://www.thestar.com/politics/provincial/ontario-prepared-to-use-notwithstanding-clause-to-override-decision-on-supervised-drug-use-sites/article_5a977979-b81a-4c7e-95c3-dd9a1c95822e.html</guid>
-      <description>Closing sites within 200 metres of schools, daycares will mean &quot;more overdoses, with real risk of death,&quot; judge writes.</description>
-      <pubDate>Thu, 17 Dec 2026 07:26:16 +0000</pubDate>
     </item>
     <item>
       <title>Ford government says it’s tightened rules for next round of skills development funding</title>
@@ -78,6 +78,13 @@
       <pubDate>Mon, 05 Oct 2026 07:38:09 +0000</pubDate>
     </item>
     <item>
+      <title>Ontario prepared to use notwithstanding clause to override decision on supervised drug use sites</title>
+      <link>https://www.thestar.com/politics/provincial/ontario-prepared-to-use-notwithstanding-clause-to-override-decision-on-supervised-drug-use-sites/article_5a977979-b81a-4c7e-95c3-dd9a1c95822e.html</link>
+      <guid isPermaLink="true">https://www.thestar.com/politics/provincial/ontario-prepared-to-use-notwithstanding-clause-to-override-decision-on-supervised-drug-use-sites/article_5a977979-b81a-4c7e-95c3-dd9a1c95822e.html</guid>
+      <description></description>
+      <pubDate>Thu, 17 Dec 2026 07:26:16 +0000</pubDate>
+    </item>
+    <item>
       <title>After fewest sitting days in a non-election year since 1976, Doug Ford sends MPPs home for 110 days</title>
       <link>https://www.thestar.com/politics/provincial/ford-government-recesses-the-legislature-until-after-the-easter-weekend/article_5fffd603-f66d-4cab-bb8b-a05b03ff8497.html</link>
       <guid isPermaLink="true">https://www.thestar.com/politics/provincial/ford-government-recesses-the-legislature-until-after-the-easter-weekend/article_5fffd603-f66d-4cab-bb8b-a05b03ff8497.html</guid>
@@ -90,13 +97,6 @@
       <guid isPermaLink="true">https://www.thestar.com/politics/federal-government-open-to-flexibility-on-ontario-daycare-deadlines-minister-s-office-says/article_87e4f17f-906f-42ad-a308-1e38835ecb00.html</guid>
       <description></description>
       <pubDate>Tue, 15 Dec 2026 14:08:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>Premiers agree to disagree after days of tension</title>
-      <link>https://www.thestar.com/politics/provincial/premiers-agree-to-disagree-after-days-of-tension/article_dd572f59-8725-408d-a43d-763b63f81059.html</link>
-      <guid isPermaLink="true">https://www.thestar.com/politics/provincial/premiers-agree-to-disagree-after-days-of-tension/article_dd572f59-8725-408d-a43d-763b63f81059.html</guid>
-      <description></description>
-      <pubDate>Tue, 08 Dec 2026 19:43:29 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -5,8 +5,16 @@
     <link>https://pitchfork.com/genre/experimental/review/</link>
     <description>Latest experimental album reviews from Pitchfork.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 16:13:26 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 13:49:55 +0000</lastBuildDate>
     <atom:link href="https://pitchfork.com/genre/experimental/review/" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Joanne Robertson – Wildflower</title>
+      <link>https://pitchfork.com/reviews/albums/joanne-robertson-wildflower/</link>
+      <guid isPermaLink="true">https://pitchfork.com/reviews/albums/joanne-robertson-wildflower/</guid>
+      <description>A review by Philip Sherburne</description>
+      <author>Philip Sherburne</author>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>LUCY (Cooper B. Handy) – CITIZEN’S ARREST</title>
       <link>https://pitchfork.com/reviews/albums/lucy-cooper-b-handy-citizens-arrest/</link>
@@ -189,14 +197,6 @@
       <guid isPermaLink="true">https://pitchfork.com/reviews/albums/jeremiah-chiu-edge-conditions/</guid>
       <description>A review by Jude Noel</description>
       <author>Jude Noel</author>
-      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Jon Hassell – Music Is Invisible (Pentimento Volume Three)</title>
-      <link>https://pitchfork.com/reviews/albums/jon-hassell-music-is-invisible-pentimento-volume-three/</link>
-      <guid isPermaLink="true">https://pitchfork.com/reviews/albums/jon-hassell-music-is-invisible-pentimento-volume-three/</guid>
-      <description>A review by Mark Richardson</description>
-      <author>Mark Richardson</author>
       <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

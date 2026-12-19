@@ -5,7 +5,7 @@
     <link>https://lareviewofbooks.org/articles/reviews/</link>
     <description>Book reviews from the Los Angeles Review of Books.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 16:15:18 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 13:51:53 +0000</lastBuildDate>
     <atom:link href="https://lareviewofbooks.org/articles/reviews/" rel="self" type="application/rss+xml"/>
     <item>
       <title>Murky Effects</title>
@@ -13,6 +13,13 @@
       <guid isPermaLink="true">https://lareviewofbooks.org/article/gwendoline-riley-palm-house-friendship-london-novel-review/</guid>
       <description>A novel of desire and domestic disorder amid a disintegrating literary establishment.</description>
       <pubDate>Mon, 18 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Senses of an Ending</title>
+      <link>https://lareviewofbooks.org/article/jane-austen-sense-and-sensibility-georgia-oakley-adaptation/</link>
+      <guid isPermaLink="true">https://lareviewofbooks.org/article/jane-austen-sense-and-sensibility-georgia-oakley-adaptation/</guid>
+      <description>Georgia Oakley’s Jane Austen adaptation misunderstands the writer’s literary legacy.</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Change Is the Only Constant</title>
@@ -36,18 +43,18 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Homage to Catalonia</title>
-      <link>https://lareviewofbooks.org/article/the-bridge-colm-toibin-novel-progress-modernity-family/</link>
-      <guid isPermaLink="true">https://lareviewofbooks.org/article/the-bridge-colm-toibin-novel-progress-modernity-family/</guid>
-      <description>Colm Tóibín’s new novel succeeds in dramatizing the uneven and limited effects of progress.</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>California Sons: Miriam Pawel’s “The Browns of California”</title>
       <link>https://lareviewofbooks.org/article/california-sons-miriam-pawels-the-browns-of-california/</link>
       <guid isPermaLink="true">https://lareviewofbooks.org/article/california-sons-miriam-pawels-the-browns-of-california/</guid>
       <description>Jake Wertz reviews “The Browns of California,” a four-generation biography of the Brown family and a portrait of the state they shaped.</description>
       <pubDate>Wed, 17 Oct 2018 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Homage to Catalonia</title>
+      <link>https://lareviewofbooks.org/article/the-bridge-colm-toibin-novel-progress-modernity-family/</link>
+      <guid isPermaLink="true">https://lareviewofbooks.org/article/the-bridge-colm-toibin-novel-progress-modernity-family/</guid>
+      <description>Colm Tóibín’s new novel succeeds in dramatizing the uneven and limited effects of progress.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>The Future Foreclosed</title>
@@ -97,13 +104,6 @@
       <guid isPermaLink="true">https://lareviewofbooks.org/article/armand-schwerner-tablets-translated-peter-oleary-onlikenesses-poetry/</guid>
       <description>Two recently issued poetry books capture a ‘startling attunement to the starling-quick wonderment’ of witnessing, understanding, and translating the world around us.</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Good Long Look</title>
-      <link>https://lareviewofbooks.org/article/wolf-cut-new-selected-poems-anna-journey/</link>
-      <guid isPermaLink="true">https://lareviewofbooks.org/article/wolf-cut-new-selected-poems-anna-journey/</guid>
-      <description>Anna Journey’s new poetry collection captures the fractured Gen X consciousness of the 1980s.</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
