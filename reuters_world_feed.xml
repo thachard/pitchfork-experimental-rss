@@ -5,19 +5,13 @@
     <link>https://www.reuters.com/world/</link>
     <description>Reuters World news.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 13:54:05 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 15:04:59 +0000</lastBuildDate>
     <atom:link href="https://www.reuters.com/world/" rel="self" type="application/rss+xml"/>
     <item>
       <title>Trump says Bessent, Lutnick &apos;straightened out&apos; China chip export dispute</title>
       <link>https://www.reuters.com/world/us/trump-says-bessent-lutnick-straightened-out-china-chip-export-dispute-2026-12-19/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/us/trump-says-bessent-lutnick-straightened-out-china-chip-export-dispute-2026-12-19/</guid>
       <pubDate>Sat, 19 Dec 2026 00:34:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>EXCLUSIVE: DOJ tried to question Commerce official on role in Nvidia chip smuggling probe</title>
-      <link>https://www.reuters.com/world/us/us-justice-department-sought-question-lutnick-lieutenant-over-role-nvidia-chip-2026-12-18/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/us/us-justice-department-sought-question-lutnick-lieutenant-over-role-nvidia-chip-2026-12-18/</guid>
-      <pubDate>Sat, 19 Dec 2026 00:21:18 +0000</pubDate>
     </item>
     <item>
       <title>UN to pick caretaker chief after no deal on secretary-general, diplomat says</title>
@@ -78,6 +72,12 @@
       <link>https://www.reuters.com/world/india-says-canada-has-agreed-invest-250-billion-india-over-15-years-2026-12-18/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/india-says-canada-has-agreed-invest-250-billion-india-over-15-years-2026-12-18/</guid>
       <pubDate>Fri, 18 Dec 2026 13:52:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>Pound on track for third weekly fall after BoE holds rates</title>
+      <link>https://www.reuters.com/world/uk/pound-track-third-weekly-fall-after-boe-holds-rates-2026-12-18/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/uk/pound-track-third-weekly-fall-after-boe-holds-rates-2026-12-18/</guid>
+      <pubDate>Fri, 18 Dec 2026 11:42:30 +0000</pubDate>
     </item>
     <item>
       <title>Toyota&apos;s China JV to fix parking-assist software in 50,000 electric SUVs</title>
@@ -149,7 +149,7 @@
       <title>Ukraine&apos;s Zelenskiy says European response this week was like first day of the war</title>
       <link>https://www.reuters.com/world/ukraines-zelenskiy-says-european-response-this-week-was-like-first-day-war-2026-12-17/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/ukraines-zelenskiy-says-european-response-this-week-was-like-first-day-war-2026-12-17/</guid>
-      <pubDate>Thu, 17 Dec 2026 23:02:00 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 23:10:24 +0000</pubDate>
     </item>
     <item>
       <title>Ukraine&apos;s Zelenskiy speaks to new Israeli PM Eisenkot</title>
@@ -242,12 +242,6 @@
       <pubDate>Thu, 17 Dec 2026 14:26:11 +0000</pubDate>
     </item>
     <item>
-      <title>India PM Modi meets Ukraine&apos;s Zelenskiy in Brussels</title>
-      <link>https://www.reuters.com/world/india/india-pm-modi-meets-ukraines-zelenskiy-brussels-2026-12-17/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/india/india-pm-modi-meets-ukraines-zelenskiy-brussels-2026-12-17/</guid>
-      <pubDate>Thu, 17 Dec 2026 13:28:12 +0000</pubDate>
-    </item>
-    <item>
       <title>EU sanctions Russian businessman who helped fund Trump Jr&apos;s Bahamas wedding</title>
       <link>https://www.reuters.com/world/europe/eu-sanctions-russian-businessman-who-helped-fund-trump-jrs-bahamas-wedding-2026-12-17/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/europe/eu-sanctions-russian-businessman-who-helped-fund-trump-jrs-bahamas-wedding-2026-12-17/</guid>
@@ -336,12 +330,6 @@
       <link>https://www.reuters.com/world/canadas-prime-minister-fined-c100-over-failure-disclose-friendship-with-telesat-2026-12-17/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/canadas-prime-minister-fined-c100-over-failure-disclose-friendship-with-telesat-2026-12-17/</guid>
       <pubDate>Thu, 17 Dec 2026 00:59:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>China&apos;s welfare crackdown risks squeezing the consumers it needs</title>
-      <link>https://www.reuters.com/world/asia-pacific/chinas-welfare-crackdown-risks-squeezing-consumers-it-needs-2026-12-17/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/asia-pacific/chinas-welfare-crackdown-risks-squeezing-consumers-it-needs-2026-12-17/</guid>
-      <pubDate>Thu, 17 Dec 2026 00:08:18 +0000</pubDate>
     </item>
     <item>
       <title>Philippine conviction crushes Sara Duterte&apos;s hopes of being president</title>
@@ -482,6 +470,12 @@
       <pubDate>Tue, 15 Dec 2026 23:16:00 +0000</pubDate>
     </item>
     <item>
+      <title>Stocks fall with energy shares, US Treasury yields dip</title>
+      <link>https://www.reuters.com/world/china/global-markets-global-markets-2026-12-15/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/china/global-markets-global-markets-2026-12-15/</guid>
+      <pubDate>Tue, 15 Dec 2026 23:05:06 +0000</pubDate>
+    </item>
+    <item>
       <title>Greer says Brazil-Canada-Mexico pact will not sway US</title>
       <link>https://www.reuters.com/world/greer-says-brazil-canada-mexico-pact-will-not-sway-us-2026-12-15/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/greer-says-brazil-canada-mexico-pact-will-not-sway-us-2026-12-15/</guid>
@@ -492,6 +486,12 @@
       <link>https://www.reuters.com/world/rubio-defends-russia-engagement-after-photos-show-chat-with-lavrov-2026-12-15/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/rubio-defends-russia-engagement-after-photos-show-chat-with-lavrov-2026-12-15/</guid>
       <pubDate>Tue, 15 Dec 2026 21:49:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>EXCLUSIVE: Russia had no successful offensives on Ukraine&apos;s front in 2026, Zelenskiy says</title>
+      <link>https://www.reuters.com/world/europe/russia-had-no-successful-offensives-ukraines-front-2026-zelenskiy-says-2026-12-15/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/europe/russia-had-no-successful-offensives-ukraines-front-2026-zelenskiy-says-2026-12-15/</guid>
+      <pubDate>Tue, 15 Dec 2026 21:38:18 +0000</pubDate>
     </item>
     <item>
       <title>US trade chief eyes short-term China truce extension ahead of Trump-Xi dinner</title>
