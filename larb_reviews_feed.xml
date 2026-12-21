@@ -5,7 +5,7 @@
     <link>https://lareviewofbooks.org/articles/reviews/</link>
     <description>Book reviews from the Los Angeles Review of Books.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 15:42:21 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 17:34:56 +0000</lastBuildDate>
     <atom:link href="https://lareviewofbooks.org/articles/reviews/" rel="self" type="application/rss+xml"/>
     <item>
       <title>Murky Effects</title>
@@ -13,6 +13,20 @@
       <guid isPermaLink="true">https://lareviewofbooks.org/article/gwendoline-riley-palm-house-friendship-london-novel-review/</guid>
       <description>A novel of desire and domestic disorder amid a disintegrating literary establishment.</description>
       <pubDate>Mon, 18 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Things That Melt</title>
+      <link>https://lareviewofbooks.org/article/middle-slope-lindsay-turner-poetry-uncanny-richie-hofmann/</link>
+      <guid isPermaLink="true">https://lareviewofbooks.org/article/middle-slope-lindsay-turner-poetry-uncanny-richie-hofmann/</guid>
+      <description>Lindsay Turner paints wintry landscapes marked by violence, clarity, and disappearance in her new poetry collection.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>We’re Cooked</title>
+      <link>https://lareviewofbooks.org/article/ruins-lily-brooks-dalton-archaeology-cozy-postapocalypse-novel/</link>
+      <guid isPermaLink="true">https://lareviewofbooks.org/article/ruins-lily-brooks-dalton-archaeology-cozy-postapocalypse-novel/</guid>
+      <description>Works like Lily Brooks-Dalton’s new novel use ecological crisis as a superficial background to tell a cozy postapocalyptic story.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Senses of an Ending</title>
@@ -29,6 +43,13 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>California Sons: Miriam Pawel’s “The Browns of California”</title>
+      <link>https://lareviewofbooks.org/article/california-sons-miriam-pawels-the-browns-of-california/</link>
+      <guid isPermaLink="true">https://lareviewofbooks.org/article/california-sons-miriam-pawels-the-browns-of-california/</guid>
+      <description>Jake Wertz reviews “The Browns of California,” a four-generation biography of the Brown family and a portrait of the state they shaped.</description>
+      <pubDate>Wed, 17 Oct 2018 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Under the Black Flag</title>
       <link>https://lareviewofbooks.org/article/black-moon-stephen-wright-historical-fiction-postmodern-pirates/</link>
       <guid isPermaLink="true">https://lareviewofbooks.org/article/black-moon-stephen-wright-historical-fiction-postmodern-pirates/</guid>
@@ -41,13 +62,6 @@
       <guid isPermaLink="true">https://lareviewofbooks.org/article/all-of-a-sudden-ryusuke-hamaguchi-capitalism-film/</guid>
       <description>The film ‘All of a Sudden’ reveals Ryusuke Hamaguchi’s faith in the humanities to lead where the empirical world of late-stage capitalism falters.</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>California Sons: Miriam Pawel’s “The Browns of California”</title>
-      <link>https://lareviewofbooks.org/article/california-sons-miriam-pawels-the-browns-of-california/</link>
-      <guid isPermaLink="true">https://lareviewofbooks.org/article/california-sons-miriam-pawels-the-browns-of-california/</guid>
-      <description>Jake Wertz reviews “The Browns of California,” a four-generation biography of the Brown family and a portrait of the state they shaped.</description>
-      <pubDate>Wed, 17 Oct 2018 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Homage to Catalonia</title>
@@ -90,20 +104,6 @@
       <guid isPermaLink="true">https://lareviewofbooks.org/article/love-terror-helterskelter-history-manson-murders-claudia-verhoeven/</guid>
       <description>The historical prism of the Manson murders.</description>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>History Cried over My Tears</title>
-      <link>https://lareviewofbooks.org/article/relations-circle-elias-khoury-yasmeen-hanoosh-lebanese-novel/</link>
-      <guid isPermaLink="true">https://lareviewofbooks.org/article/relations-circle-elias-khoury-yasmeen-hanoosh-lebanese-novel/</guid>
-      <description>Lebanese author Elias Khoury’s newly translated novel is a surreal prose poem about identity and belonging.</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Next Manifestations of the Ancient Now</title>
-      <link>https://lareviewofbooks.org/article/armand-schwerner-tablets-translated-peter-oleary-onlikenesses-poetry/</link>
-      <guid isPermaLink="true">https://lareviewofbooks.org/article/armand-schwerner-tablets-translated-peter-oleary-onlikenesses-poetry/</guid>
-      <description>Two recently issued poetry books capture a ‘startling attunement to the starling-quick wonderment’ of witnessing, understanding, and translating the world around us.</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
