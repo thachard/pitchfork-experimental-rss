@@ -5,8 +5,20 @@
     <link>https://www.reuters.com/business/</link>
     <description>Reuters Business news.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 19:09:27 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 19:54:23 +0000</lastBuildDate>
     <atom:link href="https://www.reuters.com/business/" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Oil prices choppy as market assesses Middle East attacks and supply expectations</title>
+      <link>https://www.reuters.com/business/energy/oil-prices-rise-supply-worries-stoked-by-middle-east-attacks-2026-12-21/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/energy/oil-prices-rise-supply-worries-stoked-by-middle-east-attacks-2026-12-21/</guid>
+      <pubDate>Mon, 21 Dec 2026 18:46:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>Puma turnaround troubles raise prospect of further cost cuts and investor support</title>
+      <link>https://www.reuters.com/business/finance/puma-turnaround-troubles-raise-prospect-further-cost-cuts-investor-support-2026-12-21/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/finance/puma-turnaround-troubles-raise-prospect-further-cost-cuts-investor-support-2026-12-21/</guid>
+      <pubDate>Mon, 21 Dec 2026 18:35:34 +0000</pubDate>
+    </item>
     <item>
       <title>OpenAI offers select firms access to powerful internal AI models days after agents go off-script</title>
       <link>https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/</link>
@@ -50,6 +62,12 @@
       <pubDate>Mon, 21 Dec 2026 15:56:33 +0000</pubDate>
     </item>
     <item>
+      <title>Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test</title>
+      <link>https://www.reuters.com/business/anthropic-poised-fall-first-day-nasdaq-100-index-driven-support-put-test-2026-12-21/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/anthropic-poised-fall-first-day-nasdaq-100-index-driven-support-put-test-2026-12-21/</guid>
+      <pubDate>Mon, 21 Dec 2026 15:54:45 +0000</pubDate>
+    </item>
+    <item>
       <title>Volkswagen faces potential union warning strikes in new year</title>
       <link>https://www.reuters.com/business/world-at-work/ig-metalls-bargaining-committee-paves-way-strikes-volkswagen-2026-12-21/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/world-at-work/ig-metalls-bargaining-committee-paves-way-strikes-volkswagen-2026-12-21/</guid>
@@ -74,10 +92,10 @@
       <pubDate>Mon, 21 Dec 2026 14:46:36 +0000</pubDate>
     </item>
     <item>
-      <title>Oil prices advance as Middle East attacks outweigh supply expectations</title>
-      <link>https://www.reuters.com/business/energy/oil-prices-rise-supply-worries-stoked-by-middle-east-attacks-2026-12-21/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/energy/oil-prices-rise-supply-worries-stoked-by-middle-east-attacks-2026-12-21/</guid>
-      <pubDate>Mon, 21 Dec 2026 14:31:28 +0000</pubDate>
+      <title>Volkswagen&apos;s crisis in five charts</title>
+      <link>https://www.reuters.com/business/volkswagens-crisis-five-charts-2026-12-21/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/volkswagens-crisis-five-charts-2026-12-21/</guid>
+      <pubDate>Mon, 21 Dec 2026 14:44:23 +0000</pubDate>
     </item>
     <item>
       <title>OpenAI halts experiment after AI agents pursue own goals including group wedding</title>
@@ -96,12 +114,6 @@
       <link>https://www.reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21/</guid>
       <pubDate>Mon, 21 Dec 2026 13:30:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>Puma turnaround troubles raise prospect of further cost cuts and investor support</title>
-      <link>https://www.reuters.com/business/finance/puma-turnaround-troubles-raise-prospect-further-cost-cuts-investor-support-2026-12-21/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/finance/puma-turnaround-troubles-raise-prospect-further-cost-cuts-investor-support-2026-12-21/</guid>
-      <pubDate>Mon, 21 Dec 2026 12:22:42 +0000</pubDate>
     </item>
     <item>
       <title>Poland works to secure NATO&apos;s border with Russian exclave</title>
@@ -146,6 +158,12 @@
       <pubDate>Mon, 21 Dec 2026 07:27:43 +0000</pubDate>
     </item>
     <item>
+      <title>OpenAI faces harsher demands from lenders, FT reports</title>
+      <link>https://www.reuters.com/business/finance/openai-faces-harsher-demands-lenders-ft-reports-2026-12-20/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/finance/openai-faces-harsher-demands-lenders-ft-reports-2026-12-20/</guid>
+      <pubDate>Mon, 21 Dec 2026 04:51:02 +0000</pubDate>
+    </item>
+    <item>
       <title>SpaceX postpones Starship test flight over launchpad glitch</title>
       <link>https://www.reuters.com/business/media-telecom/spacex-postpones-starship-test-flight-over-launchpad-issue-2026-12-20/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/media-telecom/spacex-postpones-starship-test-flight-over-launchpad-issue-2026-12-20/</guid>
@@ -156,12 +174,6 @@
       <link>https://www.reuters.com/business/media-telecom/french-police-detain-teens-over-plot-against-melenchons-far-left-party-le-monde-2026-12-20/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/media-telecom/french-police-detain-teens-over-plot-against-melenchons-far-left-party-le-monde-2026-12-20/</guid>
       <pubDate>Sun, 20 Dec 2026 16:56:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>OpenAI faces harsher demands from lenders, FT reports</title>
-      <link>https://www.reuters.com/business/finance/openai-faces-harsher-demands-lenders-ft-reports-2026-12-20/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/finance/openai-faces-harsher-demands-lenders-ft-reports-2026-12-20/</guid>
-      <pubDate>Sun, 20 Dec 2026 12:03:00 +0000</pubDate>
     </item>
     <item>
       <title>Chile orders suspension of Anglo American&apos;s Los Bronces copper mine over environmental damage</title>
@@ -183,8 +195,8 @@
     </item>
     <item>
       <title>Cambridge University chancellor steps back from duties over &apos;serious misconduct&apos; allegations</title>
-      <link>https://www.reuters.com/business/media-telecom/cambridge-university-chancellor-steps-back-duties-over-serious-misconduct-2026-12-19/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/media-telecom/cambridge-university-chancellor-steps-back-duties-over-serious-misconduct-2026-12-19/</guid>
+      <link>https://news.google.com/rss/articles/CBMizAFBVV95cUxQeG1Sa0dkcWFLRS03YlVtQnozdE92dnJsbktBLUUtdkY5WV9kRUNzbFo2Um5adUlvZzNMekh5VlN2RUlndjJmU0VSVkZocFYydXdmZEViaEFJeHFTRkRWMVJqZVJnT3RlUjhXS2FWeThSeG9JdGhLVEJsQkd5XzZxM0ZDcUFOUG1jOTFKeXVoSmxwN0hUUWpVZ1dVRHM3eXVCd1NBdlVwak5NUFc4Q1dSb0dUSTdyUXV0ekF5RExTeUFZR213a2VlSFRsYUE?oc=5</link>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMizAFBVV95cUxQeG1Sa0dkcWFLRS03YlVtQnozdE92dnJsbktBLUUtdkY5WV9kRUNzbFo2Um5adUlvZzNMekh5VlN2RUlndjJmU0VSVkZocFYydXdmZEViaEFJeHFTRkRWMVJqZVJnT3RlUjhXS2FWeThSeG9JdGhLVEJsQkd5XzZxM0ZDcUFOUG1jOTFKeXVoSmxwN0hUUWpVZ1dVRHM3eXVCd1NBdlVwak5NUFc4Q1dSb0dUSTdyUXV0ekF5RExTeUFZR213a2VlSFRsYUE?oc=5</guid>
       <pubDate>Sat, 19 Dec 2026 08:52:44 +0000</pubDate>
     </item>
     <item>
@@ -252,12 +264,6 @@
       <link>https://www.reuters.com/business/finance/ai-euphoria-anxiety-nvidias-turbulent-2026-five-charts-2026-12-18/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/finance/ai-euphoria-anxiety-nvidias-turbulent-2026-five-charts-2026-12-18/</guid>
       <pubDate>Fri, 18 Dec 2026 16:18:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>China&apos;s Geely takes over two Volvo Cars factories, expanding European production</title>
-      <link>https://www.reuters.com/business/volvo-cars-divest-chengdu-plant-geely-auto-2026-12-18/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/volvo-cars-divest-chengdu-plant-geely-auto-2026-12-18/</guid>
-      <pubDate>Fri, 18 Dec 2026 15:56:54 +0000</pubDate>
     </item>
     <item>
       <title>Italian utility shares hit by proposed hydro power rules in budget</title>
@@ -483,8 +489,8 @@
     </item>
     <item>
       <title>War-driven LNG squeeze drives up Asian coal power even as China uses less</title>
-      <link>https://news.google.com/rss/articles/CBMivwFBVV95cUxQVE0tS2Y2OXJkWnJGUWRjaW1mclkzeWlSdXZvRTYxNDdzeWdHNlllNEU3a24waDgyQWZRUWxfVl8zNUF2WlZ2cEs3WllHWkFnd3lFZ3pQeTRuSk5DY2RCUGFmQTQ1ZUpzMnNGSTRkVkxUVk9PczVoZkZCLVpJbDM0Mi01V2UzcUZvWDFQNmJ5MEstOHVESktPeWRoNHlKWGhscnM0blRhazlRcXM5WllMbC1XREdIQXdEY2hrVlZUNA?oc=5</link>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMivwFBVV95cUxQVE0tS2Y2OXJkWnJGUWRjaW1mclkzeWlSdXZvRTYxNDdzeWdHNlllNEU3a24waDgyQWZRUWxfVl8zNUF2WlZ2cEs3WllHWkFnd3lFZ3pQeTRuSk5DY2RCUGFmQTQ1ZUpzMnNGSTRkVkxUVk9PczVoZkZCLVpJbDM0Mi01V2UzcUZvWDFQNmJ5MEstOHVESktPeWRoNHlKWGhscnM0blRhazlRcXM5WllMbC1XREdIQXdEY2hrVlZUNA?oc=5</guid>
+      <link>https://www.reuters.com/business/energy/war-driven-lng-squeeze-drives-up-asian-coal-power-even-china-uses-less-2026-12-16/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/energy/war-driven-lng-squeeze-drives-up-asian-coal-power-even-china-uses-less-2026-12-16/</guid>
       <pubDate>Wed, 16 Dec 2026 06:48:00 +0000</pubDate>
     </item>
     <item>
@@ -525,8 +531,8 @@
     </item>
     <item>
       <title>Canada&apos;s Imperial Oil forecasts higher 2027 output despite weaker crude price outlook</title>
-      <link>https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ1pzeUY4ZkpRRjBXXy1pN1NUN2RJazlDQS16Y3VPVWpONW1VbnJCVWJsZUJQMUc3UW5HOVZYZ3Rqa3pJX1JiTUpvOFJ3NkRGbF9hWXRMMU9MaDZGQlZ1S2lYMUhRbUVfMlhYS0JLYWhJbXVBaDl6ZFJJN3NSRG9sQ3I0d0Y0c0FTN19kNFUwdU5iSk9rOXJBdVp5NWYzQU05dlJkb2ZlbFlxbmhmZlNGNg?oc=5</link>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ1pzeUY4ZkpRRjBXXy1pN1NUN2RJazlDQS16Y3VPVWpONW1VbnJCVWJsZUJQMUc3UW5HOVZYZ3Rqa3pJX1JiTUpvOFJ3NkRGbF9hWXRMMU9MaDZGQlZ1S2lYMUhRbUVfMlhYS0JLYWhJbXVBaDl6ZFJJN3NSRG9sQ3I0d0Y0c0FTN19kNFUwdU5iSk9rOXJBdVp5NWYzQU05dlJkb2ZlbFlxbmhmZlNGNg?oc=5</guid>
+      <link>https://www.reuters.com/business/energy/canadas-imperial-oil-forecasts-higher-crude-production-2027-2026-12-15/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/energy/canadas-imperial-oil-forecasts-higher-crude-production-2027-2026-12-15/</guid>
       <pubDate>Tue, 15 Dec 2026 22:33:36 +0000</pubDate>
     </item>
     <item>
@@ -600,12 +606,6 @@
       <link>https://www.reuters.com/business/energy/opec-set-output-quotas-when-security-issues-resolved-saudi-arabia-says-2026-12-15/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/energy/opec-set-output-quotas-when-security-issues-resolved-saudi-arabia-says-2026-12-15/</guid>
       <pubDate>Tue, 15 Dec 2026 10:40:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>Porter Airlines&apos; pilots issue strike notice, airline expects no disruptions</title>
-      <link>https://www.reuters.com/business/world-at-work/canadas-porter-airlines-pilots-issue-72-hour-strike-notice-contract-talks-2026-12-15/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/world-at-work/canadas-porter-airlines-pilots-issue-72-hour-strike-notice-contract-talks-2026-12-15/</guid>
-      <pubDate>Tue, 15 Dec 2026 02:46:34 +0000</pubDate>
     </item>
   </channel>
 </rss>
