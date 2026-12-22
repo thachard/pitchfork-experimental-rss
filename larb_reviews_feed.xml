@@ -5,7 +5,7 @@
     <link>https://lareviewofbooks.org/articles/reviews/</link>
     <description>Book reviews from the Los Angeles Review of Books.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 19:50:18 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 15:34:15 +0000</lastBuildDate>
     <atom:link href="https://lareviewofbooks.org/articles/reviews/" rel="self" type="application/rss+xml"/>
     <item>
       <title>Murky Effects</title>
@@ -13,6 +13,13 @@
       <guid isPermaLink="true">https://lareviewofbooks.org/article/gwendoline-riley-palm-house-friendship-london-novel-review/</guid>
       <description>A novel of desire and domestic disorder amid a disintegrating literary establishment.</description>
       <pubDate>Mon, 18 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Documentary After Representation</title>
+      <link>https://lareviewofbooks.org/article/images-unrest-documentary-film-political-violence-lubecker-rugo/</link>
+      <guid isPermaLink="true">https://lareviewofbooks.org/article/images-unrest-documentary-film-political-violence-lubecker-rugo/</guid>
+      <description>Nikolaj Lübecker and Daniele Rugo’s new book investigates how documentaries contribute to the construction of reality in the post-truth era.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Things That Melt</title>
@@ -36,18 +43,18 @@
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Change Is the Only Constant</title>
-      <link>https://lareviewofbooks.org/article/lee-krasner-past-continuous-metropolitan-museum-art-pollock/</link>
-      <guid isPermaLink="true">https://lareviewofbooks.org/article/lee-krasner-past-continuous-metropolitan-museum-art-pollock/</guid>
-      <description>Lee Krasner and Jackson Pollock at the Metropolitan Museum of Art.</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>California Sons: Miriam Pawel’s “The Browns of California”</title>
       <link>https://lareviewofbooks.org/article/california-sons-miriam-pawels-the-browns-of-california/</link>
       <guid isPermaLink="true">https://lareviewofbooks.org/article/california-sons-miriam-pawels-the-browns-of-california/</guid>
       <description>Jake Wertz reviews “The Browns of California,” a four-generation biography of the Brown family and a portrait of the state they shaped.</description>
       <pubDate>Wed, 17 Oct 2018 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Change Is the Only Constant</title>
+      <link>https://lareviewofbooks.org/article/lee-krasner-past-continuous-metropolitan-museum-art-pollock/</link>
+      <guid isPermaLink="true">https://lareviewofbooks.org/article/lee-krasner-past-continuous-metropolitan-museum-art-pollock/</guid>
+      <description>Lee Krasner and Jackson Pollock at the Metropolitan Museum of Art.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Under the Black Flag</title>
@@ -97,13 +104,6 @@
       <guid isPermaLink="true">https://lareviewofbooks.org/article/valley-spiraling-winds-peter-oluloa-britos-hawaii-sf/</guid>
       <description>‘Valley of Spiraling Winds’ is a breakthrough in Native Hawaiian science fiction.</description>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Blood Is Thicker</title>
-      <link>https://lareviewofbooks.org/article/love-terror-helterskelter-history-manson-murders-claudia-verhoeven/</link>
-      <guid isPermaLink="true">https://lareviewofbooks.org/article/love-terror-helterskelter-history-manson-murders-claudia-verhoeven/</guid>
-      <description>The historical prism of the Manson murders.</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

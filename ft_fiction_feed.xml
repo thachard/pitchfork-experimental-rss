@@ -5,8 +5,15 @@
     <link>https://www.ft.com/fiction</link>
     <description>Fiction reviews and articles from the Financial Times.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 21 Dec 2026 19:48:28 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 15:32:28 +0000</lastBuildDate>
     <atom:link href="https://www.ft.com/fiction" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The Notebook Trilogy by Ágota Kristóf — an elegy to survival and a quest for truth</title>
+      <link>https://www.ft.com/content/697d22ef-3361-4f92-b5d9-788493073eb0</link>
+      <guid isPermaLink="true">https://www.ft.com/content/697d22ef-3361-4f92-b5d9-788493073eb0</guid>
+      <description>The Hungarian writer’s 1980s and 1990s stories of twin boys during wartime and its aftermath are as poignant as ever in the way they play with memories and facts</description>
+      <pubDate>Tue, 22 Dec 2026 05:00:04 +0000</pubDate>
+    </item>
     <item>
       <title>‘Cold Little Hand’, a short story by Erin Kelly</title>
       <link>https://www.ft.com/content/6782b229-aed1-4052-9703-8240fd9b6ae8</link>
@@ -174,13 +181,6 @@
       <guid isPermaLink="true">https://www.ft.com/content/e9e4d259-aaa3-4b64-bc65-1046a1f68ec0</guid>
       <description>A car breakdown on a frozen road brings a mid-life marital crisis to the fore in the riveting fifth novel of the ‘Morning Star’ series</description>
       <pubDate>Thu, 12 Nov 2026 17:00:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>Rose Byrne and Meghann Fahy star in heady southern gothic thriller The Good Daughter</title>
-      <link>https://www.ft.com/content/4087a3d6-5697-4179-a2ee-d86395425144</link>
-      <guid isPermaLink="true">https://www.ft.com/content/4087a3d6-5697-4179-a2ee-d86395425144</guid>
-      <description>Tragedy strikes again and again in this plot-heavy but impeccably acted family drama on Peacock/Sky</description>
-      <pubDate>Wed, 11 Nov 2026 17:00:07 +0000</pubDate>
     </item>
   </channel>
 </rss>
