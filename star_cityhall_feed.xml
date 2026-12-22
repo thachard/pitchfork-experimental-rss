@@ -5,7 +5,7 @@
     <link>https://www.thestar.com/news/gta/city-hall/</link>
     <description>City Hall coverage from the Toronto Star.</description>
     <language>en-ca</language>
-    <lastBuildDate>Tue, 22 Dec 2026 15:32:32 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 16:52:45 +0000</lastBuildDate>
     <atom:link href="https://www.thestar.com/news/gta/city-hall/" rel="self" type="application/rss+xml"/>
     <item>
       <title>Toronto’s mayor says the TTC could be forced to shut down two LRT lines. Can she do that?</title>
@@ -113,6 +113,13 @@
       <pubDate>Thu, 17 Dec 2026 19:09:46 +0000</pubDate>
     </item>
     <item>
+      <title>Woman found dead following explosion, fire at Richmond Hill encampment, police say</title>
+      <link>https://www.thestar.com/news/gta/woman-found-dead-following-explosion-fire-at-richmond-hill-encampment-police-say/article_5c73b677-edb1-445d-87e2-7b221880b4cc.html</link>
+      <guid isPermaLink="true">https://www.thestar.com/news/gta/woman-found-dead-following-explosion-fire-at-richmond-hill-encampment-police-say/article_5c73b677-edb1-445d-87e2-7b221880b4cc.html</guid>
+      <description></description>
+      <pubDate>Tue, 22 Dec 2026 10:51:09 +0000</pubDate>
+    </item>
+    <item>
       <title>Toronto police chief talks about a year rocked by the Project South scandal: ‘Anger. Disappointment. Frustration’</title>
       <link>https://www.thestar.com/news/gta/toronto-police-chief-talks-about-a-year-rocked-by-the-project-south-scandal-anger-disappointment-frustration/article_6bb8eeb3-8a5a-4b26-a2f5-a456a8acdd95.html</link>
       <guid isPermaLink="true">https://www.thestar.com/news/gta/toronto-police-chief-talks-about-a-year-rocked-by-the-project-south-scandal-anger-disappointment-frustration/article_6bb8eeb3-8a5a-4b26-a2f5-a456a8acdd95.html</guid>
@@ -145,14 +152,7 @@
       <link>https://www.thestar.com/news/gta/police-searching-for-driver-after-fatal-newmarket-hit-and-run/article_7cc4ce7f-09b8-4f72-8c2a-8098308dfc3c.html</link>
       <guid isPermaLink="true">https://www.thestar.com/news/gta/police-searching-for-driver-after-fatal-newmarket-hit-and-run/article_7cc4ce7f-09b8-4f72-8c2a-8098308dfc3c.html</guid>
       <description></description>
-      <pubDate>Mon, 21 Dec 2026 22:44:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>Quebec police seek help in Toronto in search for suspect in Montreal crime figure killing</title>
-      <link>https://www.thestar.com/news/gta/quebec-police-seek-help-in-toronto-in-search-for-suspect-in-montreal-crime-figure-killing/article_30952572-30f9-4e89-b30f-185ff8610dc7.html</link>
-      <guid isPermaLink="true">https://www.thestar.com/news/gta/quebec-police-seek-help-in-toronto-in-search-for-suspect-in-montreal-crime-figure-killing/article_30952572-30f9-4e89-b30f-185ff8610dc7.html</guid>
-      <description></description>
-      <pubDate>Mon, 21 Dec 2026 22:46:40 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 11:36:24 +0000</pubDate>
     </item>
   </channel>
 </rss>
