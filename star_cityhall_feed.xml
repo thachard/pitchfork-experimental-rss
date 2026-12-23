@@ -5,7 +5,7 @@
     <link>https://www.thestar.com/news/gta/city-hall/</link>
     <description>City Hall coverage from the Toronto Star.</description>
     <language>en-ca</language>
-    <lastBuildDate>Wed, 23 Dec 2026 16:41:13 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 17:13:32 +0000</lastBuildDate>
     <atom:link href="https://www.thestar.com/news/gta/city-hall/" rel="self" type="application/rss+xml"/>
     <item>
       <title>Toronto’s mayor says the TTC could be forced to shut down two LRT lines. Can she do that?</title>
@@ -113,6 +113,13 @@
       <pubDate>Thu, 17 Dec 2026 19:09:46 +0000</pubDate>
     </item>
     <item>
+      <title>Man charged weeks after masked stranger stabbed woman hiking in Scarborough</title>
+      <link>https://www.thestar.com/news/gta/man-charged-weeks-after-masked-stranger-stabbed-woman-hiking-in-scarborough/article_ccc7efa6-4a6a-4598-b5bc-aacfd2b16cbe.html</link>
+      <guid isPermaLink="true">https://www.thestar.com/news/gta/man-charged-weeks-after-masked-stranger-stabbed-woman-hiking-in-scarborough/article_ccc7efa6-4a6a-4598-b5bc-aacfd2b16cbe.html</guid>
+      <description></description>
+      <pubDate>Wed, 23 Dec 2026 11:36:22 +0000</pubDate>
+    </item>
+    <item>
       <title>Why Toronto’s firefighters are answering medical calls meant for paramedics more often</title>
       <link>https://www.thestar.com/news/gta/why-toronto-s-firefighters-are-answering-medical-calls-meant-for-paramedics-more-often/article_72adcdb9-be89-4073-88da-6836237a48ee.html</link>
       <guid isPermaLink="true">https://www.thestar.com/news/gta/why-toronto-s-firefighters-are-answering-medical-calls-meant-for-paramedics-more-often/article_72adcdb9-be89-4073-88da-6836237a48ee.html</guid>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://www.thestar.com/news/gta/driver-who-hit-doug-ford-on-hwy-401-was-travelling-237-km-h-six-months-added-to-sentence-for-later-killing-ontario-dad/article_dfd1d1fa-d50c-421b-9e98-78d1b9574f70.html</guid>
       <description></description>
       <pubDate>Tue, 22 Dec 2026 23:52:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ontario ski hills eye opening days. Here’s where Blue Mountain and Mount St. Louis stand</title>
-      <link>https://www.thestar.com/news/gta/blue-mountain-mount-st-louis-delay-openings-due-to-warm-weather-here-s-how-other-ontario-ski-hills-are-faring/article_fe7b6738-66ca-45e2-825d-56a1fd63912a.html</link>
-      <guid isPermaLink="true">https://www.thestar.com/news/gta/blue-mountain-mount-st-louis-delay-openings-due-to-warm-weather-here-s-how-other-ontario-ski-hills-are-faring/article_fe7b6738-66ca-45e2-825d-56a1fd63912a.html</guid>
-      <description></description>
-      <pubDate>Wed, 23 Dec 2026 08:31:23 +0000</pubDate>
     </item>
   </channel>
 </rss>
