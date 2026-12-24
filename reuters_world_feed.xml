@@ -5,7 +5,7 @@
     <link>https://www.reuters.com/world/</link>
     <description>Reuters World news.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 15:28:23 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 16:37:24 +0000</lastBuildDate>
     <atom:link href="https://www.reuters.com/world/" rel="self" type="application/rss+xml"/>
     <item>
       <title>Dollar eyes best year since 2022, yuan rises on trade truce</title>
@@ -17,19 +17,19 @@
       <title>SNAPSHOT Wall St opens higher as US-China trade truce brings Christmas cheer</title>
       <link>https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/</guid>
-      <pubDate>Thu, 24 Dec 2026 14:32:06 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 14:38:12 +0000</pubDate>
     </item>
     <item>
-      <title>Christmas truce takes hold in war-weary Ukraine, West calls for longer ceasefire</title>
-      <link>https://www.reuters.com/world/europe/us-monitor-christmas-ceasefire-ukraine-kyiv-says-2026-12-24/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/europe/us-monitor-christmas-ceasefire-ukraine-kyiv-says-2026-12-24/</guid>
-      <pubDate>Thu, 24 Dec 2026 12:53:50 +0000</pubDate>
+      <title>European shares scale five-week peak in Christmas Eve rally</title>
+      <link>https://www.reuters.com/world/china/european-shares-gain-us-china-trade-truce-optimism-lower-oil-2026-12-24/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/china/european-shares-gain-us-china-trade-truce-optimism-lower-oil-2026-12-24/</guid>
+      <pubDate>Thu, 24 Dec 2026 13:34:16 +0000</pubDate>
     </item>
     <item>
       <title>US, China agree to extend trade truce for six months despite chip tensions</title>
       <link>https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/</guid>
-      <pubDate>Thu, 24 Dec 2026 12:42:36 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 12:51:26 +0000</pubDate>
     </item>
     <item>
       <title>Indian shares post worst week in 2 months on rate, oil woes</title>
@@ -62,6 +62,12 @@
       <pubDate>Thu, 24 Dec 2026 05:25:09 +0000</pubDate>
     </item>
     <item>
+      <title>South Korean students march on parliament for democracy over judge impeachment</title>
+      <link>https://www.reuters.com/world/asia-pacific/south-korean-students-march-parliament-over-chief-justices-impeachment-2026-12-23/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/asia-pacific/south-korean-students-march-parliament-over-chief-justices-impeachment-2026-12-23/</guid>
+      <pubDate>Thu, 24 Dec 2026 02:34:52 +0000</pubDate>
+    </item>
+    <item>
       <title>Ukraine ready to extend ceasefire past holidays, Zelenskiy tells Axios</title>
       <link>https://www.reuters.com/world/europe/ukraine-ready-extend-ceasefire-past-holidays-zelenskiy-tells-axios-2026-12-23/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/europe/ukraine-ready-extend-ceasefire-past-holidays-zelenskiy-tells-axios-2026-12-23/</guid>
@@ -75,14 +81,14 @@
     </item>
     <item>
       <title>Wall Street gains, oil dips after US inflation report</title>
-      <link>https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5</link>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5</guid>
+      <link>https://www.reuters.com/world/china/global-markets-global-markets-2026-12-23/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/china/global-markets-global-markets-2026-12-23/</guid>
       <pubDate>Wed, 23 Dec 2026 21:43:38 +0000</pubDate>
     </item>
     <item>
       <title>Bank of Canada reached a clear consensus to raise interest rate to reduce inflation risk, deliberations show</title>
-      <link>https://news.google.com/rss/articles/CBMixAFBVV95cUxNcnl2YkR5M0JHVzZZLUl5VjZPb1FPR3BnODJoREI4LXlyMmFpa2VTYnBSblNZZUVDUkhqUDljSkVkWnFJdzZybHc4ZTg0bTFFRUhGNmhTb0NBa09MX1RqR2hxNHBoZG9TelVmUWIyOGNnZ2psbUxUdkFtUTdNSTBVS2ctTzFKdnVGdVh1N0UyMDk2dHpUSFBVMEpFRGwtd2ZITFpLU2ZnN3dDVUYxT1BUazRqZEN2cjFwTFFPUm1wUUN3MlNR?oc=5</link>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMixAFBVV95cUxNcnl2YkR5M0JHVzZZLUl5VjZPb1FPR3BnODJoREI4LXlyMmFpa2VTYnBSblNZZUVDUkhqUDljSkVkWnFJdzZybHc4ZTg0bTFFRUhGNmhTb0NBa09MX1RqR2hxNHBoZG9TelVmUWIyOGNnZ2psbUxUdkFtUTdNSTBVS2ctTzFKdnVGdVh1N0UyMDk2dHpUSFBVMEpFRGwtd2ZITFpLU2ZnN3dDVUYxT1BUazRqZEN2cjFwTFFPUm1wUUN3MlNR?oc=5</guid>
+      <link>https://www.reuters.com/world/americas/bank-canada-reached-clear-consensus-cut-interest-rate-reduce-inflation-risk-2026-12-23/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/americas/bank-canada-reached-clear-consensus-cut-interest-rate-reduce-inflation-risk-2026-12-23/</guid>
       <pubDate>Wed, 23 Dec 2026 20:49:50 +0000</pubDate>
     </item>
     <item>
@@ -90,6 +96,12 @@
       <link>https://news.google.com/rss/articles/CBMimwFBVV95cUxPUmVGcDU5dm5ha1J2SkJlbE5TY3JWY1QzN0w4N1ZxdVVsdkl5RXdpUDl5VXZPbDdWU1lWUjNOc0p6Y0NBemtQamJzNGRGNWdpcDUtX28xdDkxM1Y0NUtERVhyN3BoOUQ0VDZ3R2VsM29GNlBVRHo4cWZNdHZyTHlyMDRwRks2eDlMMzliX29aeEZQS1NHYVZvcGRyRQ?oc=5</link>
       <guid isPermaLink="false">https://news.google.com/rss/articles/CBMimwFBVV95cUxPUmVGcDU5dm5ha1J2SkJlbE5TY3JWY1QzN0w4N1ZxdVVsdkl5RXdpUDl5VXZPbDdWU1lWUjNOc0p6Y0NBemtQamJzNGRGNWdpcDUtX28xdDkxM1Y0NUtERVhyN3BoOUQ0VDZ3R2VsM29GNlBVRHo4cWZNdHZyTHlyMDRwRks2eDlMMzliX29aeEZQS1NHYVZvcGRyRQ?oc=5</guid>
       <pubDate>Wed, 23 Dec 2026 17:47:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>Europe bets on factory know-how in AI robot race against US, China</title>
+      <link>https://www.reuters.com/world/china/europe-bets-factory-know-how-ai-robot-race-against-us-china-2026-12-23/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/china/europe-bets-factory-know-how-ai-robot-race-against-us-china-2026-12-23/</guid>
+      <pubDate>Wed, 23 Dec 2026 17:16:50 +0000</pubDate>
     </item>
     <item>
       <title>Canada says Russian drone strike damaged diplomatic accommodation in Kyiv</title>
@@ -116,12 +128,6 @@
       <pubDate>Wed, 23 Dec 2026 14:04:06 +0000</pubDate>
     </item>
     <item>
-      <title>Trump backs Israel against Hamas, expects Israeli pullback from Syria</title>
-      <link>https://www.reuters.com/world/middle-east/trump-israels-eisenkot-meet-first-time-with-iran-gaza-agenda-2026-12-22/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/middle-east/trump-israels-eisenkot-meet-first-time-with-iran-gaza-agenda-2026-12-22/</guid>
-      <pubDate>Wed, 23 Dec 2026 12:37:40 +0000</pubDate>
-    </item>
-    <item>
       <title>Africa&apos;s ratings upgrades face 2027 test as debt bills mount</title>
       <link>https://www.reuters.com/world/africa/africas-ratings-upgrades-face-2027-test-debt-bills-mount-2026-12-23/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/africa/africas-ratings-upgrades-face-2027-test-debt-bills-mount-2026-12-23/</guid>
@@ -134,12 +140,6 @@
       <pubDate>Wed, 23 Dec 2026 06:23:00 +0000</pubDate>
     </item>
     <item>
-      <title>Europe bets on factory know-how in AI robot race against US, China</title>
-      <link>https://www.reuters.com/world/china/europe-bets-factory-know-how-ai-robot-race-against-us-china-2026-12-23/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/china/europe-bets-factory-know-how-ai-robot-race-against-us-china-2026-12-23/</guid>
-      <pubDate>Wed, 23 Dec 2026 05:03:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Senegal secures $2 billion IMF rescue, paving way for debt restructuring</title>
       <link>https://www.reuters.com/world/africa/senegal-presidents-party-says-imf-approves-loan-programme-disburse-365-million-2026-12-21/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/africa/senegal-presidents-party-says-imf-approves-loan-programme-disburse-365-million-2026-12-21/</guid>
@@ -150,12 +150,6 @@
       <link>https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/</guid>
       <pubDate>Wed, 23 Dec 2026 04:34:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>South Korean students march on parliament for democracy over judge impeachment</title>
-      <link>https://www.reuters.com/world/asia-pacific/south-korean-students-march-parliament-over-chief-justices-impeachment-2026-12-23/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/asia-pacific/south-korean-students-march-parliament-over-chief-justices-impeachment-2026-12-23/</guid>
-      <pubDate>Wed, 23 Dec 2026 04:11:00 +0000</pubDate>
     </item>
     <item>
       <title>Wall Street lower on AI worries, Middle East attacks push up oil prices</title>
@@ -183,8 +177,8 @@
     </item>
     <item>
       <title>FTSE 100 rises for fourth day as energy and financials gain</title>
-      <link>https://www.reuters.com/world/uk/ftse-100-gains-financial-energy-stocks-advance-reckitt-falls-2026-12-22/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/uk/ftse-100-gains-financial-energy-stocks-advance-reckitt-falls-2026-12-22/</guid>
+      <link>https://news.google.com/rss/articles/CBMiqAFBVV95cUxQY1Z1RGNEVlF2alRMeVZ1X045RHZ1MHd0M1pUc3MzOE8wbFBwWkpPSU1Db2tZYVF6ejQyYUZPZlVLMTBhZzBCNXkyTWJCR3FjSDZxUDJ6Ml9MSVl6RzRmaHUxdngxcGRCR0hWNU5PUnVmRDdBMVZkVXR5VXY0UUFWN1JpejJNSDZ5bEZCbEo3R1lHWThLelM0Wk94R2l5MDFodEl4UEtiNDQ?oc=5</link>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiqAFBVV95cUxQY1Z1RGNEVlF2alRMeVZ1X045RHZ1MHd0M1pUc3MzOE8wbFBwWkpPSU1Db2tZYVF6ejQyYUZPZlVLMTBhZzBCNXkyTWJCR3FjSDZxUDJ6Ml9MSVl6RzRmaHUxdngxcGRCR0hWNU5PUnVmRDdBMVZkVXR5VXY0UUFWN1JpejJNSDZ5bEZCbEo3R1lHWThLelM0Wk94R2l5MDFodEl4UEtiNDQ?oc=5</guid>
       <pubDate>Tue, 22 Dec 2026 17:19:08 +0000</pubDate>
     </item>
     <item>
@@ -219,8 +213,8 @@
     </item>
     <item>
       <title>Thai authorities arrest suspect tied to island trafficking camps</title>
-      <link>https://www.reuters.com/world/asia-pacific/thai-authorities-arrest-suspect-tied-island-trafficking-camps-2026-12-22/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/asia-pacific/thai-authorities-arrest-suspect-tied-island-trafficking-camps-2026-12-22/</guid>
+      <link>https://news.google.com/rss/articles/CBMitwFBVV95cUxPVzk2UlBUSXJOSGtSektZZjgzSElGYll0dUJGOERwSXN6Ym42bmxkXzJhLWhwWWdNQ0s0QkdWaXZUaVdMb2t3U1Z2QWJRaUJYaVJLWm95UmdtQ2tBenV1M1haa0RKcnREMHNxRm5fREVtSGRwNjQ4MGg2UU4td3praEJkUHVDdGF1aTcyaWh4b1ZTMnI0ZWZYVlE2NTZtQThVVjhrYkloOHd3ejJYZUJZZDdKODJ2RDQ?oc=5</link>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMitwFBVV95cUxPVzk2UlBUSXJOSGtSektZZjgzSElGYll0dUJGOERwSXN6Ym42bmxkXzJhLWhwWWdNQ0s0QkdWaXZUaVdMb2t3U1Z2QWJRaUJYaVJLWm95UmdtQ2tBenV1M1haa0RKcnREMHNxRm5fREVtSGRwNjQ4MGg2UU4td3praEJkUHVDdGF1aTcyaWh4b1ZTMnI0ZWZYVlE2NTZtQThVVjhrYkloOHd3ejJYZUJZZDdKODJ2RDQ?oc=5</guid>
       <pubDate>Tue, 22 Dec 2026 11:42:37 +0000</pubDate>
     </item>
     <item>
@@ -258,6 +252,12 @@
       <link>https://www.reuters.com/world/africa/nigeria-shuts-some-niger-border-crossings-over-refugee-influx-2026-12-22/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/africa/nigeria-shuts-some-niger-border-crossings-over-refugee-influx-2026-12-22/</guid>
       <pubDate>Tue, 22 Dec 2026 06:43:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Trump backs Israel against Hamas, expects Israeli pullback from Syria</title>
+      <link>https://www.reuters.com/world/middle-east/trump-israels-eisenkot-meet-first-time-with-iran-gaza-agenda-2026-12-22/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/middle-east/trump-israels-eisenkot-meet-first-time-with-iran-gaza-agenda-2026-12-22/</guid>
+      <pubDate>Tue, 22 Dec 2026 06:03:00 +0000</pubDate>
     </item>
     <item>
       <title>Morning Bid: Congress turns up the heat on the AI trade</title>
@@ -339,8 +339,8 @@
     </item>
     <item>
       <title>Greenland&apos;s leader says he feared US military capture amid Trump interest</title>
-      <link>https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMVp1YVFmYW5pTmw4UHp6eDFBT1dPdXFvSTR4VUpSeVBXSnNEUEtYX2lPWnFaWGJONkdVQ2x0T3FTVE5MdGZ5NU9KVGlSZldYelRWUndzd2VWSzRvY0RkWkEtY1h2bTY1MUlrOURSY3gwTVpkdWtZTjlmZF9NSlVUdmtiLWpsNDM3VkFFTUR4RVlVTjhqX3QxTkQ1VWxsU2NFRjM2UnZyTFd5dVRCN2JhNjZueE1vek04ZnM2YWo4Y2M?oc=5</link>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMVp1YVFmYW5pTmw4UHp6eDFBT1dPdXFvSTR4VUpSeVBXSnNEUEtYX2lPWnFaWGJONkdVQ2x0T3FTVE5MdGZ5NU9KVGlSZldYelRWUndzd2VWSzRvY0RkWkEtY1h2bTY1MUlrOURSY3gwTVpkdWtZTjlmZF9NSlVUdmtiLWpsNDM3VkFFTUR4RVlVTjhqX3QxTkQ1VWxsU2NFRjM2UnZyTFd5dVRCN2JhNjZueE1vek04ZnM2YWo4Y2M?oc=5</guid>
+      <link>https://www.reuters.com/world/americas/greenlands-leader-says-he-feared-us-military-capture-amid-trump-interest-2026-12-21/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/americas/greenlands-leader-says-he-feared-us-military-capture-amid-trump-interest-2026-12-21/</guid>
       <pubDate>Mon, 21 Dec 2026 11:35:43 +0000</pubDate>
     </item>
     <item>
@@ -356,10 +356,10 @@
       <pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Netanyahu calls for toppling of Eisenkot&apos;s government, as Tel Aviv protests again turn violent</title>
-      <link>https://www.reuters.com/world/middle-east/netanyahu-calls-toppling-eisenkots-government-tel-aviv-protests-again-turn-2026-12-19/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/middle-east/netanyahu-calls-toppling-eisenkots-government-tel-aviv-protests-again-turn-2026-12-19/</guid>
-      <pubDate>Mon, 21 Dec 2026 06:05:40 +0000</pubDate>
+      <title>Four Chinese tech firms seek up to $275 million in Hong Kong IPOs</title>
+      <link>https://www.reuters.com/world/asia-pacific/prm-technology-youibot-launch-hong-kong-ipos-worth-up-126-million-2026-12-21/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/asia-pacific/prm-technology-youibot-launch-hong-kong-ipos-worth-up-126-million-2026-12-21/</guid>
+      <pubDate>Mon, 21 Dec 2026 05:47:04 +0000</pubDate>
     </item>
     <item>
       <title>Morning Bid: Nvidia aims for sleeper hit of the holidays</title>
@@ -372,12 +372,6 @@
       <link>https://www.reuters.com/world/frankie-valli-lead-singer-four-seasons-dies-92-people-magazine-reports-2026-12-21/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/frankie-valli-lead-singer-four-seasons-dies-92-people-magazine-reports-2026-12-21/</guid>
       <pubDate>Mon, 21 Dec 2026 05:07:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>Four Chinese tech firms seek up to $275 million in Hong Kong IPOs</title>
-      <link>https://www.reuters.com/world/asia-pacific/prm-technology-youibot-launch-hong-kong-ipos-worth-up-126-million-2026-12-21/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/asia-pacific/prm-technology-youibot-launch-hong-kong-ipos-worth-up-126-million-2026-12-21/</guid>
-      <pubDate>Mon, 21 Dec 2026 02:14:00 +0000</pubDate>
     </item>
     <item>
       <title>Ukraine secures $3.15 billion from Canada for 2027 budget, Zelenskiy says</title>
@@ -588,6 +582,12 @@
       <link>https://www.reuters.com/world/china/nvidia-shares-jump-as-lutnick-defends-china-chip-controls-2026-12-17/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/china/nvidia-shares-jump-as-lutnick-defends-china-chip-controls-2026-12-17/</guid>
       <pubDate>Thu, 17 Dec 2026 19:11:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>Trump fires deputy UN envoy after reports of friction at US mission</title>
+      <link>https://www.reuters.com/world/trump-fires-deputy-un-envoy-after-reports-friction-us-mission-2026-12-17/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/trump-fires-deputy-un-envoy-after-reports-friction-us-mission-2026-12-17/</guid>
+      <pubDate>Thu, 17 Dec 2026 18:21:05 +0000</pubDate>
     </item>
     <item>
       <title>UK PM Burnham sets out plan to replace House of Lords with an elected Senate</title>
