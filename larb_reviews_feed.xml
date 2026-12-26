@@ -5,7 +5,7 @@
     <link>https://lareviewofbooks.org/articles/reviews/</link>
     <description>Book reviews from the Los Angeles Review of Books.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 17:14:54 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 14:41:48 +0000</lastBuildDate>
     <atom:link href="https://lareviewofbooks.org/articles/reviews/" rel="self" type="application/rss+xml"/>
     <item>
       <title>Murky Effects</title>
@@ -13,6 +13,13 @@
       <guid isPermaLink="true">https://lareviewofbooks.org/article/gwendoline-riley-palm-house-friendship-london-novel-review/</guid>
       <description>A novel of desire and domestic disorder amid a disintegrating literary establishment.</description>
       <pubDate>Mon, 18 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Sinking Raft of Understanding</title>
+      <link>https://lareviewofbooks.org/article/lucas-museum-narrative-art-star-wars-qr-codes/</link>
+      <guid isPermaLink="true">https://lareviewofbooks.org/article/lucas-museum-narrative-art-star-wars-qr-codes/</guid>
+      <description>At the Lucas Museum, how do I get to the ‘Star Wars’ room?</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Near to God and Doomed to Fail</title>
@@ -36,18 +43,18 @@
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>We’re Cooked</title>
-      <link>https://lareviewofbooks.org/article/ruins-lily-brooks-dalton-archaeology-cozy-postapocalypse-novel/</link>
-      <guid isPermaLink="true">https://lareviewofbooks.org/article/ruins-lily-brooks-dalton-archaeology-cozy-postapocalypse-novel/</guid>
-      <description>Works like Lily Brooks-Dalton’s new novel use ecological crisis as a superficial background to tell a cozy postapocalyptic story.</description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>California Sons: Miriam Pawel’s “The Browns of California”</title>
       <link>https://lareviewofbooks.org/article/california-sons-miriam-pawels-the-browns-of-california/</link>
       <guid isPermaLink="true">https://lareviewofbooks.org/article/california-sons-miriam-pawels-the-browns-of-california/</guid>
       <description>Jake Wertz reviews “The Browns of California,” a four-generation biography of the Brown family and a portrait of the state they shaped.</description>
       <pubDate>Wed, 17 Oct 2018 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>We’re Cooked</title>
+      <link>https://lareviewofbooks.org/article/ruins-lily-brooks-dalton-archaeology-cozy-postapocalypse-novel/</link>
+      <guid isPermaLink="true">https://lareviewofbooks.org/article/ruins-lily-brooks-dalton-archaeology-cozy-postapocalypse-novel/</guid>
+      <description>Works like Lily Brooks-Dalton’s new novel use ecological crisis as a superficial background to tell a cozy postapocalyptic story.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Senses of an Ending</title>
@@ -97,13 +104,6 @@
       <guid isPermaLink="true">https://lareviewofbooks.org/article/storytellers-reading-masterpieces-19th-century-fiction-michael-gorra/</guid>
       <description>Why we should all go back to reading 19th-century fiction.</description>
       <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Whose Tradition?</title>
-      <link>https://lareviewofbooks.org/article/constitution-practice-law-tradition-marc-o-degirolami-history/</link>
-      <guid isPermaLink="true">https://lareviewofbooks.org/article/constitution-practice-law-tradition-marc-o-degirolami-history/</guid>
-      <description>How fake historical ‘traditions’ shape constitutional law today.</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
