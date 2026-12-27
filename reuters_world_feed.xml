@@ -5,19 +5,19 @@
     <link>https://www.reuters.com/world/</link>
     <description>Reuters World news.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 16:21:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 17:01:16 +0000</lastBuildDate>
     <atom:link href="https://www.reuters.com/world/" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander</title>
+      <link>https://www.reuters.com/world/middle-east/israeli-airstrikes-hit-lebanons-eastern-bekaa-valley-security-sources-say-2026-12-27/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/middle-east/israeli-airstrikes-hit-lebanons-eastern-bekaa-valley-security-sources-say-2026-12-27/</guid>
+      <pubDate>Sun, 27 Dec 2026 16:27:08 +0000</pubDate>
+    </item>
     <item>
       <title>Serbia to choose a president in vote overshadowed by deadly munitions plant explosion</title>
       <link>https://www.reuters.com/world/serbia-choose-president-vote-overshadowed-by-deadly-munitions-plant-explosion-2026-12-26/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/serbia-choose-president-vote-overshadowed-by-deadly-munitions-plant-explosion-2026-12-26/</guid>
       <pubDate>Sun, 27 Dec 2026 14:37:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander</title>
-      <link>https://www.reuters.com/world/middle-east/israeli-airstrikes-hit-lebanons-eastern-bekaa-valley-security-sources-say-2026-12-27/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/middle-east/israeli-airstrikes-hit-lebanons-eastern-bekaa-valley-security-sources-say-2026-12-27/</guid>
-      <pubDate>Sun, 27 Dec 2026 14:27:56 +0000</pubDate>
     </item>
     <item>
       <title>Iran says it will continue nuclear activities &apos;stronger than before&apos;</title>
@@ -30,12 +30,6 @@
       <link>https://www.reuters.com/world/americas/least-13-killed-7-injured-brazil-retirement-home-fire-afp-reports-2026-12-26/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/americas/least-13-killed-7-injured-brazil-retirement-home-fire-afp-reports-2026-12-26/</guid>
       <pubDate>Sun, 27 Dec 2026 14:00:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>Crush at rapper&apos;s concert in Cameroon results in &apos;some casualties&apos;, minister says</title>
-      <link>https://www.reuters.com/world/africa/crush-rappers-concert-cameroon-results-some-casualties-minister-says-2026-12-27/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/africa/crush-rappers-concert-cameroon-results-some-casualties-minister-says-2026-12-27/</guid>
-      <pubDate>Sun, 27 Dec 2026 13:49:03 +0000</pubDate>
     </item>
     <item>
       <title>China completes US trade barrier probes, holds back findings</title>
@@ -68,6 +62,12 @@
       <pubDate>Sun, 27 Dec 2026 11:50:09 +0000</pubDate>
     </item>
     <item>
+      <title>US warship spotted off Cuba as fears of military strike mount</title>
+      <link>https://www.reuters.com/world/americas/us-warship-spotted-off-cuba-fears-military-strike-mount-2026-12-26/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/americas/us-warship-spotted-off-cuba-fears-military-strike-mount-2026-12-26/</guid>
+      <pubDate>Sun, 27 Dec 2026 08:43:44 +0000</pubDate>
+    </item>
+    <item>
       <title>EXCLUSIVE: Serbia&apos;s presidential frontrunner says blast cause unknown, too soon to blame Russia</title>
       <link>https://www.reuters.com/world/europe/serbias-presidential-frontrunner-says-blast-cause-unknown-too-soon-blame-russia-2026-12-25/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/europe/serbias-presidential-frontrunner-says-blast-cause-unknown-too-soon-blame-russia-2026-12-25/</guid>
@@ -90,18 +90,6 @@
       <link>https://www.reuters.com/world/asia-pacific/maldives-reassures-tourists-over-christmas-celebrations-after-ban-drew-criticism-2026-12-26/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/asia-pacific/maldives-reassures-tourists-over-christmas-celebrations-after-ban-drew-criticism-2026-12-26/</guid>
       <pubDate>Sat, 26 Dec 2026 13:41:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>US warship spotted off Cuba as fears of military strike mount</title>
-      <link>https://www.reuters.com/world/americas/us-warship-spotted-off-cuba-fears-military-strike-mount-2026-12-26/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/americas/us-warship-spotted-off-cuba-fears-military-strike-mount-2026-12-26/</guid>
-      <pubDate>Sat, 26 Dec 2026 13:18:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>Indonesia denies planning to buy S-400 air defence from Turkey</title>
-      <link>https://www.reuters.com/world/asia-pacific/indonesia-denies-planning-buy-s-400-air-defence-turkey-2026-12-26/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/asia-pacific/indonesia-denies-planning-buy-s-400-air-defence-turkey-2026-12-26/</guid>
-      <pubDate>Sat, 26 Dec 2026 09:26:14 +0000</pubDate>
     </item>
     <item>
       <title>Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends</title>
@@ -309,8 +297,8 @@
     </item>
     <item>
       <title>Canada&apos;s economy posts modest 0.2% growth in October, matching expectations</title>
-      <link>https://www.reuters.com/world/americas/canadas-economy-posts-modest-02-growth-october-matching-expectations-2026-12-23/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/americas/canadas-economy-posts-modest-02-growth-october-matching-expectations-2026-12-23/</guid>
+      <link>https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSjhkdzBWQlF6clpXZjdZM2xxWmg3Z2tNYlNXdXF0QnpPa1hXclEzbzNPRjdpdVBkaGUwSHZwMzk4aUlaSGwweGlVbEJHZmhXUXkxdTEwZGdZcmlOajE5ZWdxUTNfQ0F0VDFRczlCcGtSeE1yVkZGN1VMQVM3a1A0QlU4clp2UWtpd0ZNZ0hUYklZMllpamRjdjdWYlZ4VG1WcmFUTHhORDRyMEM5UzZhcWw4Um44N3dnS2Vn?oc=5</link>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSjhkdzBWQlF6clpXZjdZM2xxWmg3Z2tNYlNXdXF0QnpPa1hXclEzbzNPRjdpdVBkaGUwSHZwMzk4aUlaSGwweGlVbEJHZmhXUXkxdTEwZGdZcmlOajE5ZWdxUTNfQ0F0VDFRczlCcGtSeE1yVkZGN1VMQVM3a1A0QlU4clp2UWtpd0ZNZ0hUYklZMllpamRjdjdWYlZ4VG1WcmFUTHhORDRyMEM5UzZhcWw4Um44N3dnS2Vn?oc=5</guid>
       <pubDate>Wed, 23 Dec 2026 14:26:03 +0000</pubDate>
     </item>
     <item>
@@ -336,6 +324,12 @@
       <link>https://www.reuters.com/world/americas/fertilizer-maker-cf-faces-dimmer-outlook-after-iran-war-windfall-2026-12-23/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/americas/fertilizer-maker-cf-faces-dimmer-outlook-after-iran-war-windfall-2026-12-23/</guid>
       <pubDate>Wed, 23 Dec 2026 11:38:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>Sterling holds at multi-month lows against dollar ahead of US inflation data</title>
+      <link>https://www.reuters.com/world/uk/sterling-holds-multi-month-lows-against-dollar-ahead-us-inflation-data-2026-12-23/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/uk/sterling-holds-multi-month-lows-against-dollar-ahead-us-inflation-data-2026-12-23/</guid>
+      <pubDate>Wed, 23 Dec 2026 10:42:12 +0000</pubDate>
     </item>
     <item>
       <title>Africa&apos;s ratings upgrades face 2027 test as debt bills mount</title>
@@ -578,6 +572,12 @@
       <pubDate>Mon, 21 Dec 2026 09:00:11 +0000</pubDate>
     </item>
     <item>
+      <title>Nvidia CEO Huang acknowledged more affairs with foreigners, sources say</title>
+      <link>https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeElQTy1xX1c2RFNwR3JmYVZfZDhWSzI5c09mX0RtanNMUGF6R0d1aG1wdmNORzZRa3ZhdFlYcmF3dXhGQlBERmhmQ2VvWm1lRVpyUm1DYi0yZGVLZjRDNmlnbjhEal96MFQxNHd0bl9WaWxaQWpSNFFwRnZuMDd2V0ltWXZjUWN5UXhEZmw2c21TZHpLcGZwcHh2dWFoVko2a20xSU5vNGFIRG90NHJYcFk5UFB4UzNaSUVfZm1JTTlpZw?oc=5</link>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeElQTy1xX1c2RFNwR3JmYVZfZDhWSzI5c09mX0RtanNMUGF6R0d1aG1wdmNORzZRa3ZhdFlYcmF3dXhGQlBERmhmQ2VvWm1lRVpyUm1DYi0yZGVLZjRDNmlnbjhEal96MFQxNHd0bl9WaWxaQWpSNFFwRnZuMDd2V0ltWXZjUWN5UXhEZmw2c21TZHpLcGZwcHh2dWFoVko2a20xSU5vNGFIRG90NHJYcFk5UFB4UzNaSUVfZm1JTTlpZw?oc=5</guid>
+      <pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Four Chinese tech firms seek up to $275 million in Hong Kong IPOs</title>
       <link>https://www.reuters.com/world/asia-pacific/prm-technology-youibot-launch-hong-kong-ipos-worth-up-126-million-2026-12-21/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/asia-pacific/prm-technology-youibot-launch-hong-kong-ipos-worth-up-126-million-2026-12-21/</guid>
@@ -585,14 +585,14 @@
     </item>
     <item>
       <title>Morning Bid: Nvidia aims for sleeper hit of the holidays</title>
-      <link>https://www.reuters.com/world/china/global-markets-view-europe-2026-12-21/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/china/global-markets-view-europe-2026-12-21/</guid>
+      <link>https://news.google.com/rss/articles/CBMif0FVX3lxTFA2WnM1YS1uZzFGR04zZFNEdzlCWnVWMVcxZVlFNjlWSW0xOVFWcEJodmhPem1OUVUtOEtjYnM1bVNRWTIwem5HUlJQYU0tT25QOXEyY21uYlZ1MkE3Z1hOY1dwTHp5bkl6REdfeWFidU9NWkxMUXY0NzBzM25tM3M?oc=5</link>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMif0FVX3lxTFA2WnM1YS1uZzFGR04zZFNEdzlCWnVWMVcxZVlFNjlWSW0xOVFWcEJodmhPem1OUVUtOEtjYnM1bVNRWTIwem5HUlJQYU0tT25QOXEyY21uYlZ1MkE3Z1hOY1dwTHp5bkl6REdfeWFidU9NWkxMUXY0NzBzM25tM3M?oc=5</guid>
       <pubDate>Mon, 21 Dec 2026 05:32:00 +0000</pubDate>
     </item>
     <item>
       <title>Frankie Valli, Four Seasons lead singer with soaring falsetto, dies at 92</title>
-      <link>https://www.reuters.com/world/frankie-valli-lead-singer-four-seasons-dies-92-people-magazine-reports-2026-12-21/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/frankie-valli-lead-singer-four-seasons-dies-92-people-magazine-reports-2026-12-21/</guid>
+      <link>https://news.google.com/rss/articles/CBMisgFBVV95cUxNcFQzX0dZdWhMZFpWMWVKNlIzc3FYMWxzU2VpeGlrYVQxS2M4SzZ3RHFyZ2szZ2lMVmQwV29aTVU4d3QxcHh3Ujg3aXB3RTItaHo5eF9yX211QTJBVFpyNlpJcHZOODVsZHoyaEtsbkhMNWg3eE0zc0hXcWVCQW81NWlwamgzdnRzaF9ZMGNMUUh6eUcwOEtoNHQ5Y0FEUmdoYnI1XzhESnBySG81TzV6S2Zn?oc=5</link>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMisgFBVV95cUxNcFQzX0dZdWhMZFpWMWVKNlIzc3FYMWxzU2VpeGlrYVQxS2M4SzZ3RHFyZ2szZ2lMVmQwV29aTVU4d3QxcHh3Ujg3aXB3RTItaHo5eF9yX211QTJBVFpyNlpJcHZOODVsZHoyaEtsbkhMNWg3eE0zc0hXcWVCQW81NWlwamgzdnRzaF9ZMGNMUUh6eUcwOEtoNHQ5Y0FEUmdoYnI1XzhESnBySG81TzV6S2Zn?oc=5</guid>
       <pubDate>Mon, 21 Dec 2026 05:07:48 +0000</pubDate>
     </item>
     <item>
