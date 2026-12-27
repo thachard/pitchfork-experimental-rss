@@ -5,13 +5,20 @@
     <link>https://www.ctvnews.ca/toronto/politics/queens-park/</link>
     <description>Queen's Park coverage from CTV News Toronto.</description>
     <language>en-ca</language>
-    <lastBuildDate>Sat, 26 Dec 2026 16:18:46 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 15:03:18 +0000</lastBuildDate>
     <atom:link href="https://www.ctvnews.ca/toronto/politics/queens-park/" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>A wave of local moratoriums is testing Ontario&apos;s AI data centre push</title>
+      <link>https://www.ctvnews.ca/toronto/local/hamilton/article/a-wave-of-local-moratoriums-is-testing-ontarios-ai-data-centre-push/</link>
+      <guid isPermaLink="true">https://www.ctvnews.ca/toronto/local/hamilton/article/a-wave-of-local-moratoriums-is-testing-ontarios-ai-data-centre-push/</guid>
+      <description></description>
+      <pubDate>Sun, 27 Dec 2026 02:25:44 +0000</pubDate>
+    </item>
     <item>
       <title>Driver who killed father of 3 gets additional sentence for collision involving Premier Doug Ford</title>
       <link>https://www.ctvnews.ca/toronto/article/driver-who-killed-father-of-3-gets-additional-sentence-for-collision-involving-premier-doug-ford/</link>
       <guid isPermaLink="true">https://www.ctvnews.ca/toronto/article/driver-who-killed-father-of-3-gets-additional-sentence-for-collision-involving-premier-doug-ford/</guid>
-      <description></description>
+      <description>A driver serving a prison sentence for a crash that killed a father of three has been handed an additional six months in custody for hitting a vehicle carrying Premier Doug Ford nearly two years ago.</description>
       <pubDate>Tue, 22 Dec 2026 21:40:51 +0000</pubDate>
     </item>
     <item>
@@ -104,13 +111,6 @@
       <guid isPermaLink="true">https://www.ctvnews.ca/toronto/politics/queens-park/article/ontarios-consumption-site-buffer-deemed-unconstitutional-province-to-appeal/</guid>
       <description>An Ontario judge has declared the province’s ban on supervised consumption sites that are within 200 metres of schools and daycares to be unconstitutional.</description>
       <pubDate>Sat, 12 Dec 2026 20:29:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ford government slams Toronto as ‘unserious’ about its finances in wake of data centre ban</title>
-      <link>https://www.ctvnews.ca/toronto/politics/toronto-city-hall/article/ford-government-slams-toronto-as-unserious-about-its-finances-in-wake-of-data-centre-ban/</link>
-      <guid isPermaLink="true">https://www.ctvnews.ca/toronto/politics/toronto-city-hall/article/ford-government-slams-toronto-as-unserious-about-its-finances-in-wake-of-data-centre-ban/</guid>
-      <description>The Ford government is slamming a decision by Toronto City Council to impose a moratorium on new data centres, saying it demonstrates the city is ‘fundamentally unserious’ about fixing its troubled financial situation.</description>
-      <pubDate>Thu, 17 Dec 2026 13:30:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
