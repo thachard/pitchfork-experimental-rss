@@ -5,8 +5,16 @@
     <link>https://pitchfork.com/genre/experimental/review/</link>
     <description>Latest experimental album reviews from Pitchfork.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 16:56:50 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 18:31:11 +0000</lastBuildDate>
     <atom:link href="https://pitchfork.com/genre/experimental/review/" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>claire rousay / Martyna Basta – hotel room</title>
+      <link>https://pitchfork.com/reviews/albums/claire-rousay-martyna-basta-hotel-room/</link>
+      <guid isPermaLink="true">https://pitchfork.com/reviews/albums/claire-rousay-martyna-basta-hotel-room/</guid>
+      <description>A review by Aly Eleanor</description>
+      <author>Aly Eleanor</author>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Sebadoh – Harmacy (30th Anniversary Expanded Edition)</title>
       <link>https://pitchfork.com/reviews/albums/sebadoh-harmacy-30th-anniversary-expanded-edition/</link>
@@ -190,14 +198,6 @@
       <description>A review by Emma Madden</description>
       <author>Emma Madden</author>
       <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>heavensouls – cantu of the sowerEP</title>
-      <link>https://pitchfork.com/reviews/albums/heavensouls-cantu-of-the-sower-ep/</link>
-      <guid isPermaLink="true">https://pitchfork.com/reviews/albums/heavensouls-cantu-of-the-sower-ep/</guid>
-      <description>A review by Kieran Press-Reynolds</description>
-      <author>Kieran Press-Reynolds</author>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
