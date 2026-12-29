@@ -5,8 +5,26 @@
     <link>https://www.reuters.com/business/</link>
     <description>Reuters Business news.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 17:24:47 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 18:01:26 +0000</lastBuildDate>
     <atom:link href="https://www.reuters.com/business/" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>France loses bird flu-free status with new farm outbreak</title>
+      <link>https://www.reuters.com/business/healthcare-pharmaceuticals/france-loses-bird-flu-free-status-with-new-farm-outbreak-2026-12-29/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/healthcare-pharmaceuticals/france-loses-bird-flu-free-status-with-new-farm-outbreak-2026-12-29/</guid>
+      <pubDate>Tue, 29 Dec 2026 17:51:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>SpaceX seeks US approval for Lunarlink satellite network around moon</title>
+      <link>https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/</guid>
+      <pubDate>Tue, 29 Dec 2026 17:48:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>Wall St slips as AI jitters, rising yields curb risk appetite</title>
+      <link>https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/</guid>
+      <pubDate>Tue, 29 Dec 2026 17:10:01 +0000</pubDate>
+    </item>
     <item>
       <title>Moderna wins US appeal, avoids $1.3 billion payment in Arbutus patent settlement</title>
       <link>https://www.reuters.com/business/healthcare-pharmaceuticals/moderna-wins-us-appeal-avoids-13-billion-payment-arbutus-patent-settlement-2026-12-29/</link>
@@ -18,12 +36,6 @@
       <link>https://www.reuters.com/business/media-telecom/german-rescuers-race-find-six-rubble-collapsed-building-2026-12-29/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/media-telecom/german-rescuers-race-find-six-rubble-collapsed-building-2026-12-29/</guid>
       <pubDate>Tue, 29 Dec 2026 16:24:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>Wall Street muted as AI trade jitters, rising yields sap risk appetite</title>
-      <link>https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/</guid>
-      <pubDate>Tue, 29 Dec 2026 15:40:44 +0000</pubDate>
     </item>
     <item>
       <title>Oil prices steady, though Hormuz tanker attacks revive supply concerns</title>
@@ -62,12 +74,6 @@
       <pubDate>Tue, 29 Dec 2026 09:25:43 +0000</pubDate>
     </item>
     <item>
-      <title>Russia&apos;s Putin admits Finland missile incursion, blames technical fault</title>
-      <link>https://www.reuters.com/business/aerospace-defense/presidents-finland-ukraine-discuss-russian-cruise-missile-incident-2026-12-28/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/aerospace-defense/presidents-finland-ukraine-discuss-russian-cruise-missile-incident-2026-12-28/</guid>
-      <pubDate>Tue, 29 Dec 2026 05:19:52 +0000</pubDate>
-    </item>
-    <item>
       <title>Wall Street ends lower as Cuba attack dampens risk appetite</title>
       <link>https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/</guid>
@@ -102,6 +108,12 @@
       <link>https://www.reuters.com/business/us-goods-trade-deficit-hits-record-ai-led-imports-surge-2026-12-28/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/us-goods-trade-deficit-hits-record-ai-led-imports-surge-2026-12-28/</guid>
       <pubDate>Mon, 28 Dec 2026 15:13:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>Russia&apos;s Putin admits Finland missile incursion, blames technical fault</title>
+      <link>https://www.reuters.com/business/aerospace-defense/presidents-finland-ukraine-discuss-russian-cruise-missile-incident-2026-12-28/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/aerospace-defense/presidents-finland-ukraine-discuss-russian-cruise-missile-incident-2026-12-28/</guid>
+      <pubDate>Mon, 28 Dec 2026 10:42:00 +0000</pubDate>
     </item>
     <item>
       <title>Russia to redirect LNG supplies away from Europe as EU ban looms</title>
@@ -183,8 +195,8 @@
     </item>
     <item>
       <title>US-Iran war triggers profound shift in energy markets, IEA chief tells FT</title>
-      <link>https://www.reuters.com/business/energy/us-iran-war-triggers-profound-shift-energy-markets-iea-chief-tells-ft-2026-12-23/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/energy/us-iran-war-triggers-profound-shift-energy-markets-iea-chief-tells-ft-2026-12-23/</guid>
+      <link>https://news.google.com/rss/articles/CBMivgFBVV95cUxQLUxfckhMUmFiMDFVNmNaN05OWXdiWmlCSGdLQW0zT19kQjJwckNuNFo3YjFocTMwc3JwTFRpaEgwZm9heU9QUm41b0pzY3VUNUVlUTlISU5MTXN4YkNheDVfQTFIWjk4QlVRMHpGWWRsSVQyYk1HS3ZpMEY2VGxOQ1d3eURScW50YS1pMWNBekFob05qUVVFZDlnaWk2ZHJGVGdqN0d1QjlLcjFsREdPSHdNLUhfbXVVeGdEQTFB?oc=5</link>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMivgFBVV95cUxQLUxfckhMUmFiMDFVNmNaN05OWXdiWmlCSGdLQW0zT19kQjJwckNuNFo3YjFocTMwc3JwTFRpaEgwZm9heU9QUm41b0pzY3VUNUVlUTlISU5MTXN4YkNheDVfQTFIWjk4QlVRMHpGWWRsSVQyYk1HS3ZpMEY2VGxOQ1d3eURScW50YS1pMWNBekFob05qUVVFZDlnaWk2ZHJGVGdqN0d1QjlLcjFsREdPSHdNLUhfbXVVeGdEQTFB?oc=5</guid>
       <pubDate>Thu, 24 Dec 2026 11:50:32 +0000</pubDate>
     </item>
     <item>
@@ -207,14 +219,14 @@
     </item>
     <item>
       <title>Germany&apos;s North Rhine-Westphalia discussed defence investments with Lockheed, Rafael</title>
-      <link>https://www.reuters.com/business/aerospace-defense/germanys-north-rhine-westphalia-discussed-defence-investments-with-lockheed-2026-12-23/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/aerospace-defense/germanys-north-rhine-westphalia-discussed-defence-investments-with-lockheed-2026-12-23/</guid>
+      <link>https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaHpXWXZkeDBBc2h1VXl5UHc1aW5kWWowcFJjeU5mMWlvaUw1dFdORG9oejVXc0xjb2oxaG82S25mUVAyRW13ak9sYVNITzh6SVBwQnQxR25fSm8wamc4a1NCbmh5eXRCcktsbDByeWswMVhnNU1SNHdEZHJTckRpNldER05uTk5xTnRkaXAtNWV6UFozM21NbnJFZ05TTFl3LW56eGl2cFZvaW1UNFpIb1pnRVFiamYxdmRVeEFTVVhfODd5UVV1NmVJTXhJZzI0Wkw4Vg?oc=5</link>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaHpXWXZkeDBBc2h1VXl5UHc1aW5kWWowcFJjeU5mMWlvaUw1dFdORG9oejVXc0xjb2oxaG82S25mUVAyRW13ak9sYVNITzh6SVBwQnQxR25fSm8wamc4a1NCbmh5eXRCcktsbDByeWswMVhnNU1SNHdEZHJTckRpNldER05uTk5xTnRkaXAtNWV6UFozM21NbnJFZ05TTFl3LW56eGl2cFZvaW1UNFpIb1pnRVFiamYxdmRVeEFTVVhfODd5UVV1NmVJTXhJZzI0Wkw4Vg?oc=5</guid>
       <pubDate>Wed, 23 Dec 2026 23:38:48 +0000</pubDate>
     </item>
     <item>
       <title>IAEA head satisfied with diesel supplies at Ukraine&apos;s Russian-held Zaporizhzhia nuclear plant</title>
-      <link>https://www.reuters.com/business/energy/iaea-head-satisfied-with-diesel-supplies-ukraines-russian-held-zaporizhzhia-2026-12-23/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/energy/iaea-head-satisfied-with-diesel-supplies-ukraines-russian-held-zaporizhzhia-2026-12-23/</guid>
+      <link>https://news.google.com/rss/articles/CBMixgFBVV95cUxOcGxUQVNnNUZqU1BoVHd4Z1k0d0JpOExLbzBkZmF0VWU2Wmp0MTRFeE51MVBuN0ZpbzVwMVkxbWlxQ0Y4WHYxYW5NQVdOLWt5RDFOSm54aXdCYm4wNkF4T2wxMG5vQWZweTl4RlZWbFhZbURhbjgyS1ExNGlZQVc1UXo4ejVQVUk2MlNQa2NrR04tQ3M0ZXJma0VRZk05N2V6YnkyeVVFZlp0Q19SdEhwS0tmOE9VQ1I2eU5yNklaRVF5TktyZEE?oc=5</link>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMixgFBVV95cUxOcGxUQVNnNUZqU1BoVHd4Z1k0d0JpOExLbzBkZmF0VWU2Wmp0MTRFeE51MVBuN0ZpbzVwMVkxbWlxQ0Y4WHYxYW5NQVdOLWt5RDFOSm54aXdCYm4wNkF4T2wxMG5vQWZweTl4RlZWbFhZbURhbjgyS1ExNGlZQVc1UXo4ejVQVUk2MlNQa2NrR04tQ3M0ZXJma0VRZk05N2V6YnkyeVVFZlp0Q19SdEhwS0tmOE9VQ1I2eU5yNklaRVF5TktyZEE?oc=5</guid>
       <pubDate>Wed, 23 Dec 2026 23:38:08 +0000</pubDate>
     </item>
     <item>
@@ -225,8 +237,8 @@
     </item>
     <item>
       <title>Arnault family to offer €426 per share for remaining Christian Dior stake</title>
-      <link>https://www.reuters.com/business/retail-consumer/arnault-family-offer-426-per-share-remaining-christian-dior-stake-2026-12-23/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/retail-consumer/arnault-family-offer-426-per-share-remaining-christian-dior-stake-2026-12-23/</guid>
+      <link>https://news.google.com/rss/articles/CBMixAFBVV95cUxNYW9SYXFyRlRidnU0VkhBeG1ILUtSRGtXMENMZnNhdm5oWHMwMWU0djB5VHhPakhSZldvNE9GMy1Gb3VxaFhxY1p2ZWNhdEZtalNWLXlVLVpwUjdMcDVJVDlxRl9sYXhrUDBlSlFveTRRMURQdE9xZWVQMVlpWGRHbGF3YWNYSF9lZFF3Mk1wWUJ6bzUxR1cwS0QtV2pOUnBZbjhTQTE5LU9IY2VDNmtLN043U3lzUFA4V2VxSFBoVjRLNUdn?oc=5</link>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMixAFBVV95cUxNYW9SYXFyRlRidnU0VkhBeG1ILUtSRGtXMENMZnNhdm5oWHMwMWU0djB5VHhPakhSZldvNE9GMy1Gb3VxaFhxY1p2ZWNhdEZtalNWLXlVLVpwUjdMcDVJVDlxRl9sYXhrUDBlSlFveTRRMURQdE9xZWVQMVlpWGRHbGF3YWNYSF9lZFF3Mk1wWUJ6bzUxR1cwS0QtV2pOUnBZbjhTQTE5LU9IY2VDNmtLN043U3lzUFA4V2VxSFBoVjRLNUdn?oc=5</guid>
       <pubDate>Wed, 23 Dec 2026 20:45:29 +0000</pubDate>
     </item>
     <item>
@@ -267,8 +279,8 @@
     </item>
     <item>
       <title>US core capital goods unexpectedly fall in November</title>
-      <link>https://www.reuters.com/business/aerospace-defense/us-core-capital-goods-unexpectedly-fall-november-2026-12-23/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/aerospace-defense/us-core-capital-goods-unexpectedly-fall-november-2026-12-23/</guid>
+      <link>https://news.google.com/rss/articles/CBMisAFBVV95cUxQbGhxRUxxY1BxaTNjS2Z6Q1FMN0ZFZ0F2b1NLQ3ZuSU04RnRhN3BuUFdCYXVaR0k1ZDNNeXJKTV9tZHNfdHlpbGlrdnF2aWM0bi1xZmg5eGtQaC0zMW5qdmNpSnczeGFHT0xVNTBUNFEwV0lRaHlUaHNwbk1hWUp4dlVRLXRocFZ0Z09TWDZPVFZLRVNkcmVhUGoxdnduOTdwT19aQ3BhWHBQQ0o2UFBZdg?oc=5</link>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMisAFBVV95cUxQbGhxRUxxY1BxaTNjS2Z6Q1FMN0ZFZ0F2b1NLQ3ZuSU04RnRhN3BuUFdCYXVaR0k1ZDNNeXJKTV9tZHNfdHlpbGlrdnF2aWM0bi1xZmg5eGtQaC0zMW5qdmNpSnczeGFHT0xVNTBUNFEwV0lRaHlUaHNwbk1hWUp4dlVRLXRocFZ0Z09TWDZPVFZLRVNkcmVhUGoxdnduOTdwT19aQ3BhWHBQQ0o2UFBZdg?oc=5</guid>
       <pubDate>Wed, 23 Dec 2026 14:01:43 +0000</pubDate>
     </item>
     <item>
@@ -279,8 +291,8 @@
     </item>
     <item>
       <title>Russian court jails ex-Radio Free Europe journalist for 13 years in Ukraine-related treason case</title>
-      <link>https://www.reuters.com/business/media-telecom/russian-court-jails-ex-radio-free-europe-journalist-13-years-ukraine-related-2026-12-23/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/media-telecom/russian-court-jails-ex-radio-free-europe-journalist-13-years-ukraine-related-2026-12-23/</guid>
+      <link>https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWjdQUjhlaHNZSTdzUzZ4TWx4dTBMYzE1akZmQmFWaTRGQ1ZweU5zR3FVS2NHa2lCZndVZF9lcVg5X05WWURIR3lGN2t6N1h1Yzc5LWVtMnZPUElBMVB6amJ3YzB3eDdCQnBBaGJUa252OTBiMUFBd0lfd0o3STI3eUY3VThBYTNCRmxLTVZvNXpqMjlFZEdFWm9FWFFHNklsYTRpc3NwR1dUVVdaUmtyMlpDS3B3UEd0TUlYdEZlZ0Ntb1JxZ3FIUUtEZlhyME1L?oc=5</link>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWjdQUjhlaHNZSTdzUzZ4TWx4dTBMYzE1akZmQmFWaTRGQ1ZweU5zR3FVS2NHa2lCZndVZF9lcVg5X05WWURIR3lGN2t6N1h1Yzc5LWVtMnZPUElBMVB6amJ3YzB3eDdCQnBBaGJUa252OTBiMUFBd0lfd0o3STI3eUY3VThBYTNCRmxLTVZvNXpqMjlFZEdFWm9FWFFHNklsYTRpc3NwR1dUVVdaUmtyMlpDS3B3UEd0TUlYdEZlZ0Ntb1JxZ3FIUUtEZlhyME1L?oc=5</guid>
       <pubDate>Wed, 23 Dec 2026 09:55:03 +0000</pubDate>
     </item>
     <item>
@@ -309,8 +321,8 @@
     </item>
     <item>
       <title>Petrobras extends evaluation period for its 2026 diesel and gasoline strategy</title>
-      <link>https://www.reuters.com/business/energy/petrobras-extends-evaluation-period-its-2026-diesel-gasoline-strategy-2026-12-22/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/energy/petrobras-extends-evaluation-period-its-2026-diesel-gasoline-strategy-2026-12-22/</guid>
+      <link>https://news.google.com/rss/articles/CBMivgFBVV95cUxQa2xYSUJiWEVKNGl0SWdPeHp5MDE5bzR6YkJUbXdhUlFNTHYyMlI4TEdadjZzcFctX041aUJVNDNVTE1ZcW5EOGFGelFjMmJrc1Vra0UyMTNPVEdEb0JOdURMNHMzLUpCNzc1d2I0OUR5bEVFMExYYm5BZzV5V0ZKNEg4YzAwNGoteXhKendrdEZUakR5cHNobS1KTXU5bzJsS3YyNVZOanlwRWZzcU4wVEg0QmhlUWE3bnQ4RjFB?oc=5</link>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMivgFBVV95cUxQa2xYSUJiWEVKNGl0SWdPeHp5MDE5bzR6YkJUbXdhUlFNTHYyMlI4TEdadjZzcFctX041aUJVNDNVTE1ZcW5EOGFGelFjMmJrc1Vra0UyMTNPVEdEb0JOdURMNHMzLUpCNzc1d2I0OUR5bEVFMExYYm5BZzV5V0ZKNEg4YzAwNGoteXhKendrdEZUakR5cHNobS1KTXU5bzJsS3YyNVZOanlwRWZzcU4wVEg0QmhlUWE3bnQ4RjFB?oc=5</guid>
       <pubDate>Tue, 22 Dec 2026 22:22:15 +0000</pubDate>
     </item>
     <item>
