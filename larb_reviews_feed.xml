@@ -5,7 +5,7 @@
     <link>https://lareviewofbooks.org/articles/reviews/</link>
     <description>Book reviews from the Los Angeles Review of Books.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 20:49:39 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 16:13:39 +0000</lastBuildDate>
     <atom:link href="https://lareviewofbooks.org/articles/reviews/" rel="self" type="application/rss+xml"/>
     <item>
       <title>Murky Effects</title>
@@ -13,6 +13,20 @@
       <guid isPermaLink="true">https://lareviewofbooks.org/article/gwendoline-riley-palm-house-friendship-london-novel-review/</guid>
       <description>A novel of desire and domestic disorder amid a disintegrating literary establishment.</description>
       <pubDate>Mon, 18 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Blood, Mud, and Microchip</title>
+      <link>https://lareviewofbooks.org/article/carolina-ebeid-hide-poetry-edward-salem-ana-mendieta/</link>
+      <guid isPermaLink="true">https://lareviewofbooks.org/article/carolina-ebeid-hide-poetry-edward-salem-ana-mendieta/</guid>
+      <description>Carolina Ebeid’s new collection expands the form of Ana Mendieta’s visual silueta work into the realm of lyric shapes and mind-blowing four-dollar words.</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Prisons of Emancipation</title>
+      <link>https://lareviewofbooks.org/article/public-access-afterworld-jane-schoenbrun-camp-miasma/</link>
+      <guid isPermaLink="true">https://lareviewofbooks.org/article/public-access-afterworld-jane-schoenbrun-camp-miasma/</guid>
+      <description>‘Public Access Afterworld’ gives Jane Schoenbrun a new form from which to resist form—the novel.</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>The Sinking Raft of Understanding</title>
@@ -29,6 +43,13 @@
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>California Sons: Miriam Pawel’s “The Browns of California”</title>
+      <link>https://lareviewofbooks.org/article/california-sons-miriam-pawels-the-browns-of-california/</link>
+      <guid isPermaLink="true">https://lareviewofbooks.org/article/california-sons-miriam-pawels-the-browns-of-california/</guid>
+      <description>Jake Wertz reviews “The Browns of California,” a four-generation biography of the Brown family and a portrait of the state they shaped.</description>
+      <pubDate>Wed, 17 Oct 2018 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Documentary After Representation</title>
       <link>https://lareviewofbooks.org/article/images-unrest-documentary-film-political-violence-lubecker-rugo/</link>
       <guid isPermaLink="true">https://lareviewofbooks.org/article/images-unrest-documentary-film-political-violence-lubecker-rugo/</guid>
@@ -41,13 +62,6 @@
       <guid isPermaLink="true">https://lareviewofbooks.org/article/middle-slope-lindsay-turner-poetry-uncanny-richie-hofmann/</guid>
       <description>Lindsay Turner paints wintry landscapes marked by violence, clarity, and disappearance in her new poetry collection.</description>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>California Sons: Miriam Pawel’s “The Browns of California”</title>
-      <link>https://lareviewofbooks.org/article/california-sons-miriam-pawels-the-browns-of-california/</link>
-      <guid isPermaLink="true">https://lareviewofbooks.org/article/california-sons-miriam-pawels-the-browns-of-california/</guid>
-      <description>Jake Wertz reviews “The Browns of California,” a four-generation biography of the Brown family and a portrait of the state they shaped.</description>
-      <pubDate>Wed, 17 Oct 2018 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>We’re Cooked</title>
@@ -90,20 +104,6 @@
       <guid isPermaLink="true">https://lareviewofbooks.org/article/the-bridge-colm-toibin-novel-progress-modernity-family/</guid>
       <description>Colm Tóibín’s new novel succeeds in dramatizing the uneven and limited effects of progress.</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Future Foreclosed</title>
-      <link>https://lareviewofbooks.org/article/chuck-wendig-calamities-novel-demon-capitalism-inheritance-nepo/</link>
-      <guid isPermaLink="true">https://lareviewofbooks.org/article/chuck-wendig-calamities-novel-demon-capitalism-inheritance-nepo/</guid>
-      <description>Chuck Wendig’s new novel suggests that the most frightening ghosts today may be the futures we did not choose but will nonetheless inherit.</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Extending Our Sense of the Real</title>
-      <link>https://lareviewofbooks.org/article/storytellers-reading-masterpieces-19th-century-fiction-michael-gorra/</link>
-      <guid isPermaLink="true">https://lareviewofbooks.org/article/storytellers-reading-masterpieces-19th-century-fiction-michael-gorra/</guid>
-      <description>Why we should all go back to reading 19th-century fiction.</description>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
