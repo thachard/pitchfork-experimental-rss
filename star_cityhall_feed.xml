@@ -5,7 +5,7 @@
     <link>https://www.thestar.com/news/gta/city-hall/</link>
     <description>City Hall coverage from the Toronto Star.</description>
     <language>en-ca</language>
-    <lastBuildDate>Tue, 29 Dec 2026 16:12:37 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 17:19:36 +0000</lastBuildDate>
     <atom:link href="https://www.thestar.com/news/gta/city-hall/" rel="self" type="application/rss+xml"/>
     <item>
       <title>Toronto’s mayor says the TTC could be forced to shut down two LRT lines. Can she do that?</title>
@@ -113,6 +113,13 @@
       <pubDate>Thu, 17 Dec 2026 19:09:46 +0000</pubDate>
     </item>
     <item>
+      <title>Man found dead in his apartment in Scarborough homicide, police say</title>
+      <link>https://www.thestar.com/news/gta/man-found-dead-in-his-apartment-saturday-in-scarborough-homicide-police-say/article_826cacc5-a3c7-418c-b74b-804894f3174d.html</link>
+      <guid isPermaLink="true">https://www.thestar.com/news/gta/man-found-dead-in-his-apartment-saturday-in-scarborough-homicide-police-say/article_826cacc5-a3c7-418c-b74b-804894f3174d.html</guid>
+      <description></description>
+      <pubDate>Tue, 29 Dec 2026 12:16:59 +0000</pubDate>
+    </item>
+    <item>
       <title>A new mom in Toronto got to a ‘very dark’ place. This is what lifted her out of it</title>
       <link>https://www.thestar.com/news/gta/a-new-mom-in-toronto-got-to-a-very-dark-place-this-is-what-lifted-her-out-of-it/article_8fa9dc03-4c4b-49b9-8597-f198f5f7a386.html</link>
       <guid isPermaLink="true">https://www.thestar.com/news/gta/a-new-mom-in-toronto-got-to-a-very-dark-place-this-is-what-lifted-her-out-of-it/article_8fa9dc03-4c4b-49b9-8597-f198f5f7a386.html</guid>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://www.thestar.com/news/gta/hundreds-rally-outside-u-s-consulate-in-toronto-following-airstrikes-on-cuba/article_2ecde19a-4848-4523-8b2b-903f0c53a22b.html</guid>
       <description></description>
       <pubDate>Tue, 29 Dec 2026 10:50:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>Firefighter injured in four-alarm blaze above restaurant near Broadview and Danforth</title>
-      <link>https://www.thestar.com/news/gta/firefighter-injured-in-three-alarm-blaze-above-restaurant-near-broadview-and-danforth/article_91166d4e-8d38-40fa-ac42-2ace8eb438ee.html</link>
-      <guid isPermaLink="true">https://www.thestar.com/news/gta/firefighter-injured-in-three-alarm-blaze-above-restaurant-near-broadview-and-danforth/article_91166d4e-8d38-40fa-ac42-2ace8eb438ee.html</guid>
-      <description></description>
-      <pubDate>Mon, 28 Dec 2026 20:02:19 +0000</pubDate>
     </item>
   </channel>
 </rss>
