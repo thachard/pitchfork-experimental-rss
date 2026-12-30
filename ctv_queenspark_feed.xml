@@ -5,13 +5,20 @@
     <link>https://www.ctvnews.ca/toronto/politics/queens-park/</link>
     <description>Queen's Park coverage from CTV News Toronto.</description>
     <language>en-ca</language>
-    <lastBuildDate>Tue, 29 Dec 2026 17:57:08 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 16:03:30 +0000</lastBuildDate>
     <atom:link href="https://www.ctvnews.ca/toronto/politics/queens-park/" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Ontario trade minister to spend most of January in U.S. for tariff talks</title>
+      <link>https://www.ctvnews.ca/northern-ontario/article/ontario-trade-minister-to-spend-most-of-january-in-us-for-tariff-talks/</link>
+      <guid isPermaLink="true">https://www.ctvnews.ca/northern-ontario/article/ontario-trade-minister-to-spend-most-of-january-in-us-for-tariff-talks/</guid>
+      <description>Video</description>
+      <pubDate>Wed, 30 Dec 2026 02:38:12 +0000</pubDate>
+    </item>
     <item>
       <title>A wave of local moratoriums is testing Ontario&apos;s AI data centre push</title>
       <link>https://www.ctvnews.ca/toronto/local/hamilton/article/a-wave-of-local-moratoriums-is-testing-ontarios-ai-data-centre-push/</link>
       <guid isPermaLink="true">https://www.ctvnews.ca/toronto/local/hamilton/article/a-wave-of-local-moratoriums-is-testing-ontarios-ai-data-centre-push/</guid>
-      <description></description>
+      <description>Nick Tsergas came home with his asthma flaring, took off the N95 face mask he’d worn against the wildfire smoke turning Hamilton’s sky orange and opened his inbox.</description>
       <pubDate>Sun, 27 Dec 2026 02:25:44 +0000</pubDate>
     </item>
     <item>
@@ -104,13 +111,6 @@
       <guid isPermaLink="true">https://www.ctvnews.ca/toronto/politics/queens-park/article/ontario-career-colleges-worry-about-proposed-osap-ban-on-online-programs/</guid>
       <description>Ontario is moving to prevent online-only career college programs from being eligible for student financial aid in an effort to limit opportunities for fraud, but some colleges worry that will also limit opportunities for students in remote communities or juggling family responsibilities.</description>
       <pubDate>Mon, 14 Dec 2026 11:38:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ontario&apos;s consumption site buffer deemed unconstitutional, province to appeal</title>
-      <link>https://www.ctvnews.ca/toronto/politics/queens-park/article/ontarios-consumption-site-buffer-deemed-unconstitutional-province-to-appeal/</link>
-      <guid isPermaLink="true">https://www.ctvnews.ca/toronto/politics/queens-park/article/ontarios-consumption-site-buffer-deemed-unconstitutional-province-to-appeal/</guid>
-      <description>An Ontario judge has declared the province’s ban on supervised consumption sites that are within 200 metres of schools and daycares to be unconstitutional.</description>
-      <pubDate>Sat, 12 Dec 2026 20:29:16 +0000</pubDate>
     </item>
   </channel>
 </rss>

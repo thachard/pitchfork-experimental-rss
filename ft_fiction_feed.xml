@@ -5,8 +5,22 @@
     <link>https://www.ft.com/fiction</link>
     <description>Fiction reviews and articles from the Financial Times.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 29 Dec 2026 17:56:43 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 16:02:52 +0000</lastBuildDate>
     <atom:link href="https://www.ft.com/fiction" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Murmurs from the Hills by Scholastique Mukasonga — tales from Rwanda’s rich past</title>
+      <link>https://www.ft.com/content/38139f5c-8520-4792-972b-06fc17c04632</link>
+      <guid isPermaLink="true">https://www.ft.com/content/38139f5c-8520-4792-972b-06fc17c04632</guid>
+      <description>The prizewinning author weaves together memoir, fiction and legends to explore her native country’s story</description>
+      <pubDate>Wed, 30 Dec 2026 12:00:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>What to read in 2027</title>
+      <link>https://www.ft.com/content/69ac5872-84d9-4483-90d6-7b8e3a11c6f6?syn-25a6b1a6=1</link>
+      <guid isPermaLink="true">https://www.ft.com/content/69ac5872-84d9-4483-90d6-7b8e3a11c6f6?syn-25a6b1a6=1</guid>
+      <description>From politics to Proust, super-prime to seaweed, plus the pick of fiction — here are just some of the titles to look out for in the new year</description>
+      <pubDate>Wed, 30 Dec 2026 05:00:07 +0000</pubDate>
+    </item>
     <item>
       <title>Adrian Tchaikovsky, tentacled monsters and a dash of body horror — our pick of the best sci-fi</title>
       <link>https://www.ft.com/content/8813396b-bdc0-42f8-acd5-cca2adae64ac</link>
@@ -167,20 +181,6 @@
       <guid isPermaLink="true">https://www.ft.com/content/df45b2ce-d36c-407c-acdf-68fb7d34f916</guid>
       <description>Barry Forshaw and Adam LeBor select their must-read titles</description>
       <pubDate>Mon, 16 Nov 2026 05:00:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>Amazons — Don DeLillo’s puckish ice hockey fable</title>
-      <link>https://www.ft.com/content/8d6e605d-d395-4d07-9905-17a8b826fe02</link>
-      <guid isPermaLink="true">https://www.ft.com/content/8d6e605d-d395-4d07-9905-17a8b826fe02</guid>
-      <description>The American novelist’s unlikely sex comedy, written under a pseudonym in 1980, has been reissued after the success of steamy TV hit ‘Heated Rivalry’</description>
-      <pubDate>Sat, 14 Nov 2026 05:00:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>The biting short stories and stormy love letters of Ingeborg Bachmann</title>
-      <link>https://www.ft.com/content/6366399d-2544-4a1d-a62c-d7ddec27a9e9</link>
-      <guid isPermaLink="true">https://www.ft.com/content/6366399d-2544-4a1d-a62c-d7ddec27a9e9</guid>
-      <description>Two new collections showcase the work of the Austrian author, along with her turbulent postwar correspondence with Swiss writer Max Frisch</description>
-      <pubDate>Fri, 13 Nov 2026 05:00:08 +0000</pubDate>
     </item>
   </channel>
 </rss>
