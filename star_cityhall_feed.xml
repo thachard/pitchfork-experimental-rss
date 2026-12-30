@@ -5,7 +5,7 @@
     <link>https://www.thestar.com/news/gta/city-hall/</link>
     <description>City Hall coverage from the Toronto Star.</description>
     <language>en-ca</language>
-    <lastBuildDate>Wed, 30 Dec 2026 16:02:56 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 17:08:36 +0000</lastBuildDate>
     <atom:link href="https://www.thestar.com/news/gta/city-hall/" rel="self" type="application/rss+xml"/>
     <item>
       <title>Toronto’s mayor says the TTC could be forced to shut down two LRT lines. Can she do that?</title>
@@ -113,6 +113,13 @@
       <pubDate>Thu, 17 Dec 2026 19:09:46 +0000</pubDate>
     </item>
     <item>
+      <title>Toronto police investigating attempted break-and-enter at Prada store in Yorkville</title>
+      <link>https://www.thestar.com/news/gta/toronto-police-investigating-attempted-break-and-enter-at-prada-store-in-yorkville/article_d7bc0f9f-91e9-4304-b986-d67b5d63d758.html</link>
+      <guid isPermaLink="true">https://www.thestar.com/news/gta/toronto-police-investigating-attempted-break-and-enter-at-prada-store-in-yorkville/article_d7bc0f9f-91e9-4304-b986-d67b5d63d758.html</guid>
+      <description></description>
+      <pubDate>Wed, 30 Dec 2026 11:13:49 +0000</pubDate>
+    </item>
+    <item>
       <title>TTC suspends service on Finch West LRT due to power issue, shuttle buses running</title>
       <link>https://www.thestar.com/news/gta/ttc-suspends-service-on-finch-west-lrt-due-to-power-issue-shuttle-buses-running/article_150a35b2-cfee-4318-b984-90f012043247.html</link>
       <guid isPermaLink="true">https://www.thestar.com/news/gta/ttc-suspends-service-on-finch-west-lrt-due-to-power-issue-shuttle-buses-running/article_150a35b2-cfee-4318-b984-90f012043247.html</guid>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://www.thestar.com/news/gta/one-person-arrested-at-rally-for-cuba-outside-u-s-consulate-monday/article_76a4f33c-d81b-4170-af7e-9875e166bca9.html</guid>
       <description></description>
       <pubDate>Tue, 29 Dec 2026 16:40:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>Man found dead in his apartment in Scarborough homicide, police say</title>
-      <link>https://www.thestar.com/news/gta/man-found-dead-in-his-apartment-saturday-in-scarborough-homicide-police-say/article_826cacc5-a3c7-418c-b74b-804894f3174d.html</link>
-      <guid isPermaLink="true">https://www.thestar.com/news/gta/man-found-dead-in-his-apartment-saturday-in-scarborough-homicide-police-say/article_826cacc5-a3c7-418c-b74b-804894f3174d.html</guid>
-      <description></description>
-      <pubDate>Tue, 29 Dec 2026 18:10:05 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -5,8 +5,26 @@
     <link>https://www.reuters.com/business/</link>
     <description>Reuters Business news.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 16:07:54 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 17:13:21 +0000</lastBuildDate>
     <atom:link href="https://www.reuters.com/business/" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>SpaceX covertly used Anthropic AI to train Grok, New York Times reports</title>
+      <link>https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/</guid>
+      <pubDate>Wed, 30 Dec 2026 17:00:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>Kering CEO de Meo apologises after calling Gucci&apos;s top clients &apos;crazies&apos;</title>
+      <link>https://www.reuters.com/business/retail-consumer/gucci-ceo-regrets-choice-words-leaked-video-says-remarks-taken-out-context-2026-12-30/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/retail-consumer/gucci-ceo-regrets-choice-words-leaked-video-says-remarks-taken-out-context-2026-12-30/</guid>
+      <pubDate>Wed, 30 Dec 2026 16:29:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>From Gucci to Abercrombie, corporate bosses&apos; remarks that backfired</title>
+      <link>https://www.reuters.com/business/retail-consumer/gucci-abercrombie-corporate-bosses-remarks-that-backfired-2026-12-30/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/retail-consumer/gucci-abercrombie-corporate-bosses-remarks-that-backfired-2026-12-30/</guid>
+      <pubDate>Wed, 30 Dec 2026 16:22:21 +0000</pubDate>
+    </item>
     <item>
       <title>Anglo American to provide $100 million relief funding after Chile mine discharges</title>
       <link>https://www.reuters.com/business/environment/anglo-american-provide-100-million-relief-funding-after-chile-mine-discharges-2026-12-30/</link>
@@ -20,22 +38,10 @@
       <pubDate>Wed, 30 Dec 2026 15:27:29 +0000</pubDate>
     </item>
     <item>
-      <title>From Gucci to Abercrombie, corporate bosses&apos; remarks that backfired</title>
-      <link>https://www.reuters.com/business/retail-consumer/gucci-abercrombie-corporate-bosses-remarks-that-backfired-2026-12-30/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/retail-consumer/gucci-abercrombie-corporate-bosses-remarks-that-backfired-2026-12-30/</guid>
-      <pubDate>Wed, 30 Dec 2026 15:16:36 +0000</pubDate>
-    </item>
-    <item>
       <title>Icelandair exercises right to buy four additional Airbus A321XLR</title>
       <link>https://www.reuters.com/business/aerospace-defense/icelandair-exercises-right-buy-four-additional-airbus-a321xlr-2026-12-30/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/aerospace-defense/icelandair-exercises-right-buy-four-additional-airbus-a321xlr-2026-12-30/</guid>
       <pubDate>Wed, 30 Dec 2026 15:12:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>Kering shares hit after Gucci owner&apos;s CEO calls clients &apos;crazies&apos; to &apos;milk like cows&apos;</title>
-      <link>https://www.reuters.com/business/retail-consumer/gucci-ceo-regrets-choice-words-leaked-video-says-remarks-taken-out-context-2026-12-30/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/retail-consumer/gucci-ceo-regrets-choice-words-leaked-video-says-remarks-taken-out-context-2026-12-30/</guid>
-      <pubDate>Wed, 30 Dec 2026 15:02:21 +0000</pubDate>
     </item>
     <item>
       <title>Snap to pay up to $500 million, overhaul platform in US teen safety harm settlement</title>
@@ -86,18 +92,6 @@
       <pubDate>Wed, 30 Dec 2026 11:00:52 +0000</pubDate>
     </item>
     <item>
-      <title>German prosecutors intensify probe into suspected Russia-led arson plot</title>
-      <link>https://www.reuters.com/business/aerospace-defense/german-prosecutors-intensify-probe-into-suspected-russia-led-arson-plot-2026-12-30/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/aerospace-defense/german-prosecutors-intensify-probe-into-suspected-russia-led-arson-plot-2026-12-30/</guid>
-      <pubDate>Wed, 30 Dec 2026 10:52:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>SpaceX seeks US approval for Lunarlink satellite network around moon</title>
-      <link>https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/</guid>
-      <pubDate>Wed, 30 Dec 2026 07:18:30 +0000</pubDate>
-    </item>
-    <item>
       <title>Moderna avoids $1.3 billion payout in COVID vaccine patent case</title>
       <link>https://www.reuters.com/business/healthcare-pharmaceuticals/moderna-wins-us-appeal-avoids-13-billion-payment-arbutus-patent-settlement-2026-12-29/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/healthcare-pharmaceuticals/moderna-wins-us-appeal-avoids-13-billion-payment-arbutus-patent-settlement-2026-12-29/</guid>
@@ -146,6 +140,12 @@
       <pubDate>Tue, 29 Dec 2026 16:43:16 +0000</pubDate>
     </item>
     <item>
+      <title>SpaceX seeks US approval for Lunarlink satellite network around moon</title>
+      <link>https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/</guid>
+      <pubDate>Tue, 29 Dec 2026 16:24:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Equities end lower as AI worries, rising yields stir caution</title>
       <link>https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/</guid>
@@ -177,8 +177,8 @@
     </item>
     <item>
       <title>China&apos;s JD in talks to buy minority stake in Brazil&apos;s Magazine Luiza, Valor reports</title>
-      <link>https://news.google.com/rss/articles/CBMizAFBVV95cUxPalpYS2dCbTJVeVFTV2YtakNreElOS1JrbXEzLVk1VHR0ZVladXN1cXJ2eUxialNQU1otN1l4MmVXZ2xjdzl5RWJfSzhoSVNCUHNBNF9jdmZfN3V4bUlrMG9sZi1tVU8tY0hidHVkbkVyWEdscG52N2QyRXlRdjNFZnlKYjd6TGExb1hzTlVsN0VFNE5XTnUtY2d0WEd0RlhyZHpwd2ZZa3N2UzRBdlo4RC1ZU0RoejVZS00xV2ZaelRBSzR5MzlCR1ppRE8?oc=5</link>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMizAFBVV95cUxPalpYS2dCbTJVeVFTV2YtakNreElOS1JrbXEzLVk1VHR0ZVladXN1cXJ2eUxialNQU1otN1l4MmVXZ2xjdzl5RWJfSzhoSVNCUHNBNF9jdmZfN3V4bUlrMG9sZi1tVU8tY0hidHVkbkVyWEdscG52N2QyRXlRdjNFZnlKYjd6TGExb1hzTlVsN0VFNE5XTnUtY2d0WEd0RlhyZHpwd2ZZa3N2UzRBdlo4RC1ZU0RoejVZS00xV2ZaelRBSzR5MzlCR1ppRE8?oc=5</guid>
+      <link>https://www.reuters.com/business/retail-consumer/chinas-jd-talks-buy-minority-stake-brazils-magazine-luiza-valor-reports-2026-12-28/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/retail-consumer/chinas-jd-talks-buy-minority-stake-brazils-magazine-luiza-valor-reports-2026-12-28/</guid>
       <pubDate>Mon, 28 Dec 2026 20:07:10 +0000</pubDate>
     </item>
     <item>
@@ -327,8 +327,8 @@
     </item>
     <item>
       <title>US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation</title>
-      <link>https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/</guid>
+      <link>https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNVJaWkQ4Njh4ZUpDMWc2dk02XzJpbjRqVFhPQkpIeGJXc0JCcldfWm5XRzQ5WXpiaGIxUTJfNklZMHhaakFkYXJsQW9nZ1IwemktTG9xWFhxS2E2eW5OUzRKNmtZZHpPUU9NNW5GYzVmbEt5R3owUkdmZTgweGxZOS1mQmc0ekYxVzl3MngzcGhYRExjQ3pwa21FaUVCS1hwQ1JSZTVPTHpIWldfVFhXM3ZUS1ZnM2ZiWUVlUDRyb2lFT01UYWRoSA?oc=5</link>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNVJaWkQ4Njh4ZUpDMWc2dk02XzJpbjRqVFhPQkpIeGJXc0JCcldfWm5XRzQ5WXpiaGIxUTJfNklZMHhaakFkYXJsQW9nZ1IwemktTG9xWFhxS2E2eW5OUzRKNmtZZHpPUU9NNW5GYzVmbEt5R3owUkdmZTgweGxZOS1mQmc0ekYxVzl3MngzcGhYRExjQ3pwa21FaUVCS1hwQ1JSZTVPTHpIWldfVFhXM3ZUS1ZnM2ZiWUVlUDRyb2lFT01UYWRoSA?oc=5</guid>
       <pubDate>Wed, 23 Dec 2026 18:02:20 +0000</pubDate>
     </item>
     <item>
@@ -336,18 +336,6 @@
       <link>https://www.reuters.com/business/aerospace-defense/quantum-systems-co-founder-seibel-become-chairman-steps-down-ceo-2026-12-23/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/aerospace-defense/quantum-systems-co-founder-seibel-become-chairman-steps-down-ceo-2026-12-23/</guid>
       <pubDate>Wed, 23 Dec 2026 17:56:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>US crude stocks, gasoline and distillate inventories rise, the EIA says</title>
-      <link>https://www.reuters.com/business/energy/us-crude-stocks-gasoline-distillate-inventories-rise-eia-says-2026-12-23/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/energy/us-crude-stocks-gasoline-distillate-inventories-rise-eia-says-2026-12-23/</guid>
-      <pubDate>Wed, 23 Dec 2026 16:54:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>Poland&apos;s Nitro-Chem cannot boost TNT output, CEO says after blast in Serbia</title>
-      <link>https://www.reuters.com/business/aerospace-defense/polands-nitro-chem-cannot-boost-tnt-output-ceo-says-after-blast-serbia-2026-12-23/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/aerospace-defense/polands-nitro-chem-cannot-boost-tnt-output-ceo-says-after-blast-serbia-2026-12-23/</guid>
-      <pubDate>Wed, 23 Dec 2026 16:39:01 +0000</pubDate>
     </item>
   </channel>
 </rss>
