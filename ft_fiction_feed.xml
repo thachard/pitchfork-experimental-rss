@@ -5,8 +5,22 @@
     <link>https://www.ft.com/fiction</link>
     <description>Fiction reviews and articles from the Financial Times.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 30 Dec 2026 17:39:51 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:58:00 +0000</lastBuildDate>
     <atom:link href="https://www.ft.com/fiction" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The best books of the week</title>
+      <link>https://www.ft.com/content/19b2cbcf-4db2-4f7c-ba36-94270de66989</link>
+      <guid isPermaLink="true">https://www.ft.com/content/19b2cbcf-4db2-4f7c-ba36-94270de66989</guid>
+      <description>The top titles to look forward to in 2027, plus reviews of the life of a pioneering Indian PM, Donald Antrim’s first novel in 25 years, tales of survival from Hungary and Rwanda, the truth about pornography — and the best of current sci-fi</description>
+      <pubDate>Thu, 31 Dec 2026 12:44:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>My Eliot by Donald Antrim — of possums and psychoactive parsnips</title>
+      <link>https://www.ft.com/content/a3583a42-3434-49d8-be48-3bb607407b79</link>
+      <guid isPermaLink="true">https://www.ft.com/content/a3583a42-3434-49d8-be48-3bb607407b79</guid>
+      <description>Antrim’s first novel in 25 years starts as a surreal knockabout farce and ends as a comforting allegory of surviving mental illness</description>
+      <pubDate>Thu, 31 Dec 2026 12:00:08 +0000</pubDate>
+    </item>
     <item>
       <title>Murmurs from the Hills by Scholastique Mukasonga — tales from Rwanda’s rich past</title>
       <link>https://www.ft.com/content/38139f5c-8520-4792-972b-06fc17c04632</link>
@@ -41,13 +55,6 @@
       <guid isPermaLink="true">https://www.ft.com/content/6782b229-aed1-4052-9703-8240fd9b6ae8</guid>
       <description>The Christmas matinee at the opera house, and backstage is busy with warm-ups, flower deliveries, costumes, greasepaint — and an unnervingly devoted fan</description>
       <pubDate>Sat, 19 Dec 2026 05:00:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>The best books of the week</title>
-      <link>https://www.ft.com/content/19b2cbcf-4db2-4f7c-ba36-94270de66989</link>
-      <guid isPermaLink="true">https://www.ft.com/content/19b2cbcf-4db2-4f7c-ba36-94270de66989</guid>
-      <description>From Agatha Christie and Edward Hopper to the AI boom’s thirst for data. Plus: case studies of financial inequality, Dawn Powell reissued, fiction by Peter Stamm and Mary Lawson — and Adam LeBor’s pick of spy thrillers</description>
-      <pubDate>Fri, 11 Dec 2026 13:20:35 +0000</pubDate>
     </item>
     <item>
       <title>Solace in Winter — Mary Lawson’s novel of human warmth in a cold climate</title>
@@ -174,13 +181,6 @@
       <guid isPermaLink="true">https://www.ft.com/content/46f8f820-212e-4710-a1cb-731776a94cc9?syn-25a6b1a6=1</guid>
       <description>Carl Wilkinson and Suzi Feay select their must-read titles</description>
       <pubDate>Tue, 17 Nov 2026 12:00:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>The best crime and thrillers to read this year</title>
-      <link>https://www.ft.com/content/df45b2ce-d36c-407c-acdf-68fb7d34f916</link>
-      <guid isPermaLink="true">https://www.ft.com/content/df45b2ce-d36c-407c-acdf-68fb7d34f916</guid>
-      <description>Barry Forshaw and Adam LeBor select their must-read titles</description>
-      <pubDate>Mon, 16 Nov 2026 05:00:03 +0000</pubDate>
     </item>
   </channel>
 </rss>
