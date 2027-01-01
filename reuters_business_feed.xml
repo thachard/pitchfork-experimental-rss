@@ -5,8 +5,20 @@
     <link>https://www.reuters.com/business/</link>
     <description>Reuters Business news.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 16:25:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 17:35:21 +0000</lastBuildDate>
     <atom:link href="https://www.reuters.com/business/" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site</title>
+      <link>https://www.reuters.com/business/environment/deep-snow-bad-weather-hamper-rescue-efforts-indian-kashmir-avalanche-site-2027-01-01/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/environment/deep-snow-bad-weather-hamper-rescue-efforts-indian-kashmir-avalanche-site-2027-01-01/</guid>
+      <pubDate>Fri, 01 Jan 2027 17:06:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>Cuba says drones built at bombed military site were strictly for defense</title>
+      <link>https://www.reuters.com/business/aerospace-defense/cuba-says-drones-built-bombed-military-site-were-strictly-defense-2027-01-01/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/aerospace-defense/cuba-says-drones-built-bombed-military-site-were-strictly-defense-2027-01-01/</guid>
+      <pubDate>Fri, 01 Jan 2027 16:35:36 +0000</pubDate>
+    </item>
     <item>
       <title>Britain becomes first in Europe to enforce generational tobacco sales ban</title>
       <link>https://www.reuters.com/business/healthcare-pharmaceuticals/britain-becomes-first-europe-enforce-generational-tobacco-sales-ban-2027-01-01/</link>
@@ -18,12 +30,6 @@
       <link>https://www.reuters.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-2027-01-01/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-2027-01-01/</guid>
       <pubDate>Fri, 01 Jan 2027 14:07:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site</title>
-      <link>https://www.reuters.com/business/environment/deep-snow-bad-weather-hamper-rescue-efforts-indian-kashmir-avalanche-site-2027-01-01/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/environment/deep-snow-bad-weather-hamper-rescue-efforts-indian-kashmir-avalanche-site-2027-01-01/</guid>
-      <pubDate>Fri, 01 Jan 2027 12:38:32 +0000</pubDate>
     </item>
     <item>
       <title>Prolonged winter storm drenches California on New Year&apos;s Day</title>
@@ -50,18 +56,6 @@
       <pubDate>Fri, 01 Jan 2027 10:27:14 +0000</pubDate>
     </item>
     <item>
-      <title>US intelligence has not found that Cuba is developing missiles cited by Trump, sources say</title>
-      <link>https://www.reuters.com/business/aerospace-defense/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-2026-12-31/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/aerospace-defense/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-2026-12-31/</guid>
-      <pubDate>Fri, 01 Jan 2027 08:42:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>Some loyal Gucci customers shun brand as company stands by CEO</title>
-      <link>https://www.reuters.com/business/retail-consumer/some-loyal-gucci-customers-shun-brand-company-stands-by-ceo-2026-12-31/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/retail-consumer/some-loyal-gucci-customers-shun-brand-company-stands-by-ceo-2026-12-31/</guid>
-      <pubDate>Fri, 01 Jan 2027 08:01:25 +0000</pubDate>
-    </item>
-    <item>
       <title>TotalEnergies to invest another $166 million in JV with India&apos;s Adani Green</title>
       <link>https://www.reuters.com/business/energy/totalenergies-invest-another-166-million-jv-with-indias-adani-green-2027-01-01/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/energy/totalenergies-invest-another-166-million-jv-with-indias-adani-green-2027-01-01/</guid>
@@ -78,12 +72,6 @@
       <link>https://www.reuters.com/business/sp-500-advances-2026-despite-losses-final-four-months-2026-12-31/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/sp-500-advances-2026-despite-losses-final-four-months-2026-12-31/</guid>
       <pubDate>Thu, 31 Dec 2026 23:47:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>FAA finalizes deal for potential stake in AI startup Air Space Intelligence</title>
-      <link>https://www.reuters.com/business/aerospace-defense/faa-finalizes-deal-potential-10-stake-ai-startup-air-space-intelligence-wsj-2026-12-31/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/aerospace-defense/faa-finalizes-deal-potential-10-stake-ai-startup-air-space-intelligence-wsj-2026-12-31/</guid>
-      <pubDate>Thu, 31 Dec 2026 20:26:07 +0000</pubDate>
     </item>
     <item>
       <title>Oil top gainer among commodities in 2026, precious metals take a beating</title>
@@ -116,6 +104,12 @@
       <pubDate>Thu, 31 Dec 2026 16:58:15 +0000</pubDate>
     </item>
     <item>
+      <title>Some loyal Gucci customers shun brand as company stands by CEO</title>
+      <link>https://www.reuters.com/business/retail-consumer/some-loyal-gucci-customers-shun-brand-company-stands-by-ceo-2026-12-31/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/retail-consumer/some-loyal-gucci-customers-shun-brand-company-stands-by-ceo-2026-12-31/</guid>
+      <pubDate>Thu, 31 Dec 2026 15:55:00 +0000</pubDate>
+    </item>
+    <item>
       <title>WHO says household contact of MERS patient in China tests positive</title>
       <link>https://www.reuters.com/business/healthcare-pharmaceuticals/who-says-household-contact-mers-patient-china-tests-positive-2026-12-31/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/healthcare-pharmaceuticals/who-says-household-contact-mers-patient-china-tests-positive-2026-12-31/</guid>
@@ -126,6 +120,12 @@
       <link>https://www.reuters.com/business/environment/dozens-feared-buried-under-avalanche-indian-kashmir-official-says-2026-12-31/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/environment/dozens-feared-buried-under-avalanche-indian-kashmir-official-says-2026-12-31/</guid>
       <pubDate>Thu, 31 Dec 2026 13:38:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>Kering CEO de Meo apologises after calling Gucci&apos;s top clients &apos;crazies&apos;</title>
+      <link>https://www.reuters.com/business/retail-consumer/gucci-ceo-regrets-choice-words-leaked-video-says-remarks-taken-out-context-2026-12-30/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/retail-consumer/gucci-ceo-regrets-choice-words-leaked-video-says-remarks-taken-out-context-2026-12-30/</guid>
+      <pubDate>Thu, 31 Dec 2026 11:57:25 +0000</pubDate>
     </item>
     <item>
       <title>Oil prices seen easing in 2027 as supply set to grow</title>
@@ -146,10 +146,16 @@
       <pubDate>Thu, 31 Dec 2026 07:41:00 +0000</pubDate>
     </item>
     <item>
+      <title>US intelligence has not found that Cuba is developing missiles cited by Trump, sources say</title>
+      <link>https://www.reuters.com/business/aerospace-defense/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-2026-12-31/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/aerospace-defense/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-2026-12-31/</guid>
+      <pubDate>Thu, 31 Dec 2026 05:32:00 +0000</pubDate>
+    </item>
+    <item>
       <title>China&apos;s consumer subsidy boom fades, leaving demand problem unsolved</title>
       <link>https://www.reuters.com/business/autos-transportation/chinas-consumer-subsidy-boom-fades-leaving-demand-problem-unsolved-2026-12-31/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/autos-transportation/chinas-consumer-subsidy-boom-fades-leaving-demand-problem-unsolved-2026-12-31/</guid>
-      <pubDate>Thu, 31 Dec 2026 03:38:42 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 03:35:00 +0000</pubDate>
     </item>
     <item>
       <title>Oil surges 7% as Trump weighs resuming Iran strikes</title>
@@ -165,8 +171,8 @@
     </item>
     <item>
       <title>After weeks of speculation, NSA identifies vulnerable cryptographic algorithms</title>
-      <link>https://news.google.com/rss/articles/CBMixgFBVV95cUxNSTBJX2ZXMGRDYXhKYzdJbGZqUHYxdDlpb083cVZNVWlSRzlObWltOVRjam5wVW1NYmZiWTRlZFRUUnRkQ1E0S3dCalJOa3c2M0R0VnhsSlJ5YWloeTFBSnNFd2JsSnFrUUNGczJuNjhkN01fSDNfN0JMU1hpZGQwbmZPYWoxOEVfWWF4dGlKYWFZQjlSekRrT3J0LWdaaTBqSklEWHBKdDB4WEJ0WW9pNWZ6VlVKU3IzQ3pFQUJSMUxIelQ2R1E?oc=5</link>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMixgFBVV95cUxNSTBJX2ZXMGRDYXhKYzdJbGZqUHYxdDlpb083cVZNVWlSRzlObWltOVRjam5wVW1NYmZiWTRlZFRUUnRkQ1E0S3dCalJOa3c2M0R0VnhsSlJ5YWloeTFBSnNFd2JsSnFrUUNGczJuNjhkN01fSDNfN0JMU1hpZGQwbmZPYWoxOEVfWWF4dGlKYWFZQjlSekRrT3J0LWdaaTBqSklEWHBKdDB4WEJ0WW9pNWZ6VlVKU3IzQ3pFQUJSMUxIelQ2R1E?oc=5</guid>
+      <link>https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:00 +0000</pubDate>
     </item>
     <item>
@@ -224,34 +230,16 @@
       <pubDate>Wed, 30 Dec 2026 11:10:59 +0000</pubDate>
     </item>
     <item>
-      <title>Kering CEO de Meo apologises after calling Gucci&apos;s top clients &apos;crazies&apos;</title>
-      <link>https://www.reuters.com/business/retail-consumer/gucci-ceo-regrets-choice-words-leaked-video-says-remarks-taken-out-context-2026-12-30/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/retail-consumer/gucci-ceo-regrets-choice-words-leaked-video-says-remarks-taken-out-context-2026-12-30/</guid>
-      <pubDate>Wed, 30 Dec 2026 07:34:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Canada&apos;s New Stratus Energy secures majority stakes in two Venezuela oil contracts</title>
       <link>https://www.reuters.com/business/energy/canadas-new-stratus-energy-secures-majority-stakes-two-venezuela-oil-contracts-2026-12-29/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/energy/canadas-new-stratus-energy-secures-majority-stakes-two-venezuela-oil-contracts-2026-12-29/</guid>
       <pubDate>Tue, 29 Dec 2026 20:01:44 +0000</pubDate>
     </item>
     <item>
-      <title>US CDC reports 23rd measles-related death in 2026</title>
-      <link>https://www.reuters.com/business/healthcare-pharmaceuticals/us-cdc-reports-23-measles-related-deaths-2026-2026-12-29/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/healthcare-pharmaceuticals/us-cdc-reports-23-measles-related-deaths-2026-2026-12-29/</guid>
-      <pubDate>Tue, 29 Dec 2026 19:35:22 +0000</pubDate>
-    </item>
-    <item>
       <title>Two LNG tankers change course away from Florida Straits after US strikes on Cuba, data shows</title>
       <link>https://www.reuters.com/business/energy/two-lng-tankers-change-course-away-florida-straits-after-us-strikes-cuba-data-2026-12-29/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/energy/two-lng-tankers-change-course-away-florida-straits-after-us-strikes-cuba-data-2026-12-29/</guid>
       <pubDate>Tue, 29 Dec 2026 18:57:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>Brazil&apos;s CSN seeks to secure loan of around $1 billion tied to sale of cement unit, sources say</title>
-      <link>https://www.reuters.com/business/brazils-csn-seeks-secure-loan-around-1-billion-tied-sale-cement-unit-sources-say-2026-12-29/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/brazils-csn-seeks-secure-loan-around-1-billion-tied-sale-cement-unit-sources-say-2026-12-29/</guid>
-      <pubDate>Tue, 29 Dec 2026 18:37:43 +0000</pubDate>
     </item>
     <item>
       <title>Ukrainian foreign minister says agreement reached to secure new air defence interceptors</title>
@@ -320,6 +308,12 @@
       <pubDate>Mon, 28 Dec 2026 16:35:10 +0000</pubDate>
     </item>
     <item>
+      <title>Commerzbank raises concerns about UniCredit&apos;s proposal for new supervisory board</title>
+      <link>https://www.reuters.com/business/finance/commerzbank-raises-concerns-about-unicredits-proposal-new-supervisory-board-2026-12-28/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/finance/commerzbank-raises-concerns-about-unicredits-proposal-new-supervisory-board-2026-12-28/</guid>
+      <pubDate>Mon, 28 Dec 2026 16:11:44 +0000</pubDate>
+    </item>
+    <item>
       <title>US equity funds record their largest weekly inflow in five weeks</title>
       <link>https://www.reuters.com/business/us-equity-funds-record-their-largest-weekly-inflow-five-weeks-2026-12-28/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/us-equity-funds-record-their-largest-weekly-inflow-five-weeks-2026-12-28/</guid>
@@ -338,16 +332,16 @@
       <pubDate>Sun, 27 Dec 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Musk says SpaceX will transfer two shares to claimed US child accounts</title>
-      <link>https://www.reuters.com/business/media-telecom/musk-says-spacex-will-transfer-two-shares-claimed-us-child-accounts-2026-12-27/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/media-telecom/musk-says-spacex-will-transfer-two-shares-claimed-us-child-accounts-2026-12-27/</guid>
-      <pubDate>Sun, 27 Dec 2026 02:34:15 +0000</pubDate>
-    </item>
-    <item>
       <title>Why fire departments are waiting years for new trucks</title>
       <link>https://www.reuters.com/business/autos-transportation/us-fire-truck-maker-struggles-clear-backlog-despite-expansion-2026-12-26/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/autos-transportation/us-fire-truck-maker-struggles-clear-backlog-despite-expansion-2026-12-26/</guid>
       <pubDate>Sat, 26 Dec 2026 19:03:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>Magnitude 5.5 earthquake strikes Minahasa, Sulawesi in Indonesia</title>
+      <link>https://www.reuters.com/business/environment/magnitude-55-earthquake-strikes-minahasa-sulawesi-indonesia-2026-12-25/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/environment/magnitude-55-earthquake-strikes-minahasa-sulawesi-indonesia-2026-12-25/</guid>
+      <pubDate>Fri, 25 Dec 2026 22:15:55 +0000</pubDate>
     </item>
     <item>
       <title>Latest Finance News | Today&apos;s Top Headlines</title>
