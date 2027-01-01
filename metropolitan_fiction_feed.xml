@@ -5,8 +5,15 @@
     <link>https://www.metropolitanreview.org/t/fiction</link>
     <description>Fiction reviews from The Metropolitan Review.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 17:31:55 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 18:10:48 +0000</lastBuildDate>
     <atom:link href="https://www.metropolitanreview.org/feed" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Dystopia Might Set Us Free</title>
+      <link>https://www.metropolitanreview.org/p/dystopia-might-set-us-free</link>
+      <guid isPermaLink="true">https://www.metropolitanreview.org/p/dystopia-might-set-us-free</guid>
+      <description>On Esther Yi&amp;#8217;s &amp;#8216;To God&amp;#8217;</description>
+      <pubDate>Fri, 01 Jan 2027 18:07:11 +0000</pubDate>
+    </item>
     <item>
       <title>When is a Schopenhauer not a Schopenhauer?</title>
       <link>https://www.metropolitanreview.org/p/when-is-a-schopenhauer-not-a-schopenhauer</link>
@@ -34,13 +41,6 @@
       <guid isPermaLink="true">https://www.metropolitanreview.org/p/a-dungeon-of-literature</guid>
       <description>On Matt Dinniman&amp;#8217;s &amp;#8216;Dungeon Crawler Carl&amp;#8217;</description>
       <pubDate>Wed, 18 Nov 2026 19:21:55 +0000</pubDate>
-    </item>
-    <item>
-      <title>Is This How the World Ends?</title>
-      <link>https://www.metropolitanreview.org/p/is-this-how-the-world-ends</link>
-      <guid isPermaLink="true">https://www.metropolitanreview.org/p/is-this-how-the-world-ends</guid>
-      <description>On Robert Coover&amp;#8217;s &amp;#8216;The Brunist Day of Wrath&amp;#8217;</description>
-      <pubDate>Fri, 13 Nov 2026 15:39:17 +0000</pubDate>
     </item>
   </channel>
 </rss>

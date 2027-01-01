@@ -5,13 +5,19 @@
     <link>https://www.reuters.com/world/</link>
     <description>Reuters World news.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 17:34:15 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 18:13:13 +0000</lastBuildDate>
     <atom:link href="https://www.reuters.com/world/" rel="self" type="application/rss+xml"/>
     <item>
       <title>Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot</title>
       <link>https://www.reuters.com/world/middle-east/israeli-strikes-kill-nine-gaza-palestinian-health-officials-say-2027-01-01/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/middle-east/israeli-strikes-kill-nine-gaza-palestinian-health-officials-say-2027-01-01/</guid>
-      <pubDate>Fri, 01 Jan 2027 16:55:39 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 16:56:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>Historic election gains put new faces in power as Congress convenes</title>
+      <link>https://www.reuters.com/world/us/historic-election-gains-put-new-faces-power-congress-convenes-2027-01-01/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/us/historic-election-gains-put-new-faces-power-congress-convenes-2027-01-01/</guid>
+      <pubDate>Fri, 01 Jan 2027 14:42:32 +0000</pubDate>
     </item>
     <item>
       <title>Russia, Ukraine accuse each other of thousands of New Year truce violations</title>
@@ -50,12 +56,6 @@
       <pubDate>Fri, 01 Jan 2027 07:41:43 +0000</pubDate>
     </item>
     <item>
-      <title>Taiwan president says &apos;Taiwan is Taiwan, China is China&apos; after Trump remark</title>
-      <link>https://www.reuters.com/world/china/taiwan-president-says-taiwan-is-taiwan-china-is-china-after-trump-remark-2027-01-01/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/china/taiwan-president-says-taiwan-is-taiwan-china-is-china-after-trump-remark-2027-01-01/</guid>
-      <pubDate>Fri, 01 Jan 2027 03:05:02 +0000</pubDate>
-    </item>
-    <item>
       <title>Mary Bell, notorious British child killer, has died, BBC reports</title>
       <link>https://www.reuters.com/world/uk/mary-bell-notorious-british-child-killer-has-died-bbc-reports-2026-12-31/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/uk/mary-bell-notorious-british-child-killer-has-died-bbc-reports-2026-12-31/</guid>
@@ -80,12 +80,6 @@
       <pubDate>Thu, 31 Dec 2026 19:01:55 +0000</pubDate>
     </item>
     <item>
-      <title>Trump signs legislation to ban Chinese cars through at least 2042</title>
-      <link>https://www.reuters.com/world/us/trump-signs-legislation-ban-chinese-cars-through-least-2042-2026-12-31/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/us/trump-signs-legislation-ban-chinese-cars-through-least-2042-2026-12-31/</guid>
-      <pubDate>Thu, 31 Dec 2026 18:45:41 +0000</pubDate>
-    </item>
-    <item>
       <title>Wars, hacks and the AI race top investors&apos; 2027 geopolitical risk watchlist</title>
       <link>https://www.reuters.com/world/china/wars-hacks-ai-race-top-investors-2027-geopolitical-risk-watchlist-2026-12-31/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/china/wars-hacks-ai-race-top-investors-2027-geopolitical-risk-watchlist-2026-12-31/</guid>
@@ -96,12 +90,6 @@
       <link>https://www.reuters.com/world/china/global-markets-global-markets-2026-12-31/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/china/global-markets-global-markets-2026-12-31/</guid>
       <pubDate>Thu, 31 Dec 2026 17:38:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>Trump&apos;s Cuba strikes open new chapter with no clear endgame</title>
-      <link>https://www.reuters.com/world/us/trumps-cuba-strikes-open-new-chapter-with-no-clear-endgame-2026-12-31/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/us/trumps-cuba-strikes-open-new-chapter-with-no-clear-endgame-2026-12-31/</guid>
-      <pubDate>Thu, 31 Dec 2026 16:51:25 +0000</pubDate>
     </item>
     <item>
       <title>Pakistan says 45 militants, 23 soldiers killed in two separate clashes</title>
@@ -294,12 +282,6 @@
       <link>https://www.reuters.com/world/middle-east/turkey-says-its-russian-s-400-defence-systems-have-left-country-2026-12-30/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/middle-east/turkey-says-its-russian-s-400-defence-systems-have-left-country-2026-12-30/</guid>
       <pubDate>Wed, 30 Dec 2026 11:19:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>Greece offers cash to lure city dwellers to rural areas, but locals say more is needed</title>
-      <link>https://www.reuters.com/world/greece-offers-cash-lure-city-dwellers-rural-areas-locals-say-more-is-needed-2026-12-30/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/greece-offers-cash-lure-city-dwellers-rural-areas-locals-say-more-is-needed-2026-12-30/</guid>
-      <pubDate>Wed, 30 Dec 2026 10:39:45 +0000</pubDate>
     </item>
     <item>
       <title>China names Hong Lei as vice foreign minister</title>
@@ -530,6 +512,12 @@
       <pubDate>Mon, 28 Dec 2026 14:33:30 +0000</pubDate>
     </item>
     <item>
+      <title>Gulf stocks mixed as investors weigh US-Iran breakthrough prospects</title>
+      <link>https://www.reuters.com/world/middle-east/most-gulf-bourses-gain-us-iran-hopes-saudi-shares-slip-2026-12-28/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/middle-east/most-gulf-bourses-gain-us-iran-hopes-saudi-shares-slip-2026-12-28/</guid>
+      <pubDate>Mon, 28 Dec 2026 14:05:22 +0000</pubDate>
+    </item>
+    <item>
       <title>Cuba&apos;s Diaz-Canel rejects US justification for strike, says military ready to respond</title>
       <link>https://www.reuters.com/world/americas/cubas-diaz-canel-rejects-us-justification-strike-says-military-ready-respond-2026-12-28/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/americas/cubas-diaz-canel-rejects-us-justification-strike-says-military-ready-respond-2026-12-28/</guid>
@@ -590,10 +578,22 @@
       <pubDate>Sun, 27 Dec 2026 14:09:41 +0000</pubDate>
     </item>
     <item>
+      <title>At least 21 dead in crowd crush at rapper&apos;s concert in Cameroon</title>
+      <link>https://www.reuters.com/world/africa/crush-rappers-concert-cameroon-results-some-casualties-minister-says-2026-12-27/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/africa/crush-rappers-concert-cameroon-results-some-casualties-minister-says-2026-12-27/</guid>
+      <pubDate>Sun, 27 Dec 2026 11:40:00 +0000</pubDate>
+    </item>
+    <item>
       <title>China completes US trade barrier probes, holds back findings</title>
       <link>https://www.reuters.com/world/china/china-completes-us-trade-barrier-probes-holds-back-findings-2026-12-27/</link>
       <guid isPermaLink="true">https://www.reuters.com/world/china/china-completes-us-trade-barrier-probes-holds-back-findings-2026-12-27/</guid>
       <pubDate>Sun, 27 Dec 2026 10:15:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Pro-Netanyahu protesters clash with Israeli police, set fires</title>
+      <link>https://www.reuters.com/world/middle-east/pro-netanyahu-protesters-clash-with-israeli-police-set-fires-2026-12-26/</link>
+      <guid isPermaLink="true">https://www.reuters.com/world/middle-east/pro-netanyahu-protesters-clash-with-israeli-police-set-fires-2026-12-26/</guid>
+      <pubDate>Sun, 27 Dec 2026 05:34:44 +0000</pubDate>
     </item>
     <item>
       <title>US warship spotted off Cuba as fears of military strike mount</title>
