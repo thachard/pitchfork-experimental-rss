@@ -5,8 +5,15 @@
     <link>https://www.ft.com/fiction</link>
     <description>Fiction reviews and articles from the Financial Times.</description>
     <language>en-gb</language>
-    <lastBuildDate>Fri, 01 Jan 2027 18:09:24 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 15:02:58 +0000</lastBuildDate>
     <atom:link href="https://www.ft.com/fiction" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Martha Lane Fox: what novels have taught me about business</title>
+      <link>https://www.ft.com/content/0d1c0598-b941-4a45-a565-d9c1bf0481de</link>
+      <guid isPermaLink="true">https://www.ft.com/content/0d1c0598-b941-4a45-a565-d9c1bf0481de</guid>
+      <description>Tolstoy, George Eliot and F Scott Fitzgerald hold many lessons for the corporate world in an age of AI</description>
+      <pubDate>Sat, 02 Jan 2027 05:00:29 +0000</pubDate>
+    </item>
     <item>
       <title>The best books of the week</title>
       <link>https://www.ft.com/content/19b2cbcf-4db2-4f7c-ba36-94270de66989</link>
@@ -174,13 +181,6 @@
       <guid isPermaLink="true">https://www.ft.com/content/0079d36d-0d37-4751-b16b-f30731f53294</guid>
       <description>Magdalena Miecznicka and Alex Clark select their must-listen titles</description>
       <pubDate>Tue, 17 Nov 2026 15:21:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>The best literary non-fiction and poetry to read this year</title>
-      <link>https://www.ft.com/content/46f8f820-212e-4710-a1cb-731776a94cc9?syn-25a6b1a6=1</link>
-      <guid isPermaLink="true">https://www.ft.com/content/46f8f820-212e-4710-a1cb-731776a94cc9?syn-25a6b1a6=1</guid>
-      <description>Carl Wilkinson and Suzi Feay select their must-read titles</description>
-      <pubDate>Tue, 17 Nov 2026 12:00:06 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -5,13 +5,20 @@
     <link>https://www.ctvnews.ca/toronto/politics/queens-park/</link>
     <description>Queen's Park coverage from CTV News Toronto.</description>
     <language>en-ca</language>
-    <lastBuildDate>Fri, 01 Jan 2027 18:09:52 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 15:03:25 +0000</lastBuildDate>
     <atom:link href="https://www.ctvnews.ca/toronto/politics/queens-park/" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Doug Ford says there was a deadly home invasion on New Year&apos;s Eve</title>
+      <link>https://www.ctvnews.ca/toronto/politics/queens-park/article/doug-ford-says-there-was-a-deadly-home-invasion-on-new-years-eve/</link>
+      <guid isPermaLink="true">https://www.ctvnews.ca/toronto/politics/queens-park/article/doug-ford-says-there-was-a-deadly-home-invasion-on-new-years-eve/</guid>
+      <description>Video</description>
+      <pubDate>Fri, 01 Jan 2027 23:36:54 +0000</pubDate>
+    </item>
     <item>
       <title>‘Canada needs to fight back’: Doug Ford responds to U.S. raising tariff on Canadian passenger vehicles</title>
       <link>https://www.ctvnews.ca/toronto/politics/queens-park/article/canada-needs-to-fight-back-doug-ford-responds-to-us-raising-tariff-on-canadian-passenger-vehicles/</link>
       <guid isPermaLink="true">https://www.ctvnews.ca/toronto/politics/queens-park/article/canada-needs-to-fight-back-doug-ford-responds-to-us-raising-tariff-on-canadian-passenger-vehicles/</guid>
-      <description>Video</description>
+      <description>After hearing the U.S. will be raising the tariff on Canadian passenger vehicles to 35 per cent, Ontario Premier Doug Ford said Canada “needs to fight back.”</description>
       <pubDate>Fri, 01 Jan 2027 16:20:30 +0000</pubDate>
     </item>
     <item>
@@ -104,13 +111,6 @@
       <guid isPermaLink="true">https://www.ctvnews.ca/toronto/politics/queens-park/article/municipalities-ask-ontario-for-53m-to-kick-start-federal-money-for-homelessness/</guid>
       <description>Ontario’s municipalities are asking the province to pony up more than $50 million next year to kick-start the flow of federal funding to build homes for those who live without them.</description>
       <pubDate>Tue, 15 Dec 2026 19:23:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>‘Reopen and re-fund’ supervised drug consumption sites: advocates</title>
-      <link>https://www.ctvnews.ca/toronto/politics/queens-park/article/reopen-and-re-fund-supervised-drug-consumption-sites-advocates/</link>
-      <guid isPermaLink="true">https://www.ctvnews.ca/toronto/politics/queens-park/article/reopen-and-re-fund-supervised-drug-consumption-sites-advocates/</guid>
-      <description>A coalition of groups who launched a successful charter challenge to an Ontario law banning safe consumption sites for drug users within 200 metres of a school or daycare are hailing their win but say there is more work to be done.</description>
-      <pubDate>Tue, 15 Dec 2026 21:16:09 +0000</pubDate>
     </item>
   </channel>
 </rss>
